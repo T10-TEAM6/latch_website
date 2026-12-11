@@ -1,0 +1,22 @@
+@media (min-width: 800px) {
+  /* Menuen vises vandret på brede skærme. */
+  .nav_list {
+    position: static;
+    display: flex;
+    width: auto;
+    gap: 20px;
+  }
+
+  .nav_list li {
+    border-bottom: none;
+    margin: 0;
+  }
+
+  .nav_list a {
+    padding: 10px 0;
+  }
+
+  .menu_toggle {
+    display: none;
+  }
+}

@@ -3,19 +3,29 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
     <title>Main_Page</title>
   </head>
   <body>
-    <!-- Header -->
     <header class="site_header">
       <nav>
         <a href="index.html">
           <img src="img/latch_logo_header.webp" alt="LATCh_Records" />
         </a>
-        <button class="menu_toggle" type="button">
+        <button class="menu_toggle" type="button" aria-expanded="false">
           <img src="img/burger_menu.webp" alt="Menu" />
         </button>
+        <ul class="nav_list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#music">Music</a></li>
+          <li><a href="#artists">artists</a></li>
+          <li><a href="#events">events</a></li>
+        </ul>
       </nav>
     </header>
+    <script src="js/burger.js"></script>
   </body>
 </html>
