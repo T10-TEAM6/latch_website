@@ -1,0 +1,9 @@
+/* Generelle stilarter for hele websitet */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* mobile first er udgangspunktet for alle stilarter, og større skærme håndteres med media queries */
+/* media queries tilføjes til responsive.css */
