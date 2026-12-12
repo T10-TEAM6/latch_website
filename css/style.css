@@ -88,3 +88,74 @@
   background: transparent;
   cursor: pointer;
 }
+
+/* Heroen bruger sidens mørke flade og lyse tekst. */
+.hero_section {
+  background-color: #080808;
+  color: #f5f5f5;
+  font-family: "Blinker";
+}
+
+.hero_title {
+  background-color: #060606;
+  color: #f5f5f5;
+  font-family: "Bebas Neue";
+  font-size: 44px;
+  font-weight: 400;
+  letter-spacing: 1.5px;
+}
+
+/* Taglinen følger Figmaens Blinker-typografi. */
+.hero_section > p {
+  color: #ffffff;
+  font-family: "Blinker";
+  font-size: 20px;
+  font-weight: 400;
+  line-height: normal;
+}
+
+/* Begge hero-knapper følger prototypens ramme og typografi. */
+.hero_music_btn,
+.hero_events_btn {
+  align-items: center;
+  border: 1px solid #889eb0;
+  border-radius: 3px;
+  cursor: pointer;
+  display: flex;
+  font-family: "Blinker";
+  font-size: 12px;
+  justify-content: center;
+  line-height: 22px;
+}
+
+.hero_music_btn {
+  background-color: #202020;
+  color: #f5f5f5;
+  font-weight: 400;
+}
+
+.hero_events_btn {
+  background-color: #060606;
+  color: #f5f5f5;
+  font-weight: 300;
+}
+
+/* Tickerens font, farve og bevægelse følger Figma og den dokumenterede metode. */
+.ticker_track {
+  animation: ticker_move 36s linear infinite;
+  color: #cdfb99;
+  font-family: "Bitcount Grid Single";
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.84px;
+  line-height: 16px;
+  opacity: 0.8;
+  text-transform: uppercase;
+}
+
+/* Sporet flyttes én fuld bredde plus mellemrummet til næste spor. */
+@keyframes ticker_move {
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}

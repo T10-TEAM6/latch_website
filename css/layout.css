@@ -73,3 +73,78 @@
 .menu_toggle[aria-expanded="true"] {
   display: none;
 }
+
+/* Højder og placeringer følger mobilrammen i Figma. */
+.hero_section {
+  height: 724px;
+  position: relative;
+}
+
+.hero_title {
+  align-items: center;
+  display: flex;
+  height: 63px;
+  justify-content: center;
+  left: 50%;
+  position: absolute;
+  top: 203px;
+  transform: translateX(-50%);
+  width: 307px;
+}
+
+.hero_section > p {
+  left: 50%;
+  position: absolute;
+  top: 303px;
+  transform: translateX(-50%);
+  width: 335px;
+}
+
+.hero_buttons {
+  align-items: center;
+  display: flex;
+  gap: 17px;
+  height: 48px;
+  justify-content: center;
+  left: 50%;
+  position: absolute;
+  top: 536px;
+  transform: translateX(-50%);
+  width: 354px;
+}
+
+.hero_music_btn {
+  height: 48px;
+  width: 160px;
+}
+
+.hero_events_btn {
+  height: 48px;
+  width: 112px;
+}
+
+.ticker {
+  --gap: 1rem;
+  display: flex;
+  gap: var(--gap);
+  height: 16px;
+  left: 0;
+  overflow: hidden;
+  position: absolute;
+  top: 677px;
+  width: 100%;
+}
+
+.ticker_track {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--gap);
+  justify-content: space-around;
+  min-width: 100%;
+  white-space: nowrap;
+}
+
+.ticker_track p {
+  margin: 0;
+}

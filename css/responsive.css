@@ -25,3 +25,10 @@
     display: none;
   }
 }
+
+/* Pauser tickerbevægelsen ved brugerens valg om reduceret bevægelse. */
+@media (prefers-reduced-motion: reduce) {
+  .ticker_track {
+    animation: none;
+  }
+}
