@@ -212,8 +212,8 @@
   display: block;
   height: 120px;
   margin: 0;
-  max-width: 354px;
-  width: 100%;
+  max-width: none;
+  width: 100vw;
 }
 
 .latest_release_buttons {
