@@ -69,13 +69,15 @@
 }
 
 .nav_list {
-  background-color: #080808;
+  background-color: rgba(8, 8, 8, 0.9);
 }
 
 .nav_list li {
   border-bottom: 2px solid #889eb0;
-  margin-left: 19px;
-  margin-right: 23px;
+}
+
+.nav_list li:first-child {
+  border-bottom-width: 3px;
 }
 
 .nav_list li:last-child {

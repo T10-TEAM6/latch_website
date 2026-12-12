@@ -4,15 +4,28 @@
     position: static;
     display: flex;
     width: auto;
+    height: auto;
+    background-color: transparent;
     gap: 20px;
   }
 
   .nav_list li {
+    height: auto;
     border-bottom: none;
     margin: 0;
   }
 
+  .nav_list li:first-child {
+    height: auto;
+  }
+
   .nav_list a {
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .nav_list li:first-child a {
+    align-items: center;
     padding: 10px 0;
   }
 

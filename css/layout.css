@@ -18,14 +18,15 @@
   height: auto;
 }
 
-/* Menuen placeres under logo og knap på mobil. */
+/* Den åbne menu følger Figma-rammens mål og placering på mobil. */
 .nav_list {
-  position: absolute;
-  top: 100%;
-  right: -12px;
-  z-index: 1;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
   display: none;
-  width: 273px;
+  width: 100vw;
+  height: 405px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -36,25 +37,37 @@
   display: block;
 }
 
+.nav_list li {
+  height: 90px;
+  margin: 0 17px;
+}
+
+.nav_list li:first-child {
+  height: 135px;
+}
+
 .nav_list a {
-  display: block;
-  padding: 18px 0;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 0 12px;
 }
 
 .nav_list li:first-child a {
-  padding-top: 8px;
-  padding-bottom: 10px;
+  align-items: flex-start;
+  padding-top: 79px;
+  padding-bottom: 0;
 }
 
-/* Klassen close_btn følger knappens 66 × 58 px placering i Figma-menuen. */
+/* Lukknappen placeres efter X-knappen i Figma-rammen. */
 .close_btn {
   display: none;
-  position: absolute;
-  top: 148px;
-  right: 6px;
-  z-index: 2;
-  width: 66px;
-  height: 58px;
+  position: fixed;
+  top: 29px;
+  right: 24px;
+  z-index: 11;
+  width: 46px;
+  height: 44px;
   padding: 0;
 }
 
@@ -141,7 +154,6 @@
   display: flex;
   flex-shrink: 0;
   gap: var(--gap);
-  justify-content: space-around;
   min-width: 100%;
   white-space: nowrap;
 }
