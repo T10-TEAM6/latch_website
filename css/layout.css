@@ -5,7 +5,7 @@
   align-items: center;
   position: relative;
   height: 128px;
-  margin: 0 12px 0 15px;
+  margin: 0;
 }
 
 .site_header img {
@@ -154,10 +154,38 @@
   display: flex;
   flex-shrink: 0;
   gap: var(--gap);
-  min-width: 100%;
   white-space: nowrap;
 }
 
 .ticker_track p {
   margin: 0;
+}
+
+/* Musiksektionens placering og albumkarrusel */
+.music_section {
+  padding: 21px 8px 0;
+}
+
+/* Albumkortene kan rulle vandret og snapper blødt på plads. */
+.music_karrusel {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  overflow-x: auto;
+  padding: 0;
+  scroll-snap-type: x proximity;
+}
+
+/* Kortbredden giver plads til en delvis visning af næste album. */
+.album_cards {
+  flex: 0 0 140px;
+  scroll-snap-align: start;
+}
+
+.album_cards img {
+  display: block;
+  height: 140px;
+  object-fit: cover;
+  width: 140px;
 }

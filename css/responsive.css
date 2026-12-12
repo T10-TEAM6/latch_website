@@ -37,6 +37,28 @@
   .close_btn.open {
     display: none;
   }
+
+  /* Heroen fylder pladsen under headeren på desktop. */
+  .hero_section {
+    height: calc(100vh - 128px);
+  }
+
+  .hero_title {
+    top: 28%;
+  }
+
+  .hero_section > p {
+    top: 42%;
+  }
+
+  .hero_buttons {
+    top: 74%;
+  }
+
+  .ticker {
+    bottom: 31px;
+    top: auto;
+  }
 }
 
 /* Pauser tickerbevægelsen ved brugerens valg om reduceret bevægelse. */
