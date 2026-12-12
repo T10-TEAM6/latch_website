@@ -81,3 +81,10 @@
 .nav_list li:last-child {
   border-bottom: none;
 }
+
+/* Klassen close_btn er gennemsigtig, så Figma-krydset står frit. */
+.close_btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}

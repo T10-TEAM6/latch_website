@@ -19,4 +19,9 @@
   .menu_toggle {
     display: none;
   }
+
+  /* Klassen open skjules på desktop, hvor burgermenuen ikke bruges. */
+  .close_btn.open {
+    display: none;
+  }
 }
