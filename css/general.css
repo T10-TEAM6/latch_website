@@ -5,5 +5,11 @@
   box-sizing: border-box;
 }
 
+/* Mørk baggrund på hele sitet */
+body {
+  background-color: #080808;
+  color: #ffffff;
+}
+
 /* mobile first er udgangspunktet for alle stilarter, og større skærme håndteres med media queries */
 /* media queries tilføjes til responsive.css */
