@@ -189,3 +189,46 @@
   object-fit: cover;
   width: 140px;
 }
+
+/* Rammen og knapperne følger målene i Figma. */
+.latest_release {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  height: 228px;
+  margin: 24px auto 0;
+  max-width: 402px;
+  padding: 27px 15px 0;
+  width: 100%;
+}
+
+.latest_release_label {
+  height: 21px;
+  margin: 0 0 7px;
+  width: 120px;
+}
+
+.bandcamp_player {
+  display: block;
+  height: 120px;
+  margin: 0;
+  max-width: 354px;
+  width: 100%;
+}
+
+.latest_release_buttons {
+  display: flex;
+  gap: 12px;
+  margin: 9px auto 0;
+  max-width: 354px;
+  width: 100%;
+}
+
+.latest_release_bandcamp_btn,
+.latest_release_vinyl_btn {
+  align-items: center;
+  display: flex;
+  flex: 1;
+  height: 44px;
+  justify-content: center;
+}

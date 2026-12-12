@@ -192,3 +192,40 @@
   line-height: 20px;
   margin: 5px 0 0;
 }
+
+/* Fjerner rammen omkring Bandcamp-afspilleren. */
+.bandcamp_player {
+  border: 0;
+}
+
+/* Mærket bruger samme typografi og kantfarve som Figma. */
+.latest_release_label {
+  align-items: center;
+  border: 1px solid #889eb0;
+  color: #f5f5f5;
+  display: flex;
+  font-size: 14px;
+  font-weight: 300;
+  justify-content: center;
+}
+
+/* Knapperne følger musiksektionens eksisterende farver og Blinker-typografi. */
+.latest_release_bandcamp_btn,
+.latest_release_vinyl_btn {
+  border: 1px solid #889eb0;
+  border-radius: 3px;
+  color: #f5f5f5;
+  font-family: "Blinker";
+  font-size: 14px;
+  letter-spacing: 0.98px;
+  line-height: 18px;
+  text-decoration: none;
+}
+
+.latest_release_bandcamp_btn {
+  background-color: #060606;
+}
+
+.latest_release_vinyl_btn {
+  background-color: #202020;
+}
