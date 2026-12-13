@@ -193,11 +193,6 @@
   margin: 5px 0 0;
 }
 
-/* Fjerner rammen omkring Bandcamp-afspilleren. */
-.bandcamp_player {
-  border: 0;
-}
-
 /* Mærket bruger samme typografi og kantfarve som Figma. */
 .latest_release_label {
   align-items: center;

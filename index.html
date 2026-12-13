@@ -57,10 +57,7 @@
       <h2>Music</h2>
       <ul class="music_karrusel">
         <li class="album_cards">
-          <img
-            src="img/resonance_of_muted_joy.webp"
-            alt="Resonance_of_Muted_Joy"
-          />
+          <img src="img/resonance_of_muted_joy.webp" alt="Resonance_of_Muted_Joy" />
           <h3>Resonance of Muted Joy</h3>
           <p>Vlad Arapasu / LATCh</p>
         </li>
@@ -75,32 +72,25 @@
           <p>VENDi / LATCh</p>
         </li>
       </ul>
-      <!-- Karmico-afspiller og links i Latest Release-området. -->
+      <!-- Links til den seneste udgivelse. -->
       <div class="latest_release">
         <p class="latest_release_label">LATEST RELEASE</p>
-        <iframe
-          class="bandcamp_player"
-          title="Bandcamp_player_Karmico_by_Arp"
-          allow="autoplay"
-          src="https://bandcamp.com/EmbeddedPlayer/album=2163347561/size=large/bgcol=080808/linkcol=ffffff/tracklist=false/artwork=small/transparent=true/"
-        >
-          <a href="https://latchrecords.bandcamp.com/album/karmico">
-            Karmico_by_Arp_on_Bandcamp
-          </a>
-        </iframe>
         <div class="latest_release_buttons">
-          <a
-            class="latest_release_bandcamp_btn"
-            href="https://latchrecords.bandcamp.com/album/karmico"
-          >
-            BANDCAMP
-          </a>
-          <a
-            class="latest_release_vinyl_btn"
-            href="https://latchrecords.bandcamp.com/merch"
-          >
-            VINYL
-          </a>
+          <a class="latest_release_bandcamp_btn" href="https://latchrecords.bandcamp.com/album/karmico"> BANDCAMP </a>
+          <a class="latest_release_vinyl_btn" href="https://latchrecords.bandcamp.com/merch"> VINYL </a>
+        </div>
+      </div>
+      <!-- Bandcamp-afspilleren står separat fra Latest Release-rammen. -->
+      <div class="bandcamp_player">
+        <div style="max-width: 700px">
+          <div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 100%">
+            <iframe
+              src="https://bandcamp.com/EmbeddedPlayer/album=2163347561/size=large/bgcol=333333/linkcol=ffffff/minimal=true/transparent=true/"
+              style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0"
+              allowfullscreen
+              scrolling="no"
+            ></iframe>
+          </div>
         </div>
       </div>
     </section>

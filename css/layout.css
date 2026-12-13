@@ -208,14 +208,6 @@
   width: 120px;
 }
 
-.bandcamp_player {
-  display: block;
-  height: 120px;
-  margin: 0;
-  max-width: none;
-  width: 100vw;
-}
-
 .latest_release_buttons {
   display: flex;
   gap: 12px;
