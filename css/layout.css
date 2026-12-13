@@ -163,7 +163,8 @@
 
 /* Musiksektionens placering og albumkarrusel */
 .music_section {
-  padding: 21px 8px 0;
+  /* padding: 21px 8px 0; */
+  position: relative;
 }
 
 /* Albumkortene kan rulle vandret og snapper blødt på plads. */
@@ -204,8 +205,6 @@
 
 .bandcamp_player {
   margin-top: 40px;
-  align-items: center;
-  display: flex;
 }
 
 .latest_release_label {
