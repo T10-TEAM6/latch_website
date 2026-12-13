@@ -1,3 +1,9 @@
+/* Fælles grundgrid for sidens hoveddele */
+body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
 /* Headerens layout */
 .site_header nav {
   display: flex;
