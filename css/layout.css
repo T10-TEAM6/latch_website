@@ -204,6 +204,8 @@
 
 .bandcamp_player {
   margin-top: 40px;
+  align-items: center;
+  display: flex;
 }
 
 .latest_release_label {
