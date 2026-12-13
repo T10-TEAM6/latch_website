@@ -224,3 +224,103 @@
 .latest_release_vinyl_btn {
   background-color: #202020;
 }
+
+.iframe_div iframe {
+  border: 0;
+}
+
+
+/* EVENTS SECTION START: Typografi, farver og knap */
+.events_section {
+  color: #f5f5f5;
+  font-family: "Blinker";
+}
+
+.events_heading h2 {
+  font-family: "Bebas Neue";
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 2.24px;
+  text-transform: uppercase;
+}
+
+.event_date {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.98px;
+  line-height: 20px;
+  text-transform: uppercase;
+}
+
+.event_title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 25px;
+}
+
+.event_cards:last-child .event_title {
+  font-size: 18px;
+}
+
+.event_location {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.event_tickets_btn,
+.shop_merch_btn {
+  align-items: center;
+  background-color: #202020;
+  border: 1px solid #889eb0;
+  border-radius: 3px;
+  color: #f5f5f5;
+  cursor: pointer;
+  display: flex;
+  font-family: "Blinker";
+  font-size: 12px;
+  font-weight: 400;
+  justify-content: center;
+  text-decoration: none;
+}
+
+/* EVENTS SECTION SLUT */
+/* MERCHANDISE SECTION START: Tekst og shoplink */
+.merchandise_section {
+  color: #f5f5f5;
+  font-family: "Blinker";
+}
+
+.merchandise_section h2 {
+  font-family: "Bebas Neue";
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 2.24px;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.shop_merch_btn {
+  height: 48px;
+  max-width: 264px;
+  width: 100%;
+}
+
+/* MERCHANDISE SECTION SLUT */
+/* FOOTER SECTION START: Kontakttekst og sociale ikoner */
+.footer_section {
+  border-top: 1px solid #889eb0;
+  color: #f5f5f5;
+  font-family: "Blinker";
+}
+
+.footer_contact,
+.footer_copyright {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.footer_social img {
+  object-fit: contain;
+}
+/* FOOTER SECTION SLUT */

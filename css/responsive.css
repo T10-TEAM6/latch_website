@@ -215,9 +215,13 @@
   }
 
   /* Forældrediven centrerer iframe-elementet. */
-  .bandcamp_player {
+  .bandcamp_player_desktop {
     display: flex;
     justify-content: center;
+  }
+
+  .bandcamp_player {
+    display: none;
   }
 }
 
@@ -226,4 +230,95 @@
   .ticker_track {
     animation: none;
   }
+}
+
+
+@media (min-width: 865px) {
+  /* EVENTS SECTION START: Eventkort i brede rækker */
+  .events_section {
+    padding: 40px 18px 0;
+  }
+
+  .events_heading {
+    margin-bottom: 24px;
+    max-width: none;
+  }
+
+  .events_viewport {
+    margin: 0;
+    overflow: visible;
+  }
+
+  .events_karrusel {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+  }
+
+  .event_cards {
+    align-items: center;
+    display: grid;
+    flex: none;
+    gap: 24px;
+    grid-template-columns: minmax(0, 1fr) 264px;
+  }
+
+  .event_image {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+  }
+
+  .event_date,
+  .event_title,
+  .event_location,
+  .event_tickets_btn {
+    grid-column: 1;
+  }
+
+  .event_date {
+    margin: 0;
+  }
+
+  .event_title,
+  .event_location,
+  .event_tickets_btn {
+    margin-top: 0;
+  }
+
+  /* EVENTS SECTION SLUT */
+  /* MERCHANDISE SECTION START: Indhold i to kolonner */
+  .merchandise_section {
+    align-items: center;
+    display: grid;
+    gap: 24px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    margin: 72px 18px 0;
+  }
+
+  .merchandise_section h2,
+  .shop_merch_btn {
+    grid-column: 1;
+  }
+
+  .merchandise_image {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    width: 100%;
+  }
+
+  /* MERCHANDISE SECTION SLUT */
+  /* FOOTER SECTION START: Logo og kontakt står på samme række */
+  .footer_section {
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 80px 18px 32px;
+    padding-top: 24px;
+  }
+
+  .footer_information {
+    align-items: flex-end;
+  }
+  /* FOOTER SECTION SLUT */
 }
