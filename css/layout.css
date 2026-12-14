@@ -264,7 +264,7 @@ body {
   justify-content: center;
 }
 
-/* EVENTS SECTION START: Eventkarrusel og kortlayout */
+/* EVENTS SECTION START: Events carousel and card layout */
 .events_section {
   padding: 27px 11px 0;
 }
@@ -299,7 +299,16 @@ body {
 }
 
 .event_date {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
   margin-top: 8px;
+}
+
+.event_month,
+.event_day {
+  margin: 0;
 }
 
 .event_title {
@@ -316,7 +325,7 @@ body {
   width: 100%;
 }
 
-/* EVENTS SECTION SLUT */
+/* EVENTS SECTION END */
 /* MERCHANDISE SECTION START: Placering af billede og shopknap */
 .merchandise_section {
   display: flex;

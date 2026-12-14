@@ -247,71 +247,218 @@
 
 
 @media (min-width: 865px) {
-  /* EVENTS SECTION START: Eventkort i brede rækker */
+  /* EVENTS SECTION START: Event cards in wide rows */
   .events_section {
-    padding: 40px 18px 0;
+    padding: 40px 44px 0;
   }
 
   .events_heading {
-    margin-bottom: 24px;
+    margin: 0 0 132px 5px;
     max-width: none;
   }
 
-  .events_viewport {
+  .events_heading h2 {
+    color: #889eb0;
+    font-size: 60px;
+    letter-spacing: 0;
+    line-height: 60px;
     margin: 0;
+    text-transform: lowercase;
+  }
+
+  .events_viewport {
+    margin: 0 0 0 57px;
     overflow: visible;
+    position: relative;
+    max-width: 1547px;
+  }
+
+  /* The timeline and its active segment match the desktop prototype. */
+  .events_viewport::before,
+  .events_viewport::after {
+    content: "";
+    left: -42px;
+    position: absolute;
+    top: 0;
+    width: 9px;
+  }
+
+  .events_viewport::before {
+    background-color: #141414;
+    height: 1017px;
+  }
+
+  .events_viewport::after {
+    background-color: #7c90a0;
+    height: 257px;
+    opacity: 0.86;
   }
 
   .events_karrusel {
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: 0;
     width: 100%;
   }
 
   .event_cards {
-    align-items: center;
     display: grid;
     flex: none;
-    gap: 24px;
-    grid-template-columns: minmax(0, 1fr) 264px;
+    grid-template-columns: 164px minmax(0, 1fr) 447px;
+    position: relative;
   }
 
   .event_image {
-    grid-column: 2;
-    grid-row: 1 / span 4;
-  }
-
-  .event_date,
-  .event_title,
-  .event_location,
-  .event_tickets_btn {
-    grid-column: 1;
+    align-self: start;
+    grid-column: 3;
+    grid-row: 1 / 4;
+    height: 298px;
+    width: 100%;
   }
 
   .event_date {
+    align-items: center;
+    flex-direction: column;
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+    text-align: center;
+    width: 111px;
+  }
+
+  .event_month {
+    font-size: 24px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+
+  .event_day {
+    font-family: "Bebas Neue";
+    font-size: 64px;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 0.8;
+  }
+
+  .event_title {
+    font-family: "Bebas Neue";
+    font-size: 32px;
+    font-weight: 400;
+    grid-column: 2;
+    grid-row: 1;
+    line-height: normal;
     margin: 0;
   }
 
-  .event_title,
-  .event_location,
-  .event_tickets_btn {
-    margin-top: 0;
+  .event_location {
+    font-family: "Blinker";
+    font-size: 24px;
+    grid-column: 2;
+    grid-row: 1;
+    line-height: normal;
+    margin: 0;
+  }
+
+  .event_cards_dec_15 .event_title {
+    margin: 28px 0 0 15px;
+  }
+
+  .event_cards_jan_10 .event_title {
+    margin-top: 10px;
+  }
+
+  .event_cards_jan_28 .event_title {
+    font-size: 32px;
+    margin-top: 2px;
+  }
+
+  .event_cards_dec_15 .event_location {
+    margin: 79px 0 0 15px;
+  }
+
+  .event_cards_jan_10 .event_location {
+    margin-top: 55px;
+  }
+
+  .event_cards_jan_28 .event_location {
+    margin-top: 46px;
   }
 
   /* Desktop event ticket button sizing and colors */
   .event_tickets_btn {
-    background-color: #2020201a;
-    border-color: #6d7f8d;
+    align-self: start;
+    background-color: #060606;
+    border-color: #889eb0;
     border-width: 1.576px;
     color: #f9f9f9;
     font-size: 14px;
     font-weight: 600;
-    height: 76px;
+    grid-column: 1 / 3;
+    grid-row: 3;
     line-height: 22px;
-    max-width: 416px;
+    justify-self: start;
+    max-width: 100%;
+    margin: 0;
+    width: 416px;
   }
-  /* EVENTS SECTION SLUT */
+
+  .event_cards_dec_15 {
+    grid-template-rows: 79px 138px 128px;
+    height: 345px;
+  }
+
+  .event_cards_jan_10 {
+    grid-template-rows: 79px 138px 130px;
+    height: 347px;
+  }
+
+  .event_cards_jan_28 {
+    grid-template-rows: 79px 136px 110px;
+    height: 325px;
+  }
+
+  .event_cards_dec_15 .event_title,
+  .event_cards_dec_15 .event_location {
+    margin-left: 15px;
+  }
+
+  .event_cards_dec_15 .event_tickets_btn {
+    height: 74px;
+    width: 416px;
+  }
+
+  .event_cards_jan_10 .event_tickets_btn {
+    height: 76px;
+    width: 416px;
+  }
+
+  .event_cards_jan_28 .event_tickets_btn {
+    height: 80px;
+    width: 415px;
+  }
+
+  .event_cards::after {
+    background-color: #818181;
+    content: "";
+    height: 1px;
+    left: 0;
+    position: absolute;
+    max-width: 100%;
+    width: 1482px;
+  }
+
+  .event_cards_dec_15::after {
+    bottom: 25px;
+  }
+
+  .event_cards_jan_10::after {
+    bottom: 27px;
+  }
+
+  .event_cards_jan_28::after {
+    bottom: 0;
+  }
+  /* EVENTS SECTION END */
   /* MERCHANDISE SECTION START: Indhold i to kolonner */
   .merchandise_section {
     align-items: center;

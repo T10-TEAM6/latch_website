@@ -230,7 +230,7 @@
 }
 
 
-/* EVENTS SECTION START: Typografi, farver og knap */
+/* EVENTS SECTION START: Typography, colors, and button */
 .events_section {
   color: #f5f5f5;
   font-family: "Blinker";
@@ -245,11 +245,28 @@
 }
 
 .event_date {
+  color: #f5f5f5;
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.98px;
   line-height: 20px;
   text-transform: uppercase;
+}
+
+.event_month {
+  font-family: "Blinker";
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.98px;
+  line-height: 20px;
+}
+
+.event_day {
+  font-family: "Blinker";
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.98px;
+  line-height: 20px;
 }
 
 .event_title {
@@ -258,7 +275,7 @@
   line-height: 25px;
 }
 
-.event_cards:last-child .event_title {
+.event_cards_jan_28 .event_title {
   font-size: 18px;
 }
 
@@ -284,7 +301,7 @@
   text-decoration: none;
 }
 
-/* EVENTS SECTION SLUT */
+/* EVENTS SECTION END */
 /* MERCHANDISE SECTION START: Tekst og shoplink */
 .merchandise_section {
   color: #f5f5f5;
