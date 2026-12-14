@@ -299,6 +299,18 @@
     margin-top: 0;
   }
 
+  /* Desktop event ticket button sizing and colors */
+  .event_tickets_btn {
+    background-color: #2020201a;
+    border-color: #6d7f8d;
+    border-width: 1.576px;
+    color: #f9f9f9;
+    font-size: 14px;
+    font-weight: 600;
+    height: 76px;
+    line-height: 22px;
+    max-width: 416px;
+  }
   /* EVENTS SECTION SLUT */
   /* MERCHANDISE SECTION START: Indhold i to kolonner */
   .merchandise_section {
