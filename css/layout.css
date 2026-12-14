@@ -264,7 +264,6 @@ body {
   justify-content: center;
 }
 
-
 /* EVENTS SECTION START: Eventkarrusel og kortlayout */
 .events_section {
   padding: 27px 11px 0;
@@ -276,11 +275,6 @@ body {
   justify-content: space-between;
   margin-bottom: 20px;
   max-width: 378px;
-}
-
-.events_arrow {
-  height: 17px;
-  width: 26px;
 }
 
 .events_viewport {
