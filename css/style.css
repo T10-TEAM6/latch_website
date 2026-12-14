@@ -98,6 +98,11 @@
   font-family: "Blinker";
 }
 
+/* Removes the iframe's default border. */
+.hero_section .hero_animation {
+  border: 0;
+}
+
 .hero_title {
   background-color: #060606;
   color: #f5f5f5;
@@ -180,6 +185,7 @@
 /* Albumtitler og artistnavne følger Figmaens Blinker-typografi. */
 .album_cards h3 {
   margin: 17px 0 0;
+  width: fit-content;
 }
 
 .album_cards p {
@@ -219,6 +225,36 @@
 
 .latest_release_vinyl_btn {
   background-color: #202020;
+}
+
+.latest_release_cover {
+  border: 1px solid #889eb0;
+  display: block;
+  height: auto;
+  object-fit: cover;
+  width: 100%;
+}
+
+.latest_release_code {
+  color: #889eb0;
+  font-size: 20px;
+  line-height: 22px;
+  margin: 0 0 5px;
+}
+
+.latest_release_title {
+  color: #f9f9f9;
+  font-size: 76px;
+  font-weight: 600;
+  line-height: normal;
+  margin: 0;
+}
+
+.latest_release_artist {
+  color: #ffffff;
+  font-size: 32px;
+  line-height: normal;
+  margin: 0;
 }
 
 .view_all {

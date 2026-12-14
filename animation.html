@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #0e0d12;
+        overflow: hidden;
+      }
+      canvas {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+      .veil {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        background: radial-gradient(120% 90% at 0% 50%, rgba(14, 13, 18, 0) 30%, rgba(14, 13, 18, 0.85) 100%);
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="c" aria-label="Dæmpede lydbølger"></canvas>
+    <div class="veil"></div>
+    <script>
+      (() => {
+        const c = document.getElementById("c");
+        const ctx = c.getContext("2d");
+        const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const COLORS = ["226,236,255", "196,214,246"];
+        let W = 0,
+          H = 0,
+          dpr = 1;
+        const mouse = { x: 0.5, y: 0.5, sx: 0.5, sy: 0.5 };
+        const LINES = 14;
+
+        function resize() {
+          dpr = Math.min(window.devicePixelRatio || 1, 2);
+          W = c.clientWidth;
+          H = c.clientHeight;
+          c.width = W * dpr;
+          c.height = H * dpr;
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        function wave(t, i, x) {
+          const k = i / LINES;
+          const amp = H * (0.05 + 0.035 * Math.sin(t * 0.00023 + i));
+          const shift = (mouse.sx - 0.5) * 60 * (1 - k);
+          return H * (0.5 + (k - 0.5) * 0.55) + Math.sin(x * 0.0022 + t * 0.00042 + i * 0.35 + shift * 0.02) * amp * (0.6 + k) + Math.sin(x * 0.0051 - t * 0.00031 + i) * amp * 0.25 + (mouse.sy - 0.5) * 40 * (1 - k);
+        }
+
+        function draw(t) {
+          mouse.sx += (mouse.x - mouse.sx) * 0.03;
+          mouse.sy += (mouse.y - mouse.sy) * 0.03;
+          ctx.clearRect(0, 0, W, H);
+          // Draw from the canvas edge so the animation fills the hero width.
+          const startX = 0;
+          for (let i = 0; i < LINES; i++) {
+            const col = COLORS[i % 2];
+            const alpha = 0.05 + 0.09 * (i / LINES);
+            ctx.beginPath();
+            for (let x = startX; x <= W; x += 6) {
+              const y = wave(t, i, x);
+              if (x === startX) ctx.moveTo(x, y);
+              else ctx.lineTo(x, y);
+            }
+            ctx.strokeStyle = `rgba(${col},${alpha * 0.45})`;
+            ctx.lineWidth = 6;
+            ctx.stroke();
+            ctx.strokeStyle = `rgba(${col},${alpha})`;
+            ctx.lineWidth = 1;
+            ctx.stroke();
+          }
+          if (!reduce) requestAnimationFrame(draw);
+        }
+
+        window.addEventListener("pointermove", (e) => {
+          mouse.x = e.clientX / window.innerWidth;
+          mouse.y = e.clientY / window.innerHeight;
+        });
+        window.addEventListener("resize", resize);
+        resize();
+        requestAnimationFrame(draw);
+        if (reduce) draw(0);
+      })();
+    </script>
+  </body>
+</html>

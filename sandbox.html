@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <title>Main_Page</title>
+  </head>
+  <body>
+    <header class="site_header">
+      <nav>
+        <a href="index.html">
+          <img src="img/latch_logo_header.webp" alt="LATCh_Records" />
+        </a>
+        <button class="menu_toggle" type="button" aria-expanded="false">
+          <img src="img/burger_menu.webp" alt="Menu" />
+        </button>
+        <ul class="nav_list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#music">Music</a></li>
+          <li><a href="#artists">artists</a></li>
+          <li><a href="#events">events</a></li>
+        </ul>
+        <!-- Lukker den åbne burgermenu. -->
+        <button class="close_btn" type="button" aria-label="Luk_menu">
+          <img src="img/close_btn.webp" alt="close_btn" />
+        </button>
+      </nav>
+    </header>
+    <!-- Hero med titel, tekst, knapper og tekstriber -->
+    <section class="hero_section">
+      <video autoplay muted loop playsinline>
+        <source src="video/A82EE254-CAEC-4E06-9F9D-07BB8AD6BA38 2.mov.mp4" type="video/mp4" />
+      </video>
+      <h1 class="hero_title">LATCH RECORDS</h1>
+      <p>Record label - Artists - Events - Releases</p>
+      <div class="hero_buttons">
+        <button class="hero_music_btn" type="button">VIEW MUSIC</button>
+        <button class="hero_events_btn" type="button">EVENTS</button>
+      </div>
+      <!-- Tekstsporet gentages, så det kan køre i et jævnt loop. -->
+      <div class="ticker">
+        <div class="ticker_track">
+          <p>LATCH RECORDS &mdash; INDEPENDENT ELECTRONIC MUSIC &mdash;</p>
+          <p>LATCH RECORDS &mdash; INDEPENDENT ELECTRONIC MUSIC &mdash;</p>
+          <p>LATCH RECORDS &mdash; INDEPENDENT ELECTRONIC MUSIC &mdash;</p>
+        </div>
+        <div class="ticker_track" aria-hidden="true">
+          <p>LATCH RECORDS &mdash; INDEPENDENT ELECTRONIC MUSIC &mdash;</p>
+          <p>LATCH RECORDS &mdash; INDEPENDENT ELECTRONIC MUSIC &mdash;</p>
+          <p>LATCH RECORDS &mdash; INDEPENDENT ELECTRONIC MUSIC &mdash;</p>
+        </div>
+      </div>
+    </section>
+    <!-- Albumkarrusel i musiksektionen -->
+    <section class="music_section" id="music">
+      <h2>Music</h2>
+      <!-- Seneste udgivelse med tilhørende knapper. -->
+      <div class="latest_release">
+        <p class="latest_release_label">LATEST RELEASE</p>
+        <!-- Bandcamp-player. -->
+        <div class="bandcamp_player">
+          <div class="iframe_div">
+            <iframe style="border: 0; width: 100%; height: 120px" src="https://bandcamp.com/EmbeddedPlayer/album=2163347561/size=large/bgcol=333333/linkcol=ffffff/tracklist=false/artwork=small/transparent=true/" seamless
+              ><a href="https://latchrecords.bandcamp.com/album/karmico">Karmico by Arp</a></iframe
+            >
+
+            <iframe src="https://bandcamp.com/EmbeddedPlayer/album=2163347561/size=large/bgcol=333333/linkcol=ffffff/tracklist=false/artwork=small/transparent=true/" seamless>
+              <a href="https://latchrecords.bandcamp.com/album/karmico">Karmico by Arp</a>
+            </iframe>
+          </div>
+        </div>
+        <div class="latest_release_buttons">
+          <!-- <a class="latest_release_bandcamp_btn" href="https://latchrecords.bandcamp.com/album/karmico"> BANDCAMP </a> -->
+          <a class="latest_release_vinyl_btn" href="https://latchrecords.bandcamp.com/merch"> VINYL </a>
+        </div>
+      </div>
+      <div class="music_catalog">
+        <h3>CATALOG</h3>
+        <div class="music_karrusel_wrapper">
+          <ul class="music_karrusel">
+            <li class="album_cards">
+              <img src="img/transfusion_ep.webp" alt="Transfusion_EP" />
+              <h3>Transfusion EP</h3>
+              <p>Chrivu / LTH003 / LATCh</p>
+            </li>
+            <li class="album_cards">
+              <img src="img/tokuni_ep.webp" alt="Tokuni_EP" />
+              <h3>Tokuni 特 EP</h3>
+              <p>Leanca / LTH001 / LATCh</p>
+            </li>
+            <li class="album_cards">
+              <img src="img/resonance_of_muted_joy.webp" alt="Resonance_of_Muted_Joy" />
+              <h3>Resonance of Muted Joy</h3>
+              <p>Vlad Arapasu / LTH006 / LATCh</p>
+            </li>
+            <li class="album_cards">
+              <img src="img/sunset_ep.webp" alt="Sunset_EP" />
+              <h3>Sunset EP</h3>
+              <p>VENDi / LTH004 / LATCh</p>
+            </li>
+          </ul>
+        </div>
+        <a class="view_all" href="https://latchrecords.bandcamp.com/music">VIEW ALL</a>
+      </div>
+    </section>
+    <!-- Swipe through the featured artists. -->
+    <section class="artists_section" id="artists">
+      <h2>ARTISTS</h2>
+      <a class="view_all" href="#artists">VIEW ALL</a>
+      <div class="artists_viewport">
+        <ul class="artists_karrusel">
+          <li class="artist_cards">
+            <img src="img/artist_leanca.webp" alt="Leanca" />
+            <h3>LEANCA</h3>
+          </li>
+          <li class="artist_cards">
+            <img src="img/artist_catalina.webp" alt="Catalina" />
+            <h3>CATALINA</h3>
+          </li>
+          <li class="artist_cards">
+            <img src="img/artist_rqz.webp" alt="RQZ" />
+            <h3>RQZ</h3>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <!-- EVENTS SECTION START: Events carousel -->
+    <section class="events_section" id="events">
+      <div class="events_heading">
+        <h2>Events</h2>
+      </div>
+      <div class="events_viewport">
+        <div class="events_karrusel">
+          <article class="event_cards event_cards_dec_15">
+            <img class="event_image" src="img/event_latch_release_party.webp" alt="Crowd at the LATCh release party" />
+            <div class="event_date">
+              <p class="event_month">DEC</p>
+              <p class="event_day">15</p>
+            </div>
+            <h3 class="event_title">latch, release party</h3>
+            <p class="event_location">Copenhagen, DK</p>
+            <button class="event_tickets_btn" type="button">SEE MORE</button>
+          </article>
+          <article class="event_cards event_cards_jan_10">
+            <img class="event_image" src="img/event_art_gallery_live_music.webp" alt="Dani Labb and Dudau event poster" />
+            <div class="event_date">
+              <p class="event_month">JAN</p>
+              <p class="event_day">10</p>
+            </div>
+            <h3 class="event_title">ART GALLERY &amp; LIVE MUSIC</h3>
+            <p class="event_location">Copenhagen, DK</p>
+            <button class="event_tickets_btn" type="button">SEE MORE</button>
+          </article>
+          <article class="event_cards event_cards_jan_28">
+            <img class="event_image" src="img/event_sonohat_vlad_live.webp" alt="Sonohat and Vlad performing live" />
+            <div class="event_date">
+              <p class="event_month">JAN</p>
+              <p class="event_day">28</p>
+            </div>
+            <h3 class="event_title">SONOHAT &amp; VLAD LIVE</h3>
+            <p class="event_location">Copenhagen, DK</p>
+            <button class="event_tickets_btn" type="button">SEE MORE</button>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- EVENTS SECTION END -->
+
+    <!-- MERCHANDISE SECTION START: Merchandisebillede og shoplink -->
+    <section class="merchandise_section">
+      <h2>Merchandise</h2>
+      <img class="merchandise_image" src="img/merchandise.webp" alt="LATCh Records merchandise" />
+      <a class="shop_merch_btn" href="https://latchrecords.bandcamp.com/merch">SHOP MERCH</a>
+    </section>
+    <!-- MERCHANDISE SECTION SLUT -->
+    <!-- FOOTER SECTION START: Kontakt og sociale medier -->
+    <footer class="footer_section">
+      <img class="footer_logo" src="img/latch_logo_footer.webp" alt="LATCh Records" />
+      <div class="footer_information">
+        <p class="footer_contact">Contact:</p>
+        <div class="footer_social">
+          <img src="img/facebook.webp" alt="Facebook" />
+          <img src="img/instagram.webp" alt="Instagram" />
+          <img src="img/linkedin.webp" alt="LinkedIn" />
+        </div>
+      </div>
+    </footer>
+    <!-- FOOTER SECTION SLUT -->
+    <script src="js/burger.js"></script>
+  </body>
+</html>
