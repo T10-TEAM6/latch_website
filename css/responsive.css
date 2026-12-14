@@ -214,6 +214,19 @@
     height: 227px;
   }
 
+  /* MUSIC SECTION START: Left align latest release and vinyl on desktop */
+  .latest_release {
+    align-items: flex-start;
+    margin: 24px 0 0;
+    max-width: none;
+    padding: 27px 0 0;
+  }
+
+  .latest_release_buttons {
+    margin: 9px 0 0;
+    max-width: 338px;
+  }
+  /* MUSIC SECTION END */
   /* Forældrediven centrerer iframe-elementet. */
   .bandcamp_player_desktop {
     display: flex;
