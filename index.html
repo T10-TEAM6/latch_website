@@ -53,59 +53,72 @@
       </div>
     </section>
     <!-- Albumkarrusel i musiksektionen -->
-    <section class="music_section">
+    <section class="music_section" id="music">
       <h2>Music</h2>
-      <div class="music_karrusel_wrapper">
-        <ul class="music_karrusel">
-          <li class="album_cards">
-            <img src="img/transfusion_ep.webp" alt="Transfusion_EP" />
-            <h3>Transfusion EP</h3>
-            <p>Chrivu / LTH003 / LATCh</p>
-          </li>
-          <li class="album_cards">
-            <img src="img/tokuni_ep.webp" alt="Tokuni_EP" />
-            <h3>Tokuni 特 EP</h3>
-            <p>Leanca / LTH001 / LATCh</p>
-          </li>
-          <li class="album_cards">
-            <img src="img/resonance_of_muted_joy.webp" alt="Resonance_of_Muted_Joy" />
-            <h3>Resonance of Muted Joy</h3>
-            <p>Vlad Arapasu / LTH006 / LATCh</p>
-          </li>
-          <li class="album_cards">
-            <img src="img/sunset_ep.webp" alt="Sunset_EP" />
-            <h3>Sunset EP</h3>
-            <p>VENDi / LTH004 / LATCh</p>
-          </li>
-          <li class="album_cards">
-            <img src="img/karmico_ep.webp" alt="Karmico_EP" />
-            <h3>Karmico EP</h3>
-            <p>Arp / LATCh</p>
-          </li>
-        </ul>
-      </div>
       <!-- Seneste udgivelse med tilhørende knapper. -->
       <div class="latest_release">
         <p class="latest_release_label">LATEST RELEASE</p>
-      </div>
-      <!-- Bandcamp-player. -->
-      <div class="bandcamp_player">
-        <div class="iframe_div">
-          <iframe src="https://bandcamp.com/EmbeddedPlayer/album=2163347561/size=large/bgcol=333333/linkcol=ffffff/tracklist=false/transparent=true/" seamless>
-            <a href="https://latchrecords.bandcamp.com/album/karmico">Karmico by Arp</a>
-          </iframe>
+        <!-- Bandcamp-player. -->
+        <div class="bandcamp_player">
+          <div class="iframe_div">
+            <iframe src="https://bandcamp.com/EmbeddedPlayer/album=2163347561/size=large/bgcol=333333/linkcol=ffffff/tracklist=false/transparent=true/" seamless>
+              <a href="https://latchrecords.bandcamp.com/album/karmico">Karmico by Arp</a>
+            </iframe>
+          </div>
+        </div>
+        <div class="latest_release_buttons">
+          <!-- <a class="latest_release_bandcamp_btn" href="https://latchrecords.bandcamp.com/album/karmico"> BANDCAMP </a> -->
+          <a class="latest_release_vinyl_btn" href="https://latchrecords.bandcamp.com/merch"> VINYL </a>
         </div>
       </div>
-      <div class="bandcamp_player_desktop">
-        <div class="iframe_div">
-          <iframe src="https://bandcamp.com/EmbeddedPlayer/album=2163347561/size=large/bgcol=333333/linkcol=ffffff/tracklist=false/artwork=small/track=2572166840/transparent=true/" seamless>
-            <a href="https://latchrecords.bandcamp.com/album/karmico">Karmico by Arp</a>
-          </iframe>
+      <div class="music_catalog">
+        <h3>CATALOG</h3>
+        <div class="music_karrusel_wrapper">
+          <ul class="music_karrusel">
+            <li class="album_cards">
+              <img src="img/transfusion_ep.webp" alt="Transfusion_EP" />
+              <h3>Transfusion EP</h3>
+              <p>Chrivu / LTH003 / LATCh</p>
+            </li>
+            <li class="album_cards">
+              <img src="img/tokuni_ep.webp" alt="Tokuni_EP" />
+              <h3>Tokuni 特 EP</h3>
+              <p>Leanca / LTH001 / LATCh</p>
+            </li>
+            <li class="album_cards">
+              <img src="img/resonance_of_muted_joy.webp" alt="Resonance_of_Muted_Joy" />
+              <h3>Resonance of Muted Joy</h3>
+              <p>Vlad Arapasu / LTH006 / LATCh</p>
+            </li>
+            <li class="album_cards">
+              <img src="img/sunset_ep.webp" alt="Sunset_EP" />
+              <h3>Sunset EP</h3>
+              <p>VENDi / LTH004 / LATCh</p>
+            </li>
+          </ul>
         </div>
+        <a class="view_all" href="https://latchrecords.bandcamp.com/music">VIEW ALL</a>
       </div>
-      <div class="latest_release_buttons">
-        <!-- <a class="latest_release_bandcamp_btn" href="https://latchrecords.bandcamp.com/album/karmico"> BANDCAMP </a> -->
-        <a class="latest_release_vinyl_btn" href="https://latchrecords.bandcamp.com/merch"> VINYL </a>
+    </section>
+    <!-- Swipe through the featured artists. -->
+    <section class="artists_section" id="artists">
+      <h2>ARTISTS</h2>
+      <a class="view_all" href="#artists">VIEW ALL</a>
+      <div class="artists_viewport">
+        <ul class="artists_karrusel">
+          <li class="artist_cards">
+            <img src="img/artist_leanca.webp" alt="Leanca" />
+            <h3>LEANCA</h3>
+          </li>
+          <li class="artist_cards">
+            <img src="img/artist_catalina.webp" alt="Catalina" />
+            <h3>CATALINA</h3>
+          </li>
+          <li class="artist_cards">
+            <img src="img/artist_rqz.webp" alt="RQZ" />
+            <h3>RQZ</h3>
+          </li>
+        </ul>
       </div>
     </section>
     <!-- EVENTS SECTION START: Events carousel -->
@@ -116,6 +129,7 @@
       <div class="events_viewport">
         <div class="events_karrusel">
           <article class="event_cards event_cards_dec_15">
+            <img class="event_image" src="img/event_latch_release_party.webp" alt="Crowd at the LATCh release party" />
             <div class="event_date">
               <p class="event_month">DEC</p>
               <p class="event_day">15</p>
@@ -123,9 +137,9 @@
             <h3 class="event_title">latch, release party</h3>
             <p class="event_location">Copenhagen, DK</p>
             <button class="event_tickets_btn" type="button">SEE MORE</button>
-            <img class="event_image" src="img/event_latch_release_party.webp" alt="Crowd at the LATCh release party" />
           </article>
           <article class="event_cards event_cards_jan_10">
+            <img class="event_image" src="img/event_art_gallery_live_music.webp" alt="Dani Labb and Dudau event poster" />
             <div class="event_date">
               <p class="event_month">JAN</p>
               <p class="event_day">10</p>
@@ -133,9 +147,9 @@
             <h3 class="event_title">ART GALLERY &amp; LIVE MUSIC</h3>
             <p class="event_location">Copenhagen, DK</p>
             <button class="event_tickets_btn" type="button">SEE MORE</button>
-            <img class="event_image" src="img/event_art_gallery_live_music.webp" alt="Dani Labb and Dudau event poster" />
           </article>
           <article class="event_cards event_cards_jan_28">
+            <img class="event_image" src="img/event_sonohat_vlad_live.webp" alt="Sonohat and Vlad performing live" />
             <div class="event_date">
               <p class="event_month">JAN</p>
               <p class="event_day">28</p>
@@ -143,7 +157,6 @@
             <h3 class="event_title">SONOHAT &amp; VLAD LIVE</h3>
             <p class="event_location">Copenhagen, DK</p>
             <button class="event_tickets_btn" type="button">SEE MORE</button>
-            <img class="event_image" src="img/event_sonohat_vlad_live.webp" alt="Sonohat and Vlad performing live" />
           </article>
         </div>
       </div>

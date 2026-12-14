@@ -241,10 +241,16 @@ body {
   width: 100%;
 }
 
-.latest_release_label {
+.latest_release_label,
+.music_catalog h3 {
   height: 21px;
   margin: 0 0 7px;
   width: 120px;
+}
+
+.music_catalog h3 {
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .latest_release_buttons {
@@ -253,6 +259,10 @@ body {
   margin: 9px auto 0;
   max-width: 354px;
   width: 100%;
+}
+
+.music_catalog {
+  margin-top: 27px;
 }
 
 .latest_release_bandcamp_btn,
@@ -264,7 +274,7 @@ body {
   justify-content: center;
 }
 
-/* EVENTS SECTION START: Events carousel and card layout */
+/* EVENTS SECTION START: Eventkarrusel og kortlayout */
 .events_section {
   padding: 27px 11px 0;
 }
@@ -299,16 +309,7 @@ body {
 }
 
 .event_date {
-  align-items: center;
-  display: flex;
-  flex-direction: row;
-  gap: 4px;
   margin-top: 8px;
-}
-
-.event_month,
-.event_day {
-  margin: 0;
 }
 
 .event_title {
@@ -325,7 +326,49 @@ body {
   width: 100%;
 }
 
-/* EVENTS SECTION END */
+/* EVENTS SECTION SLUT */
+/* Horizontal artist carousel and portrait cards. */
+.artists_section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  margin: 32px 8px 0;
+}
+
+.artists_section h2,
+.artists_section > .view_all {
+  grid-row: 1;
+}
+
+.artists_section > .view_all {
+  display: none;
+}
+
+.artists_viewport {
+  grid-column: 1 / -1;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.artists_karrusel {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: max-content;
+}
+
+.artist_cards {
+  flex: 0 0 168px;
+}
+
+.artist_cards img {
+  display: block;
+  height: 251px;
+  object-fit: cover;
+  width: 100%;
+}
+
 /* MERCHANDISE SECTION START: Placering af billede og shopknap */
 .merchandise_section {
   display: flex;

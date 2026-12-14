@@ -179,10 +179,6 @@
 
 /* Albumtitler og artistnavne følger Figmaens Blinker-typografi. */
 .album_cards h3 {
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 0.98px;
-  line-height: 25px;
   margin: 17px 0 0;
 }
 
@@ -225,6 +221,28 @@
   background-color: #202020;
 }
 
+.view_all {
+  align-items: center;
+  background-color: #060606;
+  border: 1px solid #889eb0;
+  border-radius: 3px;
+  color: #f5f5f5;
+  display: flex;
+  font-family: "Blinker";
+  font-size: 14px;
+  height: 55px;
+  justify-content: space-between;
+  letter-spacing: 0.98px;
+  padding: 0 10px;
+  text-decoration: none;
+  width: 286px;
+}
+
+.view_all::after {
+  color: #889eb0;
+  content: "→";
+  font-size: 20px;
+}
 .iframe_div iframe {
   border: 0;
 }
@@ -269,16 +287,6 @@
   line-height: 20px;
 }
 
-.event_title {
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 25px;
-}
-
-.event_cards_jan_28 .event_title {
-  font-size: 18px;
-}
-
 .event_location {
   font-size: 14px;
   font-weight: 400;
@@ -299,6 +307,42 @@
   font-weight: 400;
   justify-content: center;
   text-decoration: none;
+}
+
+/* Artist names follow the carousel card typography. */
+.artists_section {
+  color: #f5f5f5;
+  font-family: "Blinker";
+}
+
+.artists_section h2 {
+  font-family: "Bebas Neue";
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 34px;
+  margin: 0 0 24px;
+}
+
+.artist_cards h3 {
+  margin: 8px 0 0;
+}
+
+/* Card headings share the bordered label typography. */
+.latest_release_label,
+.music_catalog h3,
+.album_cards h3,
+.event_title,
+.artist_cards h3 {
+  align-items: center;
+  border: 1px solid #889eb0;
+  color: #f5f5f5;
+  display: flex;
+  font-family: "Blinker";
+  font-size: 14px;
+  font-weight: 300;
+  justify-content: center;
+  letter-spacing: normal;
+  line-height: 20px;
 }
 
 /* EVENTS SECTION END */
@@ -328,6 +372,11 @@
 .footer_section {
   color: #f5f5f5;
   font-family: "Blinker";
+}
+
+/* Matches the footer logo color supplied from the prototype. */
+.footer_logo {
+  filter: brightness(12.55%);
 }
 
 .footer_contact,

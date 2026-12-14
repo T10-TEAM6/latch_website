@@ -32,6 +32,11 @@ document.querySelectorAll(".nav_list a").forEach((link) => {
   });
 });
 
+// The hero music button opens the music section.
+document.querySelector(".hero_music_btn").addEventListener("click", () => {
+  window.location.hash = "music";
+});
+
 // Escape lukker menuen fra tastaturet.
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") {

@@ -191,22 +191,56 @@
 @media (min-width: 865px) {
   /* Musiksektionens symmetriske indrykning og desktopoverskrift. */
   .music_section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 48px;
+    grid-template-areas:
+      "title title"
+      "release catalog";
+    align-items: start;
     padding: 0 18px;
   }
 
-  .music_section h2 {
+  .music_section > h2 {
+    grid-area: title;
     margin-left: 9px;
+  }
+
+  /* MUSIC SECTION START: Left align latest release and vinyl on desktop */
+  .latest_release {
+    grid-area: release;
+    align-items: flex-start;
+    margin: 0;
+    max-width: none;
+    padding: 0;
+  }
+
+  .music_catalog {
+    grid-area: catalog;
+    margin-top: 0;
+  }
+
+  .music_catalog h3 {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .music_karrusel_wrapper {
+    width: 100%;
   }
 
   /* Karrusellen bliver en række på desktop. */
   .music_karrusel {
-    justify-content: space-between;
-    overflow-x: visible;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    overflow: visible;
     scroll-snap-type: none;
   }
 
   .album_cards {
     flex: 0 0 240px;
+    width: 100%;
   }
 
   .album_cards img {
@@ -214,30 +248,29 @@
     height: 227px;
   }
 
-  /* MUSIC SECTION START: Left align latest release and vinyl on desktop */
-  .latest_release {
-    align-items: flex-start;
-    margin: 24px 0 0;
-    max-width: none;
-    padding: 27px 0 0;
+  .bandcamp_player {
+    margin-top: 0;
   }
 
   .latest_release_buttons {
     margin: 9px 0 0;
     max-width: 338px;
   }
+
+  .view_all {
+    margin-top: 24px;
+  }
   /* MUSIC SECTION END */
   /* Forældrediven centrerer iframe-elementet. */
   .bandcamp_player_desktop {
-    display: flex;
-    justify-content: center;
+    display: none;
   }
 
   .bandcamp_player {
-    display: none;
+    display: flex;
+    justify-content: center;
   }
 }
-
 /* Pauser tickerbevægelsen ved brugerens valg om reduceret bevægelse. */
 @media (prefers-reduced-motion: reduce) {
   .ticker_track {
@@ -266,35 +299,21 @@
     text-transform: lowercase;
   }
 
-  .events_viewport {
-    margin: 0 0 0 57px;
-    overflow: visible;
-    position: relative;
-    max-width: 1547px;
-  }
-
   /* The timeline and its active segment match the desktop prototype. */
-  .events_viewport::before,
-  .events_viewport::after {
-    content: "";
-    left: -42px;
-    position: absolute;
-    top: 0;
-    width: 9px;
-  }
-
-  .events_viewport::before {
-    background-color: #141414;
-    height: 1017px;
-  }
-
-  .events_viewport::after {
-    background-color: #7c90a0;
-    height: 257px;
-    opacity: 0.86;
+  .events_viewport {
+    height: 692px;
+    direction: rtl;
+    margin: 0 0 0 57px;
+    max-width: 1547px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    position: relative;
+    scrollbar-color: #7c90a0 #141414;
+    scrollbar-width: thin;
   }
 
   .events_karrusel {
+    direction: ltr;
     display: flex;
     flex-direction: column;
     gap: 0;
@@ -341,12 +360,8 @@
   }
 
   .event_title {
-    font-family: "Bebas Neue";
-    font-size: 32px;
-    font-weight: 400;
     grid-column: 2;
     grid-row: 1;
-    line-height: normal;
     margin: 0;
   }
 
@@ -368,7 +383,6 @@
   }
 
   .event_cards_jan_28 .event_title {
-    font-size: 32px;
     margin-top: 2px;
   }
 
@@ -459,6 +473,31 @@
     bottom: 0;
   }
   /* EVENTS SECTION END */
+  .artists_section {
+    margin: 80px 44px 0;
+  }
+
+  .artists_section > .view_all {
+    display: flex;
+    grid-column: 2;
+    margin-top: 0;
+  }
+
+  .artists_karrusel {
+    gap: 32px;
+  }
+
+  .artist_cards {
+    flex: 0 0 271px;
+  }
+
+  .artist_cards img {
+    height: 407px;
+  }
+
+  .artist_cards h3 {
+    margin-top: 13px;
+  }
   /* MERCHANDISE SECTION START: Indhold i to kolonner */
   .merchandise_section {
     align-items: center;
