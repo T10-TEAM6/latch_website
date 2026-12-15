@@ -29,6 +29,11 @@ body {
   max-width: 100%;
 }
 
+.site_header nav > a > img {
+  width: 120px;
+  height: auto;
+}
+
 .site_header .menu_toggle img {
   width: 63px;
   height: auto;

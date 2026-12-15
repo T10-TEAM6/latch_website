@@ -59,7 +59,7 @@
 }
 
 .nav_list a {
-  color: #889eb0;
+  color: #ffffff;
   font-family: "Blinker";
   font-size: 24px;
   font-weight: 300;
@@ -185,7 +185,6 @@ h2 {
 
 /* Album titles and artist names follow Figma's Blinker typography. */
 
-
 .album_cards p {
   font-size: 14px;
   font-weight: 400;
@@ -270,7 +269,6 @@ h2 {
   font-family: "Blinker";
 }
 
-
 .event_date {
   color: #f5f5f5;
   font-size: 14px;
@@ -321,9 +319,6 @@ h2 {
   font-family: "Blinker";
 }
 
-
-
-
 /* Card headings share the bordered label typography. */
 .latest_release_label,
 .music_catalog h3,
@@ -346,9 +341,6 @@ h2 {
   font-family: "Blinker";
 }
 
-
-
-
 /* MERCHANDISE SECTION END */
 /* FOOTER SECTION START: Contact text and social icons */
 .footer_section {
@@ -366,6 +358,5 @@ h2 {
   font-size: 14px;
   line-height: 20px;
 }
-
 
 /* FOOTER SECTION END */
