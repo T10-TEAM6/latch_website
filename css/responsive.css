@@ -283,20 +283,40 @@
     width: 100%;
   }
 
-  /* Display the carousel cards in a row on desktop. */
+  /* Display the complete catalog in one desktop row. */
+  .music_catalog {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+  }
+
+  .music_karrusel_wrapper {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .music_catalog > .view_all {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+  }
+
   .music_karrusel {
-    justify-content: space-between;
+    display: grid;
+    gap: clamp(16px, 2.5vw, 40px);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     overflow: visible;
     scroll-snap-type: none;
   }
 
   .album_cards {
-    flex: 0 0 240px;
+    min-width: 0;
   }
 
   .album_cards img {
-    width: 229px;
-    height: 227px;
+    aspect-ratio: 1;
+    height: auto;
+    width: 100%;
   }
 
   /* Place the release section after the catalog on desktop. */
@@ -316,17 +336,16 @@
     width: fit-content;
   }
 
-  h3 {
-    margin: 0 0 62px;
+  .music_catalog h3,
+  .latest_release_label {
+    margin: 0 0 32px;
   }
 
   .latest_release_buttons a {
     height: 79px;
   }
 
-  .view_all {
-    margin-top: 24px;
-  }
+
   /* MUSIC SECTION END */
 }
 /* Pause the ticker when reduced motion is requested. */

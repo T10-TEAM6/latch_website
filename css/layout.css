@@ -316,20 +316,10 @@ h3 {
   margin: 0 0 7px;
 }
 
-.latest_release_label,
-.music_catalog h3,
-.album_cards h3,
-.event_title,
-.artist_cards h3 {
-  align-items: center;
-  display: flex;
-  justify-content: center;
-}
 
 .latest_release_label,
 .music_catalog h3 {
-  height: 21px;
-  width: 120px;
+  width: fit-content;
 }
 
 .music_catalog h3 {
@@ -338,8 +328,8 @@ h3 {
 }
 
 .album_cards h3 {
-  margin: 17px 0 0;
-  width: fit-content;
+  margin: 8px 0 0;
+  overflow-wrap: anywhere;
 }
 
 .latest_release_buttons {
@@ -454,9 +444,10 @@ h3 {
 
 .artists_viewport {
   grid-column: 1 / -1;
+  min-width: 0;
   overflow-x: auto;
   overflow-y: hidden;
-  padding-bottom: 16px;
+  padding-bottom: 8px;
 }
 
 .artists_karrusel {
