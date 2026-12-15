@@ -13,5 +13,11 @@ body {
   color: #ffffff;
 }
 
+/* Set the scrollbar colors and width for the website. */
+:root {
+  scrollbar-color: #7c90a0 #141414;
+  scrollbar-width: thin;
+}
+
 /* Mobile-first styles are the base; wider screens use media queries. */
 /* Add all media queries in responsive.css. */

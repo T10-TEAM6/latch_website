@@ -159,12 +159,101 @@
   }
 }
 
+<<<<<<< HEAD
 @media (min-width: 865px) and (max-width: 1250px) {
   /* Keep the stacked release layout within the player width before the desktop grid fits. */
+=======
+
+
+@media (min-width: 865px) and (max-width: 1042px) {
+  /* Keep the stacked release layout within the existing wider layout width. */
+>>>>>>> a25bca0a299c61f6a62b50beb2bc8f11da7b2c4f
   .latest_release_layout {
-    margin-left: auto;
-    margin-right: auto;
     max-width: 700px;
+  }
+
+  .latest_release_buttons {
+    max-width: none;
+  }
+}
+
+@media (min-width: 1043px) {
+  /* Use the desktop release layout when the other sections switch to desktop. */
+  .latest_release_section {
+    margin-top: 87px;
+  }
+
+  .latest_release {
+    align-items: flex-start;
+    margin: 0;
+    max-width: none;
+    padding: 0;
+  }
+
+  .latest_release_label {
+    border: 0;
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+    height: auto;
+    justify-content: initial;
+    letter-spacing: 2.88px;
+    line-height: normal;
+    width: fit-content;
+  }
+
+  .latest_release_layout {
+    align-items: start;
+    column-gap: 6%;
+    display: grid;
+    grid-template-columns: minmax(0, 50fr) minmax(0, 44fr);
+    grid-template-rows: minmax(min-content, 1fr) 241px;
+    margin: 0;
+    max-width: 1400px;
+    row-gap: 0;
+  }
+
+  .latest_release_cover {
+    align-self: start;
+    grid-column: 1;
+    grid-row: 1 / 3;
+    height: auto;
+    width: 100%;
+  }
+
+  .latest_release_details {
+    align-self: start;
+    grid-column: 2;
+    grid-row: 1;
+    margin-top: 0;
+  }
+
+  .latest_release_title,
+  .latest_release_artist {
+    display: block;
+  }
+
+  .latest_release_buttons {
+    display: grid;
+    gap: 42px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 28px 0 0;
+    max-width: 700px;
+    width: 100%;
+  }
+
+  .latest_release_layout .bandcamp_player {
+    grid-column: 2;
+    grid-row: 2;
+    justify-content: flex-start;
+    margin-top: 0;
+    max-width: 700px;
+    width: 100%;
+  }
+
+  .latest_release_layout .bandcamp_player .iframe_div {
+    height: 241px;
+    width: 100%;
   }
 }
 
@@ -176,8 +265,7 @@
     grid-template-areas:
       "title"
       "catalog"
-      "release"
-      "release_layout";
+      "release";
     align-items: start;
     padding: 0 62px;
   }
@@ -218,16 +306,11 @@
     height: 227px;
   }
 
-  /* MUSIC SECTION START: Left align latest release and vinyl on desktop */
-  .latest_release {
+  /* Place the release section after the catalog on desktop. */
+  .latest_release_section {
     grid-area: release;
-    align-items: flex-start;
-    margin: 87px 0 0;
-    max-width: none;
-    padding: 0;
   }
 
-  .latest_release_label,
   .music_catalog h3 {
     border: 0;
     display: block;
@@ -244,6 +327,7 @@
     margin: 0 0 62px;
   }
 
+<<<<<<< HEAD
   .latest_release_layout {
     align-items: start;
     column-gap: 16%;
@@ -282,33 +366,17 @@
     max-width: 700px;
   }
 
+=======
+>>>>>>> a25bca0a299c61f6a62b50beb2bc8f11da7b2c4f
   .latest_release_buttons a {
     height: 79px;
-  }
-
-  .bandcamp_player {
-    margin-top: 0;
   }
 
   .view_all {
     margin-top: 24px;
   }
   /* MUSIC SECTION END */
-  /* The release layout places the shared player below the release details. */
-  .latest_release_layout .bandcamp_player {
-    display: flex;
-    grid-column: 2;
-    grid-row: 2;
-    justify-content: flex-start;
-    margin-top: 0;
-    max-width: 700px;
-    width: 100%;
-  }
 
-  .latest_release_layout .bandcamp_player .iframe_div {
-    height: 241px;
-    width: 100%;
-  }
 }
 /* Pause the ticker when reduced motion is requested. */
 @media (prefers-reduced-motion: reduce) {
@@ -340,6 +408,7 @@
       text-transform: lowercase;
     }
 
+<<<<<<< HEAD
     /* The timeline and its active segment match the desktop prototype. */
     .events_viewport {
       height: auto;
@@ -348,6 +417,19 @@
       overflow: visible;
       position: relative;
     }
+=======
+  /* The timeline and its active segment match the desktop prototype. */
+  .events_viewport {
+    direction: rtl;
+    height: 692px;
+    margin: 0 0 0 42px;
+    max-width: 1547px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    position: relative;
+    scrollbar-width: thin;
+  }
+>>>>>>> a25bca0a299c61f6a62b50beb2bc8f11da7b2c4f
 
     .events_karrusel {
       direction: ltr;
