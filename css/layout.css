@@ -245,6 +245,19 @@ body {
   width: 100%;
 }
 
+/* Keep the release section within the Music section. */
+.latest_release_section {
+  min-width: 0;
+  width: 100%;
+}
+
+/* Keep the cover, details and player within the mobile layout. */
+.latest_release_layout {
+  margin: 0 auto;
+  max-width: 354px;
+  width: 100%;
+}
+
 .latest_release_cover {
   display: block;
   height: auto;
@@ -282,7 +295,7 @@ body {
 .bandcamp_player .iframe_div {
   height: 241px;
   position: relative;
-  width: 340px;
+  width: 100%;
 }
 
 .iframe_div iframe {

@@ -42,7 +42,7 @@
       </div>
     </section>
     <!-- Album carousel in the Music section. -->
-    <section class="music_section" id="music">
+    <section class="music_section">
       <h2>Music</h2>
       <div class="music_catalog">
         <h3>CATALOG</h3>
@@ -72,35 +72,39 @@
         </div>
         <a class="view_all" href="https://latchrecords.bandcamp.com/music">VIEW ALL</a>
       </div>
-      <!-- Latest release details and buttons. -->
-      <div class="latest_release">
-        <h3 class="latest_release_label">LATEST RELEASE</h3>
-      </div>
-      <!-- Bandcamp player. -->
-      <!-- Desktop release artwork, details, links, and music player. -->
-      <div class="latest_release_layout">
-        <img class="latest_release_cover" src="img/karmico_ep_cover.webp" alt="karmico_ep_cover" />
-        <div class="latest_release_details">
-          <!-- <p class="latest_release_code">LT003 / 2025</p> -->
-          <p class="latest_release_title">Karmico EP</p>
-          <p class="latest_release_artist">Arp</p>
-          <div class="latest_release_buttons">
-            <a class="latest_release_vinyl_btn" href="https://latchrecords.bandcamp.com/merch">VINYL</a>
-            <a class="latest_release_bandcamp_btn" href="https://latchrecords.bandcamp.com/album/karmico">DIGITAL</a>
-            <!-- <a class="latest_release_bandcamp_btn" href="https://latchrecords.bandcamp.com/album/karmico"> BANDCAMP </a> -->
+      <!-- LATEST RELEASE SECTION START -->
+      <section class="latest_release_section">
+        <!-- Latest release details and buttons. -->
+        <div class="latest_release">
+          <h3 class="latest_release_label">LATEST RELEASE</h3>
+        </div>
+        <!-- Bandcamp player. -->
+        <!-- Desktop release artwork, details, links, and music player. -->
+        <div class="latest_release_layout">
+          <img class="latest_release_cover" src="img/karmico_ep_cover.webp" alt="karmico_ep_cover" />
+          <div class="latest_release_details">
+            <!-- <p class="latest_release_code">LT003 / 2025</p> -->
+            <p class="latest_release_title">Karmico EP</p>
+            <p class="latest_release_artist">Arp</p>
+            <div class="latest_release_buttons">
+              <a class="latest_release_vinyl_btn" href="https://latchrecords.bandcamp.com/merch">VINYL</a>
+              <a class="latest_release_bandcamp_btn" href="https://latchrecords.bandcamp.com/album/karmico">DIGITAL</a>
+              <!-- <a class="latest_release_bandcamp_btn" href="https://latchrecords.bandcamp.com/album/karmico"> BANDCAMP </a> -->
+            </div>
+          </div>
+          <!-- The shared Bandcamp player does not repeat the separate cover image. -->
+          <!-- Mobile and desktop use the same Bandcamp player. -->
+          <!-- The same iframe also serves desktop. -->
+          <div class="bandcamp_player">
+            <div class="iframe_div">
+              <iframe src="https://bandcamp.com/EmbeddedPlayer/album=2163347561/size=large/bgcol=333333/linkcol=ffffff/artwork=none/transparent=true/" seamless>
+                <a href="https://latchrecords.bandcamp.com/album/karmico">Karmico by Arp</a>
+              </iframe>
+            </div>
           </div>
         </div>
-        <!-- The shared Bandcamp player does not repeat the separate cover image. -->
-        <!-- Mobile and desktop use the same Bandcamp player. -->
-        <!-- The same iframe also serves desktop. -->
-        <div class="bandcamp_player">
-          <div class="iframe_div">
-            <iframe src="https://bandcamp.com/EmbeddedPlayer/album=2163347561/size=large/bgcol=333333/linkcol=ffffff/artwork=none/transparent=true/" seamless>
-              <a href="https://latchrecords.bandcamp.com/album/karmico">Karmico by Arp</a>
-            </iframe>
-          </div>
-        </div>
-      </div>
+      </section>
+      <!-- LATEST RELEASE SECTION END -->
     </section>
     <!-- Swipe through the featured artists. -->
     <section class="artists_section" id="artists">
