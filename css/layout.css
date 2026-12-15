@@ -451,6 +451,7 @@ h3 {
   grid-column: 1 / -1;
   overflow-x: auto;
   overflow-y: hidden;
+  padding-bottom: 16px;
 }
 
 .artists_karrusel {
