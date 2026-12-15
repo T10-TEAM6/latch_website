@@ -1,10 +1,16 @@
-/* Fælles grundgrid for sidens hoveddele */
+/* Shared base grid for the main page sections. */
+/* website is "mobile-first" */
 body {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
 }
 
-/* Headerens layout */
+.site_header {
+  position: relative;
+  z-index: 2;
+}
+
+/* Header layout. */
 .site_header nav {
   display: flex;
   justify-content: space-between;
@@ -12,6 +18,10 @@ body {
   position: relative;
   height: 128px;
   margin: 0;
+}
+
+.site_header .menu_toggle {
+  padding: 0;
 }
 
 .site_header img {
@@ -24,7 +34,7 @@ body {
   height: auto;
 }
 
-/* Den åbne menu følger header rammens mål og placering på mobil. */
+/* On mobile, the open menu follows the header frame dimensions and position. */
 .nav_list {
   position: fixed;
   top: 0;
@@ -39,7 +49,7 @@ body {
 }
 
 .nav_list.open {
-  /* Klassen open viser menuen, når der trykkes på knappen. */
+  /* The open class displays the menu after the button is pressed. */
   display: block;
 }
 
@@ -65,7 +75,7 @@ body {
   padding-bottom: 0;
 }
 
-/* Lukknappen placeres efter X-knappen i Figma-rammen. */
+/* Place the close button at the X button position in the Figma frame. */
 .close_btn {
   display: none;
   position: fixed;
@@ -77,56 +87,60 @@ body {
   padding: 0;
 }
 
-/* Klassen open viser lukknappen, når nav_list er udvidet. */
+/* The open class displays the close button when nav_list is expanded. */
 .close_btn.open {
   display: block;
 }
 
-/* Billedet fylder lukknappens klikbare areal. */
+/* The image fills the close button's clickable area. */
 .close_btn img {
   display: block;
   width: 100%;
   height: 100%;
 }
 
-/* Attributten aria-expanded skjuler burgerknappen, når menuen er åben. */
+/* The aria-expanded attribute hides the menu button when the menu is open. */
 .menu_toggle[aria-expanded="true"] {
   display: none;
 }
 
-/* Højder og placeringer følger mobilrammen i Figma. */
+/* Heights and positions follow the mobile frame in Figma. */
+/* The hero fills the screen below the header on mobile. */
+/* The hero extends past the body gutters to reach both viewport edges. */
 .hero_section {
-  height: 724px;
+  height: calc(100svh - 128px);
+  margin-left: -15px;
+  margin-right: -15px;
   position: relative;
 }
 
 /* The animation fills the hero behind its content. */
 .hero_section .hero_animation {
-  height: 100%;
+  height: calc(100% + 128px);
   left: 0;
   position: absolute;
-  top: 0;
+  top: -128px;
   width: 100%;
 }
 
 .hero_title {
   align-items: center;
   display: flex;
-  height: 63px;
+  height: 57px;
   justify-content: center;
   left: 50%;
   position: absolute;
-  top: 203px;
+  top: 28%;
   transform: translateX(-50%);
-  width: 307px;
+  width: 255px;
 }
 
 .hero_section > p {
   left: 50%;
   position: absolute;
-  top: 303px;
+  top: 42%;
   transform: translateX(-50%);
-  width: 335px;
+  width: 183px;
 }
 
 .hero_buttons {
@@ -137,9 +151,16 @@ body {
   justify-content: center;
   left: 50%;
   position: absolute;
-  top: 536px;
+  top: 74%;
   transform: translateX(-50%);
-  width: 354px;
+  width: 100%;
+}
+
+.hero_music_btn,
+.hero_events_btn {
+  align-items: center;
+  display: flex;
+  justify-content: center;
 }
 
 .hero_music_btn {
@@ -160,8 +181,9 @@ body {
   left: 0;
   overflow: hidden;
   position: absolute;
-  top: 677px;
+  top: auto;
   width: 100%;
+  bottom: 31px;
 }
 
 .ticker_track {
@@ -176,13 +198,17 @@ body {
   margin: 0;
 }
 
-/* Musiksektionens placering og albumkarrusel */
+/* Music section placement and album carousel. */
 .music_section {
   /* padding: 21px 8px 0; */
   position: relative;
 }
 
-/* Albumkortene kan rulle vandret og snapper blødt på plads. */
+.music_section h2 {
+  margin: 0 0 13px 3px;
+}
+
+/* Album cards scroll horizontally and snap into place. */
 .music_karrusel {
   display: flex;
   gap: 32px;
@@ -193,7 +219,7 @@ body {
   scroll-snap-type: x proximity;
 }
 
-/* Kortbredden giver plads til en delvis visning af næste album. */
+/* Card width leaves part of the next album visible. */
 .album_cards {
   flex: 0 0 140px;
   scroll-snap-align: start;
@@ -206,7 +232,11 @@ body {
   width: 140px;
 }
 
-/* Rammen og knapperne følger målene i Figma. */
+.album_cards p {
+  margin: 5px 0 0;
+}
+
+/* The frame and buttons follow the Figma dimensions. */
 .latest_release {
   align-items: center;
   display: flex;
@@ -217,9 +247,39 @@ body {
   padding: 27px 15px 0;
   width: 100%;
 }
-/* bandcamp player layout */
+
+.latest_release_cover {
+  display: block;
+  height: auto;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Mobile hides the release title and artist; desktop shows both. */
+.latest_release_title,
+.latest_release_artist {
+  display: none;
+}
+
+.latest_release_code {
+  margin: 0 0 5px;
+}
+
+.latest_release_title {
+  margin: 2px 0 0;
+}
+
+.latest_release_artist {
+  margin: 0;
+}
+
+/* Bandcamp player layout. */
+/* Center the Bandcamp player through its wrapper on narrow screens. */
+/* The player wrapper centers the player at the breakpoint. */
 .bandcamp_player {
   margin-top: 40px;
+  display: flex;
+  justify-content: center;
 }
 
 .bandcamp_player .iframe_div {
@@ -242,6 +302,16 @@ h3 {
 }
 
 .latest_release_label,
+.music_catalog h3,
+.album_cards h3,
+.event_title,
+.artist_cards h3 {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+.latest_release_label,
 .music_catalog h3 {
   height: 21px;
   width: 120px;
@@ -250,6 +320,11 @@ h3 {
 .music_catalog h3 {
   margin-left: auto;
   margin-right: auto;
+}
+
+.album_cards h3 {
+  margin: 17px 0 0;
+  width: fit-content;
 }
 
 .latest_release_buttons {
@@ -264,6 +339,15 @@ h3 {
   margin-top: 27px;
 }
 
+.view_all {
+  align-items: center;
+  display: flex;
+  height: 55px;
+  justify-content: space-between;
+  padding: 0 10px;
+  width: 286px;
+}
+
 .latest_release_bandcamp_btn,
 .latest_release_vinyl_btn {
   align-items: center;
@@ -273,7 +357,7 @@ h3 {
   justify-content: center;
 }
 
-/* EVENTS SECTION START: Eventkarrusel og kortlayout */
+/* EVENTS SECTION START: Event carousel and card layout */
 .events_section {
   padding: 27px 11px 0;
 }
@@ -325,12 +409,23 @@ h3 {
   width: 100%;
 }
 
-/* EVENTS SECTION SLUT */
+.event_tickets_btn,
+.shop_merch_btn {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+/* EVENTS SECTION END */
 /* Horizontal artist carousel and portrait cards. */
 .artists_section {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   margin: 32px 8px 0;
+}
+
+.artists_section h2 {
+  margin: 0 0 24px;
 }
 
 .artists_section h2,
@@ -361,6 +456,10 @@ h3 {
   flex: 0 0 168px;
 }
 
+.artist_cards h3 {
+  margin: 8px 0 0;
+}
+
 .artist_cards img {
   display: block;
   height: 251px;
@@ -368,12 +467,22 @@ h3 {
   width: 100%;
 }
 
-/* MERCHANDISE SECTION START: Placering af billede og shopknap */
+/* MERCHANDISE SECTION START: Image and shop button placement */
 .merchandise_section {
   display: flex;
   flex-direction: column;
   gap: 18px;
   margin: 56px 11px 0;
+}
+
+.merchandise_section h2 {
+  margin: 0;
+}
+
+.shop_merch_btn {
+  height: 48px;
+  max-width: 264px;
+  width: 100%;
 }
 
 .merchandise_image {
@@ -382,8 +491,8 @@ h3 {
   max-width: 100%;
 }
 
-/* MERCHANDISE SECTION SLUT */
-/* FOOTER SECTION START: Placering af logo og information */
+/* MERCHANDISE SECTION END */
+/* FOOTER SECTION START: Logo and information placement */
 .footer_section {
   align-items: flex-start;
   display: flex;
@@ -414,5 +523,6 @@ h3 {
   display: block;
   height: 29px;
   width: 29px;
+  object-fit: contain;
 }
-/* FOOTER SECTION SLUT */
+/* FOOTER SECTION END */

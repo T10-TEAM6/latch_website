@@ -1,16 +1,16 @@
-// Finder burgermenuens knapper og linkliste i HTML'en.
+// Find the menu buttons and link list in the HTML.
 const button = document.querySelector(".menu_toggle");
 const menu = document.querySelector(".nav_list");
 const closeButton = document.querySelector(".close_btn");
 
-// Lukker menuen og nulstiller knappernes status.
+// Close the menu and reset the button states.
 function closeMenu() {
   menu.classList.remove("open");
   button.setAttribute("aria-expanded", "false");
   closeButton.classList.remove("open");
 }
 
-// Burgerknappen åbner og lukker menuen.
+// The menu button opens and closes the menu.
 button.addEventListener("click", () => {
   const isOpen = menu.classList.toggle("open");
   button.setAttribute("aria-expanded", String(isOpen));
@@ -22,10 +22,10 @@ button.addEventListener("click", () => {
   }
 });
 
-// Lukknappen lukker den udvidede menu.
+// The close button closes the expanded menu.
 closeButton.addEventListener("click", closeMenu);
 
-// Et valgt menupunkt lukker menuen.
+// Selecting a navigation link closes the menu.
 document.querySelectorAll(".nav_list a").forEach((link) => {
   link.addEventListener("click", () => {
     closeMenu();
@@ -37,7 +37,7 @@ document.querySelector(".hero_music_btn").addEventListener("click", () => {
   window.location.hash = "music";
 });
 
-// Escape lukker menuen fra tastaturet.
+// Pressing Escape closes the menu.
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") {
     closeMenu();

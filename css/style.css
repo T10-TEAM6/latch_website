@@ -1,4 +1,4 @@
-/* Lokale fonte fra Figma-siden Final prototype. */
+/* Local fonts used in the Figma Final prototype. */
 @font-face {
   font-family: "Blinker";
   src: url("../fonts/Blinker-Light.ttf") format("truetype");
@@ -47,16 +47,15 @@
   font-display: swap;
 }
 
-/* Headerens udseende */
+/* Header appearance. */
 .site_header {
-  background-color: #080808;
+  background-color: transparent;
 }
 
 .site_header .menu_toggle {
   background: none;
   border: none;
   cursor: pointer;
-  padding: 0;
 }
 
 .nav_list a {
@@ -84,14 +83,14 @@
   border-bottom: none;
 }
 
-/* Klassen close_btn er gennemsigtig, så Figma-krydset står frit. */
+/* The transparent close button leaves the Figma X visible. */
 .close_btn {
   border: none;
   background: transparent;
   cursor: pointer;
 }
 
-/* Heroen bruger sidens mørke flade og lyse tekst. */
+/* The hero uses the site's dark surface and light text. */
 .hero_section {
   background-color: #080808;
   color: #f5f5f5;
@@ -103,35 +102,34 @@
   border: 0;
 }
 
+/* The title is live text in the dimensions of the Figma title frame. */
 .hero_title {
-  background-color: #060606;
-  color: #f5f5f5;
+  background-color: transparent;
+  color: #889eb0;
   font-family: "Bebas Neue";
-  font-size: 44px;
+  font-size: 24px;
   font-weight: 400;
-  letter-spacing: 1.5px;
+  letter-spacing: 0.44em;
 }
 
-/* Taglinen følger Figmaens Blinker-typografi. */
+/* The tagline follows the Blinker typography in Figma. */
 .hero_section > p {
-  color: #ffffff;
+  color: #dadada;
   font-family: "Blinker";
-  font-size: 20px;
-  font-weight: 400;
+  font-size: 10px;
+  font-weight: 300;
   line-height: normal;
+  text-align: center;
 }
 
-/* Begge hero-knapper følger prototypens ramme og typografi. */
+/* Both hero buttons follow the prototype's dimensions and typography. */
 .hero_music_btn,
 .hero_events_btn {
-  align-items: center;
   border: 1px solid #889eb0;
   border-radius: 3px;
   cursor: pointer;
-  display: flex;
   font-family: "Blinker";
   font-size: 12px;
-  justify-content: center;
   line-height: 22px;
 }
 
@@ -147,7 +145,7 @@
   font-weight: 300;
 }
 
-/* Tickerens font, farve og bevægelse følger Figma og den dokumenterede metode. */
+/* The ticker font, color, and movement follow Figma and the documented method. */
 .ticker_track {
   animation: ticker_move 36s linear infinite;
   color: #cdfb99;
@@ -160,53 +158,49 @@
   text-transform: uppercase;
 }
 
-/* Sporet flyttes én fuld bredde plus mellemrummet til næste spor. */
+/* Move the track by its full width plus the gap to the next track. */
 @keyframes ticker_move {
   to {
     transform: translateX(calc(-100% - var(--gap)));
   }
 }
 
-/* Musiksektionens farve og grundtypografi */
+/* Music section color and base typography. */
 .music_section {
   color: #f5f5f5;
   font-family: "Blinker";
 }
 
-/* Overskriften følger typografien i Figma. */
-.music_section h2 {
+/* The heading follows the typography in Figma. */
+/* All h2 elements share the Events heading style. */
+h2 {
+  color: #f5f5f5;
   font-family: "Bebas Neue";
   font-size: 32px;
   font-weight: 400;
-  margin: 0 0 13px 3px;
+  letter-spacing: 2.24px;
+  line-height: normal;
   text-transform: uppercase;
 }
 
-/* Albumtitler og artistnavne følger Figmaens Blinker-typografi. */
-.album_cards h3 {
-  margin: 17px 0 0;
-  width: fit-content;
-}
+/* Album titles and artist names follow Figma's Blinker typography. */
+
 
 .album_cards p {
   font-size: 14px;
   font-weight: 400;
   line-height: 20px;
-  margin: 5px 0 0;
 }
 
-/* Mærket bruger samme typografi og kantfarve som Figma. */
+/* The label uses the typography and border color from Figma. */
 .latest_release_label {
-  align-items: center;
   border: 1px solid #889eb0;
   color: #f5f5f5;
-  display: flex;
   font-size: 14px;
   font-weight: 300;
-  justify-content: center;
 }
 
-/* Knapperne følger musiksektionens eksisterende farver og Blinker-typografi. */
+/* The buttons use the existing Music section colors and Blinker typography. */
 .latest_release_bandcamp_btn,
 .latest_release_vinyl_btn {
   border: 1px solid #889eb0;
@@ -229,49 +223,36 @@
 
 .latest_release_cover {
   border: 1px solid #889eb0;
-  display: block;
-  height: auto;
-  object-fit: cover;
-  width: 100%;
 }
 
 .latest_release_code {
   color: #889eb0;
   font-size: 20px;
   line-height: 22px;
-  margin: 0 0 5px;
 }
 
 .latest_release_title {
   color: #f9f9f9;
-  font-size: 76px;
+  font-size: 24px;
   font-weight: 600;
   line-height: normal;
-  margin: 0;
 }
 
 .latest_release_artist {
   color: #ffffff;
-  font-size: 32px;
+  font-size: 14px;
   line-height: normal;
-  margin: 0;
 }
 
 .view_all {
-  align-items: center;
   background-color: #060606;
   border: 1px solid #889eb0;
   border-radius: 3px;
   color: #f5f5f5;
-  display: flex;
   font-family: "Blinker";
   font-size: 14px;
-  height: 55px;
-  justify-content: space-between;
   letter-spacing: 0.98px;
-  padding: 0 10px;
   text-decoration: none;
-  width: 286px;
 }
 
 .view_all::after {
@@ -283,20 +264,12 @@
   border: 0;
 }
 
-
 /* EVENTS SECTION START: Typography, colors, and button */
 .events_section {
   color: #f5f5f5;
   font-family: "Blinker";
 }
 
-.events_heading h2 {
-  font-family: "Bebas Neue";
-  font-size: 32px;
-  font-weight: 400;
-  letter-spacing: 2.24px;
-  text-transform: uppercase;
-}
 
 .event_date {
   color: #f5f5f5;
@@ -331,17 +304,14 @@
 
 .event_tickets_btn,
 .shop_merch_btn {
-  align-items: center;
   background-color: #202020;
   border: 1px solid #889eb0;
   border-radius: 3px;
   color: #f5f5f5;
   cursor: pointer;
-  display: flex;
   font-family: "Blinker";
   font-size: 12px;
   font-weight: 400;
-  justify-content: center;
   text-decoration: none;
 }
 
@@ -351,17 +321,8 @@
   font-family: "Blinker";
 }
 
-.artists_section h2 {
-  font-family: "Bebas Neue";
-  font-size: 32px;
-  font-weight: 400;
-  line-height: 34px;
-  margin: 0 0 24px;
-}
 
-.artist_cards h3 {
-  margin: 8px 0 0;
-}
+
 
 /* Card headings share the bordered label typography. */
 .latest_release_label,
@@ -369,42 +330,27 @@
 .album_cards h3,
 .event_title,
 .artist_cards h3 {
-  align-items: center;
   border: 1px solid #889eb0;
   color: #f5f5f5;
-  display: flex;
   font-family: "Blinker";
   font-size: 14px;
   font-weight: 300;
-  justify-content: center;
   letter-spacing: normal;
   line-height: 20px;
 }
 
 /* EVENTS SECTION END */
-/* MERCHANDISE SECTION START: Tekst og shoplink */
+/* MERCHANDISE SECTION START: Text and shop link */
 .merchandise_section {
   color: #f5f5f5;
   font-family: "Blinker";
 }
 
-.merchandise_section h2 {
-  font-family: "Bebas Neue";
-  font-size: 32px;
-  font-weight: 400;
-  letter-spacing: 2.24px;
-  margin: 0;
-  text-transform: uppercase;
-}
 
-.shop_merch_btn {
-  height: 48px;
-  max-width: 264px;
-  width: 100%;
-}
 
-/* MERCHANDISE SECTION SLUT */
-/* FOOTER SECTION START: Kontakttekst og sociale ikoner */
+
+/* MERCHANDISE SECTION END */
+/* FOOTER SECTION START: Contact text and social icons */
 .footer_section {
   color: #f5f5f5;
   font-family: "Blinker";
@@ -421,7 +367,5 @@
   line-height: 20px;
 }
 
-.footer_social img {
-  object-fit: contain;
-}
-/* FOOTER SECTION SLUT */
+
+/* FOOTER SECTION END */

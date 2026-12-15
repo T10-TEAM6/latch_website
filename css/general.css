@@ -1,17 +1,17 @@
-/* Generelle stilarter for hele websitet */
+/* General styles shared across the website. */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Mørk baggrund på hele sitet */
+/* Dark background across the whole site. */
 body {
   margin: 0;
   padding: 0 15px;
-  background-color: #080808;
+  background-color: #0e0d12;
   color: #ffffff;
 }
 
-/* mobile first er udgangspunktet for alle stilarter, og større skærme håndteres med media queries */
-/* media queries tilføjes til responsive.css */
+/* Mobile-first styles are the base; wider screens use media queries. */
+/* Add all media queries in responsive.css. */
