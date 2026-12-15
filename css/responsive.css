@@ -49,10 +49,10 @@
   .nav_list {
     position: static;
     display: flex;
-    width: auto;
+    justify-content: center;
     height: auto;
     background-color: transparent;
-    gap: 20px;
+    gap: 100px;
   }
 
   .nav_list li {
