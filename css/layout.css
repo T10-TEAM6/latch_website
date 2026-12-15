@@ -177,13 +177,10 @@ body {
   --gap: 1rem;
   display: flex;
   gap: var(--gap);
+  grid-column: 1 / -1;
   height: 16px;
-  left: 0;
   overflow: hidden;
-  position: absolute;
-  top: auto;
   width: 100%;
-  bottom: 31px;
 }
 
 .ticker_track {
