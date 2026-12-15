@@ -321,7 +321,7 @@ h2 {
 
 /* Card headings share the same typography. */
 .latest_release_label,
-.music_catalog h3,
+.music_catalog > h3,
 .album_cards h3,
 .event_title,
 .artist_cards h3 {

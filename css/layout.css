@@ -318,11 +318,11 @@ h3 {
 
 
 .latest_release_label,
-.music_catalog h3 {
+.music_catalog > h3 {
   width: fit-content;
 }
 
-.music_catalog h3 {
+.music_catalog > h3 {
   margin-left: auto;
   margin-right: auto;
 }
