@@ -75,11 +75,11 @@
   border-bottom: 2px solid #889eb0;
 }
 
-.nav_list li:first-child {
+.nav_list .nav_music {
   border-bottom-width: 3px;
 }
 
-.nav_list li:last-child {
+.nav_list .nav_about {
   border-bottom: none;
 }
 
@@ -187,9 +187,22 @@ h2 {
 
 
 .album_cards p {
+  color: #889eb0;
   font-size: 14px;
   font-weight: 400;
   line-height: 20px;
+}
+
+.album_label {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.album_label p {
+  font-size: 10px;
+  line-height: 12px;
+  text-transform: uppercase;
 }
 
 /* The latest release label uses Blinker typography. */

@@ -63,7 +63,7 @@ body {
   margin: 0 17px;
 }
 
-.nav_list li:first-child {
+.nav_list .nav_music {
   height: 135px;
 }
 
@@ -74,7 +74,7 @@ body {
   padding: 0 0 12px;
 }
 
-.nav_list li:first-child a {
+.nav_list .nav_music a {
   align-items: flex-start;
   padding-top: 79px;
   padding-bottom: 0;
