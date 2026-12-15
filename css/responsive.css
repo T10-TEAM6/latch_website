@@ -177,9 +177,10 @@
 
   /* Display the complete catalog in one desktop row. */
   .music_catalog {
+    align-items: end;
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
-    align-items: end;
+    row-gap: 32px;
   }
 
   .music_karrusel_wrapper {
@@ -190,7 +191,7 @@
   .music_catalog > .view_all {
     grid-column: 2;
     grid-row: 1;
-    margin: 0;
+    margin: 0 0 20px;
   }
 
   .music_karrusel {
@@ -214,6 +215,7 @@
   .music_catalog > h3 {
     border: 0;
     display: block;
+    margin: 0;
     font-size: 24px;
     font-weight: 700;
     height: auto;
