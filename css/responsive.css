@@ -43,14 +43,17 @@
     top: 62%;
   }
 }
-@media (min-width: 801px) {
-  /* Mobile-first rules are extended for wider screens here. */
+/* Show the desktop navigation when the header has enough space. */
+@media (min-width: 960px) {
   /* Show the navigation links in a row on wider screens. */
   .nav_list {
     position: static;
     display: flex;
     justify-content: center;
+    width: auto;
     height: auto;
+    flex: 1;
+    min-width: 0;
     background-color: transparent;
     gap: 100px;
   }
@@ -83,7 +86,10 @@
   .close_btn.open {
     display: none;
   }
+}
 
+@media (min-width: 801px) {
+  /* Mobile-first rules are extended for wider screens here. */
   /* The hero fills the space below the header on desktop. */
   .hero_section {
     height: calc(100vh - 128px);
@@ -626,12 +632,4 @@
     align-items: flex-end;
   }
   /* FOOTER SECTION END */
-}
-
-@media (min-width: 801px) {
-  .nav_list {
-    width: auto;
-    flex: 1;
-    min-width: 0;
-  }
 }
