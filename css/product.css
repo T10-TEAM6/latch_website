@@ -68,10 +68,8 @@ h2 {
   margin: 20px 0;
 }
 
-
-
-#vinyl_btn{
-flex: 1;
+#vinyl_btn {
+  flex: 1;
   text-align: center;
   padding: 18px;
   background-color: #202020;
@@ -81,7 +79,7 @@ flex: 1;
   text-decoration: none;
 }
 
-#bandcamp_btn{
+#bandcamp_btn {
   flex: 1;
   text-align: center;
   padding: 18px;
@@ -96,3 +94,13 @@ flex: 1;
   display: none;
 }
 
+@media (min-width: 800px) {
+  .release_details {
+    display: flex;
+    flex-direction: column;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 100px;
+    margin: 20px 100px;
+  }
+}

@@ -41,15 +41,17 @@
     <a href="productlist.html">← All releases</a>
     <main class="release_details">
       <img id="release_cover" src="" alt="Release Cover" />
-      <h1 id="release_title"></h1>
-      <p id="release_artist"></p>
-      <div class="release_buttons">
-        <a id="vinyl_btn" target="_blank" rel="noopener" hidden>VINYL</a>
-        <a id="bandcamp_btn" target="_blank" rel="noopener" hidden>BANDCAMP</a>
+      <div>
+        <h1 id="release_title"></h1>
+        <p id="release_artist"></p>
+        <div class="release_buttons">
+          <a id="vinyl_btn" target="_blank" rel="noopener" hidden>VINYL</a>
+          <a id="bandcamp_btn" target="_blank" rel="noopener" hidden>BANDCAMP</a>
+        </div>
+        <iframe id="release_player" title="Bandcamp player" hidden></iframe>
+        <h2>tracklist</h2>
+        <ul id="release_tracks"></ul>
       </div>
-      <iframe id="release_player" title="Bandcamp player" hidden></iframe>
-      <h2>tracklist</h2>
-      <ul id="release_tracks"></ul> 
     </main>
 
     <!-- TICKER SECTION END -->
