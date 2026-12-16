@@ -61,7 +61,7 @@
     margin: 0;
   }
 
-  .nav_list li:first-child {
+  .nav_list .nav_music {
     height: auto;
   }
 
@@ -70,7 +70,7 @@
     padding: 10px 0;
   }
 
-  .nav_list li:first-child a {
+  .nav_list .nav_music a {
     align-items: center;
     padding: 10px 0;
   }
@@ -171,6 +171,60 @@
 }
 
 @media (min-width: 1043px) {
+  .music_karrusel_wrapper {
+    width: 100%;
+  }
+
+  /* Display the complete catalog in one desktop row. */
+  .music_catalog {
+    align-items: end;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: 32px;
+  }
+
+  .music_karrusel_wrapper {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .music_catalog > .view_all {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0 0 20px;
+  }
+
+  .music_karrusel {
+    display: grid;
+    gap: clamp(16px, 2.5vw, 40px);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    overflow: visible;
+    scroll-snap-type: none;
+  }
+
+  .album_cards {
+    min-width: 0;
+  }
+
+  .album_cards img {
+    aspect-ratio: 1;
+    height: auto;
+    width: 100%;
+  }
+
+  .music_catalog > h3 {
+    border: 0;
+    display: block;
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    height: auto;
+    justify-content: initial;
+    letter-spacing: 2.88px;
+    line-height: normal;
+    width: fit-content;
+  }
+
   /* Use the desktop release layout when the other sections switch to desktop. */
   .latest_release_section {
     margin-top: 87px;
@@ -274,29 +328,9 @@
     margin-top: 87px;
   }
 
-  .music_catalog h3 {
+  .music_catalog > h3 {
     margin-left: 0;
     margin-right: 0;
-  }
-
-  .music_karrusel_wrapper {
-    width: 100%;
-  }
-
-  /* Display the carousel cards in a row on desktop. */
-  .music_karrusel {
-    justify-content: space-between;
-    overflow: visible;
-    scroll-snap-type: none;
-  }
-
-  .album_cards {
-    flex: 0 0 240px;
-  }
-
-  .album_cards img {
-    width: 229px;
-    height: 227px;
   }
 
   /* Place the release section after the catalog on desktop. */
@@ -304,29 +338,15 @@
     grid-area: release;
   }
 
-  .music_catalog h3 {
-    border: 0;
-    display: block;
-    font-size: 24px;
-    font-weight: 700;
-    height: auto;
-    justify-content: initial;
-    letter-spacing: 2.88px;
-    line-height: normal;
-    width: fit-content;
-  }
-
-  h3 {
-    margin: 0 0 62px;
+  .latest_release_label {
+    margin: 0 0 32px;
   }
 
   .latest_release_buttons a {
     height: 79px;
   }
 
-  .view_all {
-    margin-top: 24px;
-  }
+
   /* MUSIC SECTION END */
 }
 /* Pause the ticker when reduced motion is requested. */
@@ -368,7 +388,12 @@
       overflow-x: hidden;
       overflow-y: auto;
       position: relative;
-      scrollbar-width: thin;
+    }
+
+    @supports selector(::-webkit-scrollbar) {
+      .events_viewport {
+        scrollbar-width: auto;
+      }
     }
 
     .events_karrusel {

@@ -63,7 +63,7 @@ body {
   margin: 0 17px;
 }
 
-.nav_list li:first-child {
+.nav_list .nav_music {
   height: 135px;
 }
 
@@ -74,7 +74,7 @@ body {
   padding: 0 0 12px;
 }
 
-.nav_list li:first-child a {
+.nav_list .nav_music a {
   align-items: flex-start;
   padding-top: 79px;
   padding-bottom: 0;
@@ -316,30 +316,20 @@ h3 {
   margin: 0 0 7px;
 }
 
-.latest_release_label,
-.music_catalog h3,
-.album_cards h3,
-.event_title,
-.artist_cards h3 {
-  align-items: center;
-  display: flex;
-  justify-content: center;
-}
 
 .latest_release_label,
-.music_catalog h3 {
-  height: 21px;
-  width: 120px;
+.music_catalog > h3 {
+  width: fit-content;
 }
 
-.music_catalog h3 {
+.music_catalog > h3 {
   margin-left: auto;
   margin-right: auto;
 }
 
 .album_cards h3 {
-  margin: 17px 0 0;
-  width: fit-content;
+  margin: 8px 0 0;
+  overflow-wrap: anywhere;
 }
 
 .latest_release_buttons {
@@ -359,8 +349,13 @@ h3 {
   display: flex;
   height: 55px;
   justify-content: space-between;
+  max-width: 100%;
   padding: 0 10px;
   width: 286px;
+}
+
+.music_catalog > .view_all {
+  margin-bottom: 16px;
 }
 
 .latest_release_bandcamp_btn,
@@ -454,8 +449,10 @@ h3 {
 
 .artists_viewport {
   grid-column: 1 / -1;
+  min-width: 0;
   overflow-x: auto;
   overflow-y: hidden;
+  padding-bottom: 8px;
 }
 
 .artists_karrusel {

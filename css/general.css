@@ -14,9 +14,53 @@ body {
 }
 
 /* Set the scrollbar colors and width for the website. */
-:root {
-  scrollbar-color: #7c90a0 #141414;
+:root,
+.artists_viewport,
+.events_viewport,
+.music_karrusel {
+  scrollbar-color: #7c90a0 transparent;
   scrollbar-width: thin;
+}
+
+/* Remove scrollbar arrows and the visible track in Chrome and Safari. */
+@supports selector(::-webkit-scrollbar) {
+  :root,
+  .events_viewport,
+  .artists_viewport,
+  .music_karrusel {
+    scrollbar-color: auto;
+    scrollbar-width: auto;
+  }
+
+  :root::-webkit-scrollbar,
+  .events_viewport::-webkit-scrollbar,
+  .artists_viewport::-webkit-scrollbar,
+  .music_karrusel::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  :root::-webkit-scrollbar-track,
+  .events_viewport::-webkit-scrollbar-track,
+  .artists_viewport::-webkit-scrollbar-track,
+  .music_karrusel::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  :root::-webkit-scrollbar-thumb,
+  .events_viewport::-webkit-scrollbar-thumb,
+  .artists_viewport::-webkit-scrollbar-thumb,
+  .music_karrusel::-webkit-scrollbar-thumb {
+    background: #7c90a0;
+    border-radius: 6px;
+  }
+
+  :root::-webkit-scrollbar-button,
+  .events_viewport::-webkit-scrollbar-button,
+  .artists_viewport::-webkit-scrollbar-button,
+  .music_karrusel::-webkit-scrollbar-button {
+    display: none;
+  }
 }
 
 /* Mobile-first styles are the base; wider screens use media queries. */

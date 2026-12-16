@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="img/logolatch_white.svg" />
     <link rel="stylesheet" href="css/general.css" />
     <link rel="stylesheet" href="css/layout.css" />
     <link rel="stylesheet" href="css/style.css" />
@@ -20,11 +21,11 @@
         </button>
 
         <ul class="nav_list">
-          <li><a href="index.html">MUSIC</a></li>
-          <li><a href="#music">ARTISTS</a></li>
-          <li><a href="#artists">EVENTS</a></li>
-          <li><a href="#events">MERCH</a></li>
-          <li><a href="about">ABOUT</a></li>
+          <li class="nav_music"><a href="#music">MUSIC</a></li>
+          <li><a href="#artists">ARTISTS</a></li>
+          <li><a href="#events">EVENTS</a></li>
+          <li><a href="#merch">MERCH</a></li>
+          <li class="nav_about"><a href="about">ABOUT</a></li>
         </ul>
 
         <!-- Closes the expanded navigation menu. -->
@@ -46,35 +47,59 @@
       </div>
     </section>
     <!-- Album carousel in the Music section. -->
-    <section class="music_section">
+    <section class="music_section" id="music">
       <h2>Music</h2>
       <div class="music_catalog">
         <h3>CATALOG</h3>
+        <!-- <a class="view_all" href="https://latchrecords.bandcamp.com/music">VIEW ALL</a> -->
         <div class="music_karrusel_wrapper">
           <ul class="music_karrusel">
             <li class="album_cards">
               <img src="img/transfusion_ep.webp" alt="Transfusion_EP" />
               <h3>Transfusion EP</h3>
-              <p>Chrivu / LTH003 / LATCh</p>
+              <p class="album_artist">Chrivu</p>
+              <div class="album_label">
+                <p>LATCh Records</p>
+                <p>LTH003</p>
+              </div>
             </li>
             <li class="album_cards">
               <img src="img/tokuni_ep.webp" alt="Tokuni_EP" />
               <h3>Tokuni 特 EP</h3>
-              <p>Leanca / LTH001 / LATCh</p>
+              <p class="album_artist">Leanca</p>
+              <div class="album_label">
+                <p>LATCh Records</p>
+                <p>LTH001</p>
+              </div>
             </li>
             <li class="album_cards">
               <img src="img/resonance_of_muted_joy.webp" alt="Resonance_of_Muted_Joy" />
               <h3>Resonance of Muted Joy</h3>
-              <p>Vlad Arapasu / LTH006 / LATCh</p>
+              <p class="album_artist">Vlad Arapasu</p>
+              <div class="album_label">
+                <p>LATCh Records</p>
+                <p>LTH006</p>
+              </div>
             </li>
             <li class="album_cards">
               <img src="img/sunset_ep.webp" alt="Sunset_EP" />
               <h3>Sunset EP</h3>
-              <p>VENDi / LTH004 / LATCh</p>
+              <p class="album_artist">VENDi</p>
+              <div class="album_label">
+                <p>LATCh Records</p>
+                <p>LTH004</p>
+              </div>
+            </li>
+            <li class="album_cards">
+              <img src="img/karmico_ep.webp" alt="Karmico EP cover" />
+              <h3>Karmico EP</h3>
+              <p class="album_artist">Arp</p>
+              <div class="album_label">
+                <p>LATCh Records</p>
+              </div>
             </li>
           </ul>
         </div>
-        <a class="view_all" href="https://latchrecords.bandcamp.com/music">VIEW ALL</a>
       </div>
       <!-- LATEST RELEASE SECTION START -->
       <section class="latest_release_section">
@@ -101,7 +126,7 @@
           <!-- The same iframe also serves desktop. -->
           <div class="bandcamp_player">
             <div class="iframe_div">
-              <iframe src="https://bandcamp.com/EmbeddedPlayer/album=2163347561/size=large/bgcol=333333/linkcol=ffffff/artwork=none/transparent=true/" seamless>
+              <iframe src="https://bandcamp.com/EmbeddedPlayer/album=2163347561/size=large/bgcol=333333/linkcol=ffffff/tracklist=false/artwork=small/transparent=true/" seamless>
                 <a href="https://latchrecords.bandcamp.com/album/karmico">Karmico by Arp</a>
               </iframe>
             </div>
@@ -113,7 +138,7 @@
     <!-- Swipe through the featured artists. -->
     <section class="artists_section" id="artists">
       <h2>ARTISTS</h2>
-      <a class="view_all" href="#artists">VIEW ALL</a>
+      <!-- <a class="view_all" href="#artists">VIEW ALL</a> -->
       <div class="artists_viewport">
         <ul class="artists_karrusel">
           <li class="artist_cards">
@@ -182,7 +207,7 @@
     <!-- EVENTS SECTION END -->
 
     <!-- MERCHANDISE SECTION START: Merchandise image and shop link -->
-    <section class="merchandise_section">
+    <section class="merchandise_section" id="merch">
       <h2>Merchandise</h2>
       <img class="merchandise_image" src="img/merchandise.webp" alt="LATCh Records merchandise" />
       <a class="shop_merch_btn" href="https://latchrecords.bandcamp.com/merch">SHOP MERCH</a>
@@ -207,7 +232,7 @@
 
     <!-- FOOTER SECTION START: Contact and social media -->
     <footer class="footer_section">
-      <img class="footer_logo" src="img/latch_logo_footer.webp" alt="LATCh Records" />
+      <img class="footer_logo" src="img/logolatch_white.svg" alt="LATCh Records" />
       <div class="footer_information">
         <p class="footer_contact">Contact:</p>
         <div class="footer_social">
