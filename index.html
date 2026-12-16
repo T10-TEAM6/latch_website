@@ -53,54 +53,70 @@
         <!-- <a class="view_all" href="https://latchrecords.bandcamp.com/music">VIEW ALL</a> -->
         <div class="music_karrusel_wrapper">
           <ul class="music_karrusel">
+            <!-- Each album links to its release page using the slug stored in Supabase. -->
             <li class="album_cards">
-              <img src="img/transfusion_ep.webp" alt="Transfusion_EP" />
-              <h3>Transfusion EP</h3>
-              <p class="album_artist">Chrivu</p>
-              <div class="album_label">
-                <p>LATCh Records</p>
-                <p>LTH003</p>
-              </div>
+              <a href="productdetails.html?slug=transfusion-ep" style="color: inherit; text-decoration: none; display: block">
+                <img src="img/transfusion_ep.webp" alt="Transfusion EP cover" />
+                <h3>Transfusion EP</h3>
+                <p class="album_artist">Chrivu</p>
+                <div class="album_label">
+                  <p>LATCh Records</p>
+                  <p>LTH003</p>
+                </div>
+              </a>
             </li>
+
             <li class="album_cards">
-              <img src="img/tokuni_ep.webp" alt="Tokuni_EP" />
-              <h3>Tokuni 特 EP</h3>
-              <p class="album_artist">Leanca</p>
-              <div class="album_label">
-                <p>LATCh Records</p>
-                <p>LTH001</p>
-              </div>
+              <a href="productdetails.html?slug=tokuni-ep" style="color: inherit; text-decoration: none; display: block">
+                <img src="img/tokuni_ep.webp" alt="Tokuni EP cover" />
+                <h3>Tokuni 特 EP</h3>
+                <p class="album_artist">Leanca</p>
+                <div class="album_label">
+                  <p>LATCh Records</p>
+                  <p>LTH001</p>
+                </div>
+              </a>
             </li>
+
             <li class="album_cards">
-              <img src="img/resonance_of_muted_joy.webp" alt="Resonance_of_Muted_Joy" />
-              <h3>Resonance of Muted Joy</h3>
-              <p class="album_artist">Vlad Arapasu</p>
-              <div class="album_label">
-                <p>LATCh Records</p>
-                <p>LTH006</p>
-              </div>
+              <a href="productdetails.html?slug=resonance-of-muted-joy" style="color: inherit; text-decoration: none; display: block">
+                <img src="img/resonance_of_muted_joy.webp" alt="Resonance of Muted Joy cover" />
+                <h3>Resonance of Muted Joy</h3>
+                <p class="album_artist">Vlad Arapasu</p>
+                <div class="album_label">
+                  <p>LATCh Records</p>
+                  <p>LTH006</p>
+                </div>
+              </a>
             </li>
+
             <li class="album_cards">
-              <img src="img/sunset_ep.webp" alt="Sunset_EP" />
-              <h3>Sunset EP</h3>
-              <p class="album_artist">VENDi</p>
-              <div class="album_label">
-                <p>LATCh Records</p>
-                <p>LTH004</p>
-              </div>
+              <a href="productdetails.html?slug=sunset-ep" style="color: inherit; text-decoration: none; display: block">
+                <img src="img/sunset_ep.webp" alt="Sunset EP cover" />
+                <h3>Sunset EP</h3>
+                <p class="album_artist">VENDi</p>
+                <div class="album_label">
+                  <p>LATCh Records</p>
+                  <p>LTH004</p>
+                </div>
+              </a>
             </li>
+
             <li class="album_cards">
-              <img src="img/karmico_ep.webp" alt="Karmico EP cover" />
-              <h3>Karmico EP</h3>
-              <p class="album_artist">Arp</p>
-              <div class="album_label">
-                <p>LATCh Records</p>
-              </div>
+              <a href="productdetails.html?slug=karmico" style="color: inherit; text-decoration: none; display: block">
+                <img src="img/karmico_ep.webp" alt="Karmico EP cover" />
+                <h3>Karmico EP</h3>
+                <p class="album_artist">Arp</p>
+                <div class="album_label">
+                  <p>LATCh Records</p>
+                </div>
+              </a>
             </li>
           </ul>
+          <!-- end of album cards -->
         </div>
       </div>
-      <!-- LATEST RELEASE SECTION START -->
+      <!-- latest release section start -->
       <section class="latest_release_section">
         <!-- Latest release details and buttons. -->
         <div class="latest_release">
@@ -132,8 +148,9 @@
           </div>
         </div>
       </section>
-      <!-- LATEST RELEASE SECTION END -->
+      <!-- latest release section end -->
     </section>
+    <!-- latest release section end -->
     <!-- Swipe through the featured artists. -->
     <section class="artists_section" id="artists">
       <h2>ARTISTS</h2>
@@ -163,7 +180,7 @@
         </ul>
       </div>
     </section>
-    <!-- EVENTS SECTION START: Events carousel -->
+    <!-- events section start: Events carousel -->
     <section class="events_section" id="events">
       <div class="events_heading">
         <h2>Events</h2>
@@ -203,9 +220,9 @@
         </div>
       </div>
     </section>
-    <!-- EVENTS SECTION END -->
+    <!-- events section end -->
 
-    <!-- MERCHANDISE SECTION START: Merchandise image and shop link -->
+    <!-- merchandise section start: Merchandise image and shop link -->
     <section class="merchandise_section" id="merch">
       <h2>Merchandise</h2>
       <img class="merchandise_image" src="img/merchandise.webp" alt="LATCh Records merchandise" />
