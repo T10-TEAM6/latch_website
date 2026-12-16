@@ -44,18 +44,21 @@
   }
 }
 /* Show the desktop navigation when the header has enough space. */
-@media (min-width: 960px) {
+@media (min-width: 800px) {
   /* Show the navigation links in a row on wider screens. */
-  .nav_list {
+  /* Show the navigation links in a row on wider screens. */
+  .nav_list,
+  .nav_list.open {
     position: static;
     display: flex;
-    justify-content: center;
+    justify-content: right;
     width: auto;
     height: auto;
     flex: 1;
     min-width: 0;
     background-color: transparent;
-    gap: 100px;
+    gap: 50px;
+    padding-right: 5.8%;
   }
 
   .nav_list li {
@@ -87,10 +90,9 @@
     display: none;
   }
 }
-
+/* Mobile-first rules are extended for wider screens here. */
+/* teh vh does. so The hero fills the space below the header on desktop. */
 @media (min-width: 801px) {
-  /* Mobile-first rules are extended for wider screens here. */
-  /* The hero fills the space below the header on desktop. */
   .hero_section {
     height: calc(100vh - 128px);
   }
