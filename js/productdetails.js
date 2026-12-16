@@ -22,6 +22,16 @@ fetch(`${url}/rest/v1/releases?slug=eq.${encodeURIComponent(slug)}&select=*,trac
       document.querySelector("#release_player").hidden = false;
     }
 
+    if (release.vinyl_url) {
+      document.querySelector("#vinyl_btn").href = release.vinyl_url;
+      document.querySelector("#vinyl_btn").hidden = false;
+    }
+
+    if (release.digital_url) {
+      document.querySelector("#bandcamp_btn").href = release.digital_url;
+      document.querySelector("#bandcamp_btn").hidden = false;
+    }
+
     const tracklist = document.querySelector("#release_tracks");
 
     release.tracks.forEach((track) => {
