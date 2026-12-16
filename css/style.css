@@ -58,6 +58,22 @@
   cursor: pointer;
 }
 
+a,
+p {
+  font-family: "Blinker";
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Bebas Neue";
+}
+
+h3 {
+  font-weight: 400;
+  letter-spacing: 6%;
+}
+
 .nav_list a {
   color: #ffffff;
   font-family: "Blinker";

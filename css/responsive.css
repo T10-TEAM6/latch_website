@@ -602,3 +602,11 @@
   }
   /* FOOTER SECTION END */
 }
+
+@media (min-width: 801px) {
+  .nav_list {
+    width: auto;
+    flex: 1;
+    min-width: 0;
+  }
+}

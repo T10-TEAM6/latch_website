@@ -33,9 +33,13 @@ document.querySelectorAll(".nav_list a").forEach((link) => {
 });
 
 // The hero music button opens the music section.
-document.querySelector(".hero_music_btn").addEventListener("click", () => {
-  window.location.hash = "music";
-});
+const heroMusicButton = document.querySelector(".hero_music_btn");
+
+if (heroMusicButton) {
+  heroMusicButton.addEventListener("click", () => {
+    window.location.hash = "music";
+  });
+}
 
 // Pressing Escape closes the menu.
 document.addEventListener("keydown", (event) => {
