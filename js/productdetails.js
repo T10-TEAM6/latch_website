@@ -54,4 +54,6 @@ fetch(`${url}/rest/v1/releases?slug=eq.${encodeURIComponent(slug)}&select=*,trac
             `;
     });
   })
+
+  //Viser fejl i browserens konsol.
   .catch((error) => console.error(error));
