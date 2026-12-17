@@ -267,12 +267,14 @@
     width: 100%;
   }
 
-  .latest_release_details {
-    align-self: start;
-    grid-column: 2;
-    grid-row: 1;
-    margin-top: 0;
-  }
+ .latest_release_details {
+  align-self: stretch;
+  grid-column: 2;
+  grid-row: 1;
+  margin-top: 0;
+  display: flex;
+  flex-direction: column;
+}
 
   .latest_release_title,
   .latest_release_artist {
