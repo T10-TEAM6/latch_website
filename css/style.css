@@ -84,7 +84,6 @@ h3 {
   text-underline-offset: 5px;
 }
 
-
 .nav_list a:hover {
   filter: brightness(0.7);
   text-decoration: underline;
@@ -159,8 +158,6 @@ h3 {
   box-sizing: border-box;
 }
 
-
-
 .hero_music_btn {
   background-color: #202020;
   color: #f5f5f5;
@@ -233,14 +230,17 @@ h2 {
 }
 
 .latest_release_buttons a {
-  display: block;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  box-sizing: border-box;
   width: 100%;
 }
 
 .release_btn {
   width: 100%;
 }
-
 
 /* The latest release label uses Blinker typography. */
 .latest_release_label {
@@ -393,7 +393,6 @@ h2 {
 .footer_social img:hover {
   opacity: 0.6;
 }
-
 
 /* Matches the footer logo color supplied from the prototype. */
 .footer_logo {
