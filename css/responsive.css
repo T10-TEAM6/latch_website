@@ -159,9 +159,7 @@
     max-width: 700px;
   }
 
-  .latest_release_buttons {
-    max-width: none;
-  }
+
 }
 
 @media (min-width: 768px) {
@@ -284,7 +282,7 @@
   .latest_release_buttons {
     display: grid;
     gap: 42px;
-    margin: 28px 0 0;
+    margin: auto 0;
     max-width: 700px;
     width: 100%;
   }
@@ -298,9 +296,6 @@
     width: 100%;
   }
 
-  .latest_release_buttons a {
-    height: 79px;
-  }
 
   /* Match the desktop player height to the Bandcamp content. */
   .latest_release_layout .bandcamp_player .iframe_div {
@@ -319,15 +314,13 @@
     margin: 0 0 32px;
   }
 
-<<<<<<< HEAD
   .latest_release_buttons a {
     height: auto;
     padding-top: 2.5vh;
     padding-bottom: 2.5vh;
+
   }
 
-=======
->>>>>>> d9b509a45bb7fea4bde3e01ecace4d3d41629473
   /* MUSIC SECTION END */
 }
 /* Pause the ticker when reduced motion is requested. */
