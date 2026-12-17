@@ -228,14 +228,35 @@
     </section>
     <!-- events section end -->
 
-    <!-- merchandise section start. Merchandise image and shop link -->
+    <!-- merchandise section start. Interactive hoodie and shop link -->
     <section class="merchandise_section" id="merch">
       <h2>Merchandise</h2>
-      <!-- Displays the exported Blender hoodie as an interactive 3D model.
-    ------------
-     Model Viewer loads the GLB file and lets visitors rotate the hoodie. -->
-      <model-viewer class="merchandise_image" src="assets/latch-hoodie.glb" alt="White LATCh hoodie with the LATCh logo" camera-controls min-camera-orbit="auto 90deg auto" max-camera-orbit="auto 90deg auto" shadow-intensity="1"> </model-viewer>
-      <a class="shop_merch_btn" href="https://latchrecords.bandcamp.com/merch">SHOP MERCH</a>
+
+      <!-- Explains how visitors can interact with the hoodie. -->
+      <div class="merch_div">
+        <p class="merchandise_text">
+          3d model.<br />
+          try moving it around with your mouse
+        </p>
+
+        <!-- Model Viewer displays the Blender GLB.
+       Dragging rotates the hoodie while scrolling moves the page. -->
+        <model-viewer
+          class="3d_model"
+          src="assets/latch_hoodie_3d.glb"
+          alt="White LATCh hoodie with the LATCh logo"
+          camera-controls
+          disable-zoom
+          disable-pan
+          touch-action="pan-y"
+          min-camera-orbit="auto 90deg auto"
+          max-camera-orbit="auto 90deg auto"
+          shadow-intensity="1"
+        >
+        </model-viewer>
+
+        <a class="shop_merch_btn" href="https://latchrecords.bandcamp.com/merch"> SHOP MERCH </a>
+      </div>
     </section>
     <!-- merchandise section end -->
 
@@ -273,5 +294,8 @@
 
     <!-- Fetches release data from Supabase. -->
     <script src="js/productlist.js"></script>
+
+    <!-- Loads Model Viewer so visitors can drag the hoodie to rotate it. -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
   </body>
 </html>
