@@ -698,9 +698,17 @@
    HERO - FULL SCREEN BACKGROUND
 ======================================== */
 
+<<<<<<< HEAD
+.music-catalog {
+  margin-bottom: 20vh;
+}
+
+/* HERO – full screen background behind navigation */
+=======
+>>>>>>> 4247e900a8a87bdae3c30388a1bed2edc77c6937
 .music-page .hero {
   position: relative;
-  width: 100vw;
+  width: auto;
   height: 100vh;
   margin: 0 -20px;
   overflow: hidden;
@@ -755,6 +763,11 @@
   overflow: hidden;
 }
 
+<<<<<<< HEAD
+
+
+
+=======
 /* Subtle reflection on the glass */
 
 .music-page .hero-glass::before {
@@ -982,3 +995,4 @@
     object-fit: contain;
   }
 }
+>>>>>>> 4247e900a8a87bdae3c30388a1bed2edc77c6937
