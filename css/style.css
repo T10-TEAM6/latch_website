@@ -155,6 +155,8 @@ h3 {
   font-family: "Blinker";
   font-size: 12px;
   line-height: 22px;
+  text-decoration: none;
+  box-sizing: border-box;
 }
 
 
