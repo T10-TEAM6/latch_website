@@ -340,10 +340,6 @@ h3 {
   width: 100%;
 }
 
-.music_catalog {
-  margin-top: 27px;
-}
-
 .view_all {
   align-items: center;
   display: flex;
@@ -378,6 +374,8 @@ h3 {
   justify-content: space-between;
   margin-bottom: 0px;
   max-width: 378px;
+  margin-top: 0px;
+  padding-top: 0px;
 }
 
 .events_viewport {
@@ -453,7 +451,11 @@ h3 {
   overflow-x: auto;
   overflow-y: hidden;
   padding-bottom: 8px;
+  margin-top: 0px;
+  padding-top: 0px;
 }
+
+
 
 .artists_karrusel {
   display: flex;

@@ -231,6 +231,7 @@
     letter-spacing: 2.88px;
     line-height: normal;
     width: fit-content;
+    padding-top
   }
 
   /* Use the desktop release layout when the other sections switch to desktop. */
@@ -322,7 +323,7 @@
       "catalog"
       "release";
     align-items: start;
-    padding: 0 62px;
+    padding: 0 5vh;
   }
 
   .music_section > h2 {
@@ -333,7 +334,8 @@
 
   .music_catalog {
     grid-area: catalog;
-    margin-top: 87px;
+    margin-top: 0px;
+    padding-top: 0px;
   }
 
   .music_catalog > h3 {
@@ -368,11 +370,11 @@
   @media (min-width: 1043px) {
     /* Use the desktop event rows only when the title column fits. */
     .events_section {
-      padding: 40px 44px 0;
+      padding: 40px 5vh 0;
     }
 
     .events_heading {
-      margin: 0 0 132px 5px;
+      margin: 100px 0 32px 5px;
       max-width: none;
     }
 
@@ -390,7 +392,7 @@
     .events_viewport {
       direction: rtl;
       height: 692px;
-      margin: 0 0 0 42px;
+      margin: 0 0 0 0px;
       max-width: 1547px;
       overflow-x: hidden;
       overflow-y: auto;
@@ -575,7 +577,7 @@
   }
   /* EVENTS SECTION END */
   .artists_section {
-    margin: 80px 44px 0;
+    margin: 80px 5vh 0;
   }
 
   .artists_section > .view_all {
@@ -606,7 +608,9 @@
     gap: 24px;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
     margin-top: 72px;
-    margin-bottom: 80px;
+    margin: 120px 80px 200px 80px;
+
+
   }
 
   .merchandise_section h2,
