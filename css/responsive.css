@@ -1,13 +1,23 @@
 /* Responsive rules control the desktop view. */
 
+<<<<<<< HEAD
 @media (max-height: 768px){
   .hero_section > p {
+=======
+@media (max-height: 600px) and (max-width: 800px) {
+  .hero_content > p {
+>>>>>>> b2751dfa2e55006f9d51f5bfe3bc2518228f3d79
     top: 44%;
   }
 }
 
+<<<<<<< HEAD
 @media (max-height: 768px) {
   .hero_section > p {
+=======
+@media (max-height: 540px) and (max-width: 800px) {
+  .hero_content > p {
+>>>>>>> b2751dfa2e55006f9d51f5bfe3bc2518228f3d79
     top: 46%;
   }
 
@@ -21,7 +31,7 @@
     top: 16%;
   }
 
-  .hero_section > p {
+  .hero_content > p {
     top: 40%;
   }
 
@@ -35,7 +45,7 @@
     top: 3%;
   }
 
-  .hero_section > p {
+  .hero_content > p {
     top: 36%;
   }
 
@@ -104,7 +114,7 @@
   }
 
   /* The 181px offset includes the title frame and the 43px mobile gap. */
-  .hero_section > p {
+  .hero_content > p {
     top: calc(28% + 181px);
     width: 485px;
   }
@@ -118,7 +128,7 @@
     font-size: 64px;
   }
 
-  .hero_section > p {
+  .hero_content > p {
     font-size: 24px;
   }
 }
@@ -128,7 +138,7 @@
     top: 15%;
   }
 
-  .hero_section > p {
+  .hero_content > p {
     top: calc(15% + 181px);
   }
 
@@ -144,6 +154,7 @@
     top: 4%;
   }
 
+<<<<<<< HEAD
   .hero_section > p {
     top: calc(4% + 138px);
   }
@@ -159,6 +170,9 @@
   }
 
   .hero_section > p {
+=======
+  .hero_content > p {
+>>>>>>> b2751dfa2e55006f9d51f5bfe3bc2518228f3d79
     top: calc(4% + 138px);
   }
 
@@ -183,12 +197,23 @@
     width: 100%;
   }
 
-  /* Display the complete catalog in one desktop row. */
-  .music_catalog {
-    align-items: end;
+  /* Align View All with the Music heading above the desktop catalog. */
+  .music_section {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
-    row-gap: 32px;
+  }
+
+  .music_section > .events_heading {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .music_section > .events_heading h2 {
+    margin: 0;
+  }
+
+  .music_catalog {
+    display: contents;
   }
 
   .music_karrusel_wrapper {
@@ -197,9 +222,16 @@
   }
 
   .music_catalog > .view_all {
+    align-self: center;
     grid-column: 2;
     grid-row: 1;
-    margin: 0 0 20px;
+    justify-self: end;
+    margin: 100px 0 32px;
+  }
+
+  .latest_release_section {
+    grid-column: 1 / -1;
+    grid-row: 3;
   }
 
   .music_karrusel {
@@ -218,20 +250,6 @@
     aspect-ratio: 1;
     height: auto;
     width: 100%;
-  }
-
-  .music_catalog > h3 {
-    border: 0;
-    display: block;
-    margin: 0;
-    font-size: 24px;
-    font-weight: 700;
-    height: auto;
-    justify-content: initial;
-    letter-spacing: 2.88px;
-    line-height: normal;
-    width: fit-content;
-    padding-top
   }
 
   /* Use the desktop release layout when the other sections switch to desktop. */
@@ -313,37 +331,9 @@
 @media (min-width: 768px) {
   /* Symmetric music section spacing and desktop heading. */
   .music_section {
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-areas:
-      "title"
-      "catalog"
-      "release";
-    align-items: start;
     padding: 0 5vh;
   }
 
-  .music_section > h2 {
-    grid-area: title;
-    margin-bottom: 0;
-    margin-left: 0;
-  }
-
-  .music_catalog {
-    grid-area: catalog;
-    margin-top: 0px;
-    padding-top: 0px;
-  }
-
-  .music_catalog > h3 {
-    margin-left: 0;
-    margin-right: 0;
-  }
-
-  /* Place the release section after the catalog on desktop. */
-  .latest_release_section {
-    grid-area: release;
-  }
 
   .latest_release_label {
     margin: 0 0 32px;
@@ -580,9 +570,20 @@
 }
 
   .artists_section > .view_all {
-    display: flex;
+    display: inline-block;
     grid-column: 2;
-    margin-top: 0;
+    margin: 0 0 24px;
+  }
+
+  @media (min-width: 1043px) {
+    .artists_section > .events_heading h2 {
+      margin: 0;
+    }
+
+    .artists_section > .view_all {
+      align-self: center;
+      margin: 100px 0 32px;
+    }
   }
 
   .artists_karrusel {

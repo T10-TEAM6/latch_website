@@ -129,7 +129,7 @@ h3 {
 }
 
 /* The tagline follows the Blinker typography in Figma. */
-.hero_section > p {
+.hero_content > p {
   color: #dadada;
   font-family: "Blinker";
   font-size: 10px;
@@ -268,20 +268,10 @@ h2 {
 }
 
 .view_all {
-  background-color: #060606;
-  border: 1px solid #889eb0;
-  border-radius: 3px;
-  color: #f5f5f5;
-  font-family: "Blinker";
-  font-size: 14px;
-  letter-spacing: 0.98px;
-  text-decoration: none;
-}
-
-.view_all::after {
   color: #889eb0;
-  content: "→";
-  font-size: 20px;
+  font-family: "Blinker";
+  font-weight: 400;
+  text-decoration: none;
 }
 .iframe_div iframe {
   border: 0;
@@ -345,7 +335,6 @@ h2 {
 
 /* Card headings share the same typography. */
 .latest_release_label,
-.music_catalog > h3,
 .album_cards h3,
 .event_title,
 .artist_cards h3 {

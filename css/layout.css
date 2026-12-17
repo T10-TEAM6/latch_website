@@ -140,9 +140,7 @@ body {
   width: 100%;
 }
 
-
-
-.hero_section > p {
+.hero_content > p {
   left: 50%;
   position: absolute;
   top: 42%;
@@ -320,14 +318,8 @@ h3 {
 }
 
 
-.latest_release_label,
-.music_catalog > h3 {
+.latest_release_label {
   width: fit-content;
-}
-
-.music_catalog > h3 {
-  margin-left: auto;
-  margin-right: auto;
 }
 
 .album_cards h3 {
@@ -344,13 +336,9 @@ h3 {
 }
 
 .view_all {
-  align-items: center;
-  display: flex;
-  height: 55px;
-  justify-content: space-between;
+  display: inline-block;
   max-width: 100%;
-  padding: 0 10px;
-  width: 286px;
+  width: fit-content;
 }
 
 .music_catalog > .view_all {
@@ -440,17 +428,22 @@ h3 {
   margin: 0 0 24px;
 }
 
-.artists_section h2,
-.artists_section > .view_all {
+.artists_section > .events_heading {
+  grid-column: 1;
   grid-row: 1;
 }
 
 .artists_section > .view_all {
   display: none;
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  justify-self: end;
 }
 
 .artists_viewport {
   grid-column: 1 / -1;
+  grid-row: 2;
   min-width: 0;
   overflow-x: auto;
   overflow-y: hidden;
