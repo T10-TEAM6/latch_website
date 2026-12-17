@@ -1,12 +1,12 @@
 /* Responsive rules control the desktop view. */
 /* The media queries adjust the layout as the screen gets wider, so the content has enough space on desktop. */
-@media (max-height: 600px) and (max-width: 768px) {
+@media (max-width: 768px) {
   .hero_content > p {
     top: 44%;
   }
 }
 
-@media (max-height: 540px) and (max-width: 768px) {
+@media (max-width: 768px) {
   .hero_content > p {
     top: 46%;
   }
@@ -16,7 +16,7 @@
   }
 }
 
-@media (max-height: 480px) and (max-width: 768px) {
+@media (max-width: 768px) {
   .hero_title {
     top: 16%;
   }
@@ -30,7 +30,7 @@
   }
 }
 
-@media (max-height: 400px) and (max-width: 768px) {
+@media (max-width: 768px) {
   .hero_title {
     top: 3%;
   }
