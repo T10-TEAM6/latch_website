@@ -51,8 +51,7 @@ body {
   margin: 0;
   padding: 0;
   list-style: none;
-    color: #889eb0;
-
+  color: #889eb0;
 }
 
 .nav_list.open {
@@ -63,8 +62,6 @@ body {
 .nav_list li {
   height: 90px;
   margin: 0 17px;
-
-
 }
 
 .nav_list .nav_music {
@@ -77,7 +74,6 @@ body {
   height: 100%;
   padding: 0 0 12px;
   color: #889eb0;
-
 }
 
 .nav_list .nav_music a {
