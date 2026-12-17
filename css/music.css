@@ -792,14 +792,7 @@
    HERO - NAVIGATION
 ======================================== */
 
-.music-page .site_header {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 10;
-  background: transparent;
-}
+
 
 /* ========================================
    RESPONSIVE - MOBILE
@@ -892,9 +885,7 @@
   }
 }
 /* Moves the logo slightly inward from the left edge */
-.music-page .site_header nav > a:first-child {
-  margin-left: 38px;
-}
+
 .music-page .hero img.hero-animation {
   animation: waveGlow 12s ease-in-out infinite alternate;
   transform-origin: center;
