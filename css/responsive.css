@@ -297,6 +297,10 @@
     width: 100%;
   }
 
+  .latest_release_buttons a {
+    height: 79px;
+  }
+
   /* Match the desktop player height to the Bandcamp content. */
   .latest_release_layout .bandcamp_player .iframe_div {
     height: 120px;
@@ -312,10 +316,6 @@
 
   .latest_release_label {
     margin: 0 0 32px;
-  }
-
-  .latest_release_buttons a {
-    height: 79px;
   }
 
   /* MUSIC SECTION END */
