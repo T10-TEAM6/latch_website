@@ -137,7 +137,7 @@ body {
   position: absolute;
   top: 28%;
   transform: translateX(-50%);
-  width: 255px;
+  width: 100%;
 }
 
 .hero_content > p {
