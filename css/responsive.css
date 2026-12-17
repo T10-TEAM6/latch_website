@@ -569,7 +569,7 @@
   }
   /* Keeps the merchandise section spaced correctly on desktop. */
   .merchandise_section {
-    margin: 120px 80px 200px;
+    margin: 120px 5vh 200px;
   }
 
   /* Shows the instructions above the desktop model. */
