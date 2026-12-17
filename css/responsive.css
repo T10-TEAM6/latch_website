@@ -154,25 +154,7 @@
     top: 4%;
   }
 
-<<<<<<< HEAD
-  .hero_section > p {
-    top: calc(4% + 138px);
-  }
-
-  .hero_buttons {
-    top: 68%;
-  }
-}
-
-@media (min-width: 768px){
-  .hero_title {
-    top: 4%;
-  }
-
-  .hero_section > p {
-=======
   .hero_content > p {
->>>>>>> b2751dfa2e55006f9d51f5bfe3bc2518228f3d79
     top: calc(4% + 138px);
   }
 
