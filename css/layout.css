@@ -606,13 +606,12 @@ h3 {
 .footer_social {
   align-items: center;
   display: flex;
-  gap: 16px;
+  gap: 20px;
 }
 
 .footer_social img {
-  display: block;
-  height: 29px;
-  width: 29px;
+  height: 20px;
+  width: 20px;
   object-fit: contain;
 }
 /* FOOTER SECTION END */

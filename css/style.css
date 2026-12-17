@@ -230,6 +230,16 @@ h2 {
   text-transform: uppercase;
 }
 
+.latest_release_buttons a {
+  display: block;
+  width: 100%;
+}
+
+.release_btn {
+  width: 100%;
+}
+
+
 /* The latest release label uses Blinker typography. */
 .latest_release_label {
   color: #f5f5f5;
@@ -371,6 +381,17 @@ h2 {
   color: #f5f5f5;
   font-family: "Blinker";
 }
+
+.footer_social img {
+  filter: brightness(0) invert(1);
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+
+.footer_social img:hover {
+  opacity: 0.6;
+}
+
 
 /* Matches the footer logo color supplied from the prototype. */
 .footer_logo {
