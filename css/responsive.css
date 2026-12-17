@@ -596,6 +596,8 @@
 
   .footer_information {
     align-items: flex-end;
+    margin-left: auto;
+    width: auto;
   }
   /* FOOTER SECTION END */
 }
