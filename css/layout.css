@@ -47,10 +47,12 @@ body {
   z-index: 10;
   display: none;
   width: 100%;
-  height: 405px;
+  height: 100%;
   margin: 0;
   padding: 0;
   list-style: none;
+    color: #889eb0;
+
 }
 
 .nav_list.open {
@@ -61,6 +63,8 @@ body {
 .nav_list li {
   height: 90px;
   margin: 0 17px;
+
+
 }
 
 .nav_list .nav_music {
@@ -72,6 +76,8 @@ body {
   align-items: center;
   height: 100%;
   padding: 0 0 12px;
+  color: #889eb0;
+
 }
 
 .nav_list .nav_music a {
@@ -87,8 +93,8 @@ body {
   top: 29px;
   right: 24px;
   z-index: 11;
-  width: 46px;
-  height: 44px;
+  width: 38px;
+  height: 38px;
   padding: 0;
 }
 
@@ -563,7 +569,6 @@ h3 {
 /* MERCHANDISE SECTION END */
 /* FOOTER SECTION START: Logo and information placement */
 .footer_section {
-  align-items: flex-start;
   display: flex;
   flex-direction: column;
   gap: 24px;
@@ -578,8 +583,10 @@ h3 {
 
 .footer_information {
   display: flex;
-  flex-direction: column;
-  gap: 12px;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
 }
 
 .footer_social {

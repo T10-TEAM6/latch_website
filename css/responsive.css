@@ -16,7 +16,7 @@
   }
 }
 
-@media (max-height: 480px) and (max-width: 800px) {
+@media (max-height: 480px) and (max-width: 768px) {
   .hero_title {
     top: 16%;
   }
@@ -322,7 +322,7 @@
 
 @media (min-width: 768px) {
   /* EVENTS SECTION START: Event cards in wide rows */
-  @media (min-width: 1043px) {
+  @media (min-width: 768px) {
     /* Use the desktop event rows only when the title column fits. */
     .events_section {
       padding: 40px 5vh 0;
