@@ -8,21 +8,20 @@
 a {
   text-decoration: none;
   color: #889eb0;
-  padding-bottom: 20px;
 }
 
 #release_title {
   color: #f9f9f9;
-  font-size: 24px;
+  font-size: 40px;
   font-weight: 600;
   line-height: normal;
-  margin-top: 20px;
+  margin-top: 0px;
   font-family: "Blinker";
 }
 
 #release_artist {
   color: #ffffff;
-  font-size: 18px;
+  font-size: 28px;
   line-height: normal;
   margin-top: 8px;
   font-family: "Blinker";
@@ -56,16 +55,21 @@ h2 {
 
 #release_player {
   width: 100%;
-  height: 42px;
+  max-width: none;
+  max-height: 65px;
   border: 0;
   margin-top: 30px;
   margin-bottom: 30px;
+  align-items: bottom;
+  display: block;
 }
+
 
 .release_buttons {
   display: flex;
   gap: 12px;
   margin: 20px 0;
+  padding: 0px;
 }
 
 #vinyl_btn {
@@ -94,13 +98,75 @@ h2 {
   display: none;
 }
 
+
+h3 {
+  color: #889eb0;
+  font-family: "Bebas Neue";
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 2.24px;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+.release_details {
+    margin-bottom: 200px;
+  }
+
+.track_item.playable {
+  cursor: pointer;
+}
+
+.track_item.playable:hover {
+  opacity: 0.6;
+}
+
 @media (min-width: 800px) {
   .release_details {
     display: flex;
     flex-direction: column;
     display: grid;
     grid-template-columns: 1fr 2fr;
-    gap: 100px;
-    margin: 20px 100px;
+    gap: 50px;
+    margin-left: 10vh;
+    margin-right: 10vh;
+    margin-top: 20px;
   }
+
+  .return {
+    margin-left: 10vh;
+    margin-right: 10vh;
+  }
+h2 {
+
 }
+
+
+}
+@media (max-width: 800px) {
+  .return {
+    margin-bottom: 5vh;
+    font-size: 3vh;
+  }
+  .top-margin {
+    margin-top: 50px;
+  }
+
+  #release_title {
+  margin-top: 10px;
+  }
+
+.release_buttons {
+    font-size: 30px;
+  }
+
+.track_number {
+    font-size: 25px;
+  }
+
+#release_tracks li {
+    font-size: 25px;
+  }
+
+}
+

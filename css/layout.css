@@ -340,10 +340,6 @@ h3 {
   width: 100%;
 }
 
-.music_catalog {
-  margin-top: 27px;
-}
-
 .view_all {
   align-items: center;
   display: flex;
@@ -369,15 +365,17 @@ h3 {
 
 /* EVENTS SECTION START: Event carousel and card layout */
 .events_section {
-  padding: 27px 11px 0;
+  padding: 27px 0px;
 }
 
 .events_heading {
   align-items: center;
   display: flex;
   justify-content: space-between;
-  margin-bottom: 20px;
+  margin-bottom: 0px;
   max-width: 378px;
+  margin-top: 0px;
+  padding-top: 0px;
 }
 
 .events_viewport {
@@ -431,7 +429,7 @@ h3 {
 .artists_section {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
-  margin: 32px 8px 0;
+  margin: 32px 0px 0;
 }
 
 .artists_section h2 {
@@ -453,7 +451,11 @@ h3 {
   overflow-x: auto;
   overflow-y: hidden;
   padding-bottom: 8px;
+  margin-top: 0px;
+  padding-top: 0px;
 }
+
+
 
 .artists_karrusel {
   display: flex;
@@ -484,7 +486,7 @@ h3 {
   display: flex;
   flex-direction: column;
   gap: 18px;
-  margin: 56px 11px 0;
+  margin: 56px 0px;
 }
 
 .merchandise_section h2 {

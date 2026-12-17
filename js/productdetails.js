@@ -42,17 +42,29 @@ fetch(`${url}/rest/v1/releases?slug=eq.${encodeURIComponent(slug)}&select=*,trac
     }
 
     //Vælger HTML element til tracklisten.
-    const tracklist = document.querySelector("#release_tracks");
+const tracklist = document.querySelector("#release_tracks");
+const player = document.querySelector("#release_player");
 
-    //Gennemgår tracks og tilføjer de relevante med deres track nummber og titler.
-    release.tracks.forEach((track) => {
-      tracklist.innerHTML += `
-        <li class="track_item">
-            <span class="track_number">${track.track_number}</span>
-            <span class="track_title">${track.title}</span>
-            </li>
-            `;
+release.tracks.forEach((track) => {
+  const li = document.createElement("li");
+  li.classList.add("track_item");
+
+  li.innerHTML = `
+    <span class="track_number">${track.track_number}</span>
+    <span class="track_title">${track.title}</span>
+  `;
+
+  if (track.bandcamp_embed_url) {
+    li.classList.add("playable");
+
+    li.addEventListener("click", () => {
+      player.src = track.bandcamp_embed_url;
+      player.hidden = false;
     });
+  }
+
+  tracklist.appendChild(li);
+});
   })
 
   //Viser fejl i browserens konsol.
