@@ -226,17 +226,27 @@ h2 {
   text-transform: uppercase;
 }
 
+.latest_release_buttons {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+  transform: translateY(40px);
+}
+
 .latest_release_buttons a {
   display: flex;
   justify-content: center;
   align-items: center;
   text-decoration: none;
   box-sizing: border-box;
-  width: 100%;
+  width: 50%;
 }
-
 .release_btn {
   width: 100%;
+  min-width: 180px;
+  white-space: nowrap;
+  padding: 1.8vh 20px;
+  font-size: 12px;
 }
 
 /* The latest release label uses Blinker typography. */
