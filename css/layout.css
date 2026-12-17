@@ -275,7 +275,8 @@ body {
 /* Mobile hides the release title and artist; desktop shows both. */
 .latest_release_title,
 .latest_release_artist {
-  display: none;
+  display: block;
+  margin-top: 10vh;
 }
 
 .latest_release_code {
@@ -356,13 +357,14 @@ h3 {
   margin-bottom: 16px;
 }
 
-.latest_release_bandcamp_btn,
+
 .latest_release_vinyl_btn {
   align-items: center;
   display: flex;
-  flex: 1;
-  height: 44px;
   justify-content: center;
+  width: 100%;
+  padding-top: 2.5vh;
+  padding-bottom: 2.5vh;
 }
 
 /* EVENTS SECTION START: Event carousel and card layout */

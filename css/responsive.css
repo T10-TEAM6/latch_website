@@ -1,12 +1,12 @@
 /* Responsive rules control the desktop view. */
 
-@media (max-height: 600px) and (max-width: 800px) {
+@media (max-height: 768px){
   .hero_section > p {
     top: 44%;
   }
 }
 
-@media (max-height: 540px) and (max-width: 800px) {
+@media (max-height: 768px) {
   .hero_section > p {
     top: 46%;
   }
@@ -16,7 +16,7 @@
   }
 }
 
-@media (max-height: 480px) and (max-width: 800px) {
+@media (max-height: 768px){
   .hero_title {
     top: 16%;
   }
@@ -30,7 +30,7 @@
   }
 }
 
-@media (max-height: 400px) and (max-width: 800px) {
+@media (max-height: 768px) {
   .hero_title {
     top: 3%;
   }
@@ -44,7 +44,7 @@
   }
 }
 /* Show the desktop navigation when the header has enough space. */
-@media (min-width: 800px) {
+@media (min-width: 768px) {
   /* Show the navigation links in a row on wider screens. */
   /* Show the navigation links in a row on wider screens. */
   .nav_list,
@@ -92,7 +92,7 @@
 }
 /* Mobile-first rules are extended for wider screens here. */
 /* teh vh does. so The hero fills the space below the header on desktop. */
-@media (min-width: 801px) {
+@media (min-width: 768px) {
   .hero_section {
     height: calc(100vh - 128px);
   }
@@ -122,7 +122,7 @@
     font-size: 24px;
   }
 }
-@media (min-width: 801px) and (max-height: 600px) {
+@media (min-width: 768px){
   /* Fit the hero content into short desktop windows. */
   .hero_title {
     top: 15%;
@@ -137,7 +137,7 @@
   }
 }
 
-@media (min-width: 801px) and (max-height: 480px) {
+@media (min-width: 768px){
   /* Short desktop windows keep the mobile title-to-tagline gap. */
   .hero_title {
     height: 95px;
@@ -153,7 +153,7 @@
   }
 }
 
-@media (min-width: 801px) and (max-height: 400px) {
+@media (min-width: 768px){
   .hero_title {
     top: 4%;
   }
@@ -167,7 +167,7 @@
   }
 }
 
-@media (min-width: 865px) and (max-width: 1042px) {
+@media (min-width: 768px) {
   /* Keep the stacked release layout within the existing wider layout width. */
   .latest_release_layout {
     max-width: 700px;
@@ -178,7 +178,7 @@
   }
 }
 
-@media (min-width: 1043px) {
+@media (min-width: 768px) {
   .music_karrusel_wrapper {
     width: 100%;
   }
@@ -263,7 +263,7 @@
     column-gap: 6%;
     display: grid;
     grid-template-columns: minmax(0, 50fr) minmax(0, 44fr);
-    grid-template-rows: minmax(min-content, 1fr) 241px;
+    grid-template-rows: 1fr auto;
     margin: 0;
     max-width: 1400px;
     row-gap: 0;
@@ -290,11 +290,7 @@
   }
 
   .latest_release_buttons {
-    display: grid;
-    gap: 42px;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
     margin: 28px 0 0;
-    max-width: 700px;
     width: 100%;
   }
 
@@ -303,17 +299,18 @@
     grid-row: 2;
     justify-content: flex-start;
     margin-top: 0;
-    max-width: 700px;
     width: 100%;
+    align-self: end;
+
   }
 
   .latest_release_layout .bandcamp_player .iframe_div {
-    height: 241px;
+    height: 120px;
     width: 100%;
   }
 }
 
-@media (min-width: 1251px) {
+@media (min-width: 768px) {
   /* Symmetric music section spacing and desktop heading. */
   .music_section {
     display: grid;
@@ -353,7 +350,6 @@
   }
 
   .latest_release_buttons a {
-    height: 79px;
   }
 
   /* MUSIC SECTION END */
@@ -365,9 +361,8 @@
   }
 }
 
-@media (min-width: 865px) {
   /* EVENTS SECTION START: Event cards in wide rows */
-  @media (min-width: 1043px) {
+  @media (min-width: 768px) {
     /* Use the desktop event rows only when the title column fits. */
     .events_section {
       padding: 40px 5vh 0;
@@ -574,11 +569,15 @@
     .event_cards_jan_28::after {
       bottom: 0;
     }
-  }
+  
   /* EVENTS SECTION END */
   .artists_section {
     margin: 80px 5vh 0;
   }
+
+  .latest_release_vinyl_btn {
+  margin-bottom: 1vh;
+}
 
   .artists_section > .view_all {
     display: flex;
