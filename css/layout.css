@@ -556,13 +556,12 @@ h3 {
   align-items: center;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 8px;
   width: 100%;
 }
 
-/* Hides the desktop instructions on mobile. */
+/* Keeps the instructions visible below the model on mobile and desktop. */
 .merchandise_text {
-  display: none;
   margin: 0;
   text-align: center;
 }
