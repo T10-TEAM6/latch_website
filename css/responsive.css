@@ -572,11 +572,6 @@
     margin: 120px 80px 200px;
   }
 
-  /* Shows the instructions above the desktop model. */
-  .merchandise_text {
-    display: block;
-  }
-
   /* Enlarges the hoodie display on desktop. */
   [class="3d_model"] {
     height: 600px;
@@ -584,10 +579,10 @@
     width: 100%;
   }
 
-  /* Centres the smaller desktop shop button below the model. */
+  /* Keeps the desktop shop button spaced below the instructions. */
   .shop_merch_btn {
     height: 57px;
-    margin-top: 0;
+    margin-top: 10px;
     max-width: 256px;
   }
 
