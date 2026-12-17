@@ -1,5 +1,5 @@
 /* Responsive rules control the desktop view. */
-
+/* The media queries adjust the layout as the screen gets wider, so the content has enough space on desktop. */
 @media (max-height: 600px) and (max-width: 800px) {
   .hero_content > p {
     top: 44%;
@@ -309,7 +309,6 @@
     padding: 0 5vh;
   }
 
-
   .latest_release_label {
     margin: 0 0 32px;
   }
@@ -582,8 +581,6 @@
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
     margin-top: 72px;
     margin: 120px 80px 200px 80px;
-
-
   }
 
   .merchandise_section h2,
