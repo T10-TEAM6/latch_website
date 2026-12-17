@@ -122,7 +122,7 @@
     font-size: 24px;
   }
 }
-@media (min-width: 768px){
+@media (min-width: 768px) {
   /* Fit the hero content into short desktop windows. */
   .hero_title {
     top: 15%;
@@ -137,7 +137,7 @@
   }
 }
 
-@media (min-width: 768px){
+@media (min-width: 768px) {
   /* Short desktop windows keep the mobile title-to-tagline gap. */
   .hero_title {
     height: 95px;
@@ -153,7 +153,7 @@
   }
 }
 
-@media (min-width: 768px){
+@media (min-width: 768px) {
   /* Keep the stacked release layout within the existing wider layout width. */
   .latest_release_layout {
     max-width: 700px;
@@ -265,14 +265,14 @@
     width: 100%;
   }
 
- .latest_release_details {
-  align-self: stretch;
-  grid-column: 2;
-  grid-row: 1;
-  margin-top: 0;
-  display: flex;
-  flex-direction: column;
-}
+  .latest_release_details {
+    align-self: stretch;
+    grid-column: 2;
+    grid-row: 1;
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+  }
 
   .latest_release_title,
   .latest_release_artist {
@@ -314,6 +314,7 @@
     margin: 0 0 32px;
   }
 
+<<<<<<< HEAD
   .latest_release_buttons a {
     height: auto;
     padding-top: 2.5vh;
@@ -321,6 +322,8 @@
 
   }
 
+=======
+>>>>>>> 1a463f21b8c0accdfac416ebef766ed478829bb0
   /* MUSIC SECTION END */
 }
 /* Pause the ticker when reduced motion is requested. */
