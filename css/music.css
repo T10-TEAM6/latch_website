@@ -155,8 +155,8 @@
 /* Checked checkbox */
 
 .music-page .genre-options input:checked {
-  background: #cdfb99;
-  border-color: #cdfb99;
+  background: #889eb0;
+  border-color: #889eb0;
   box-shadow: inset 0 0 0 4px #000;
 }
 
@@ -176,7 +176,7 @@
 }
 
 .music-page .clear-filters:hover {
-  color: #cdfb99;
+  color: #889eb0;
 }
 
 /* ========================================
@@ -248,8 +248,8 @@
 
 .music-page .release-details:hover {
   background: #000;
-  color: #cdfb99;
-  border-color: #cdfb99;
+  color: #889eb0;
+  border-color: #889eb0;
   box-shadow:
     0 0 3px rgba(205, 251, 153, 0.2),
     0 0 6px rgba(205, 251, 153, 0.08);
@@ -258,8 +258,8 @@
 /* Touch feedback */
 
 .music-page .release-details:active {
-  color: #cdfb99;
-  border-color: #cdfb99;
+  color: #889eb0;
+  border-color: #889eb0;
   box-shadow: 0 0 10px rgba(205, 251, 153, 0.4);
 }
 
@@ -321,11 +321,11 @@
 }
 
 .music-page .filter-toggle:hover {
-  color: #cdfb99;
+  color: #889eb0;
 }
 
 .music-page .filter-toggle:hover .filter-icon {
-  color: #cdfb99;
+  color: #889eb0;
 }
 
 /* Newest button hover */
@@ -338,8 +338,8 @@
 }
 
 .music-page #sort-filter:hover {
-  color: #cdfb99;
-  border-color: #cdfb99;
+  color: #889eb0;
+  border-color: #889eb0;
   box-shadow: 0 0 5px rgba(205, 251, 153, 0.15);
 }
 /* ========================================
@@ -499,8 +499,8 @@
 /* Checked checkbox */
 
 .music-page .genre-options input:checked {
-  background: #cdfb99;
-  border-color: #cdfb99;
+  background: #889eb0;
+  border-color: #889eb0;
   box-shadow: inset 0 0 0 4px #000;
 }
 
@@ -592,8 +592,8 @@
 
 .music-page .release-details:hover {
   background: #000;
-  color: #cdfb99;
-  border-color: #cdfb99;
+  color: #889eb0;
+  border-color: #889eb0;
   box-shadow:
     0 0 3px rgba(205, 251, 153, 0.2),
     0 0 6px rgba(205, 251, 153, 0.08);
@@ -602,8 +602,8 @@
 /* Touch feedback */
 
 .music-page .release-details:active {
-  color: #cdfb99;
-  border-color: #cdfb99;
+  color: #889eb0;
+  border-color: #a9bdcc;
   box-shadow: 0 0 10px rgba(205, 251, 153, 0.4);
 }
 
@@ -665,11 +665,11 @@
 }
 
 .music-page .filter-toggle:hover {
-  color: #cdfb99;
+  color: #889eb0;
 }
 
 .music-page .filter-toggle:hover .filter-icon {
-  color: #cdfb99;
+  color: #889eb0;
 }
 
 /* Newest button hover */
@@ -682,28 +682,25 @@
 }
 
 .music-page #sort-filter:hover {
-  color: #cdfb99;
-  border-color: #cdfb99;
+  color: #889eb0;
+  border-color: #889eb0;
   box-shadow: 0 0 5px rgba(205, 251, 153, 0.15);
 }
 
-.hero_title {
-  background-color: transparent;
-  color: #889eb0;
-  font-family: "Bebas Neue";
-  font-size: 24px;
-  font-weight: 400;
-  letter-spacing: 0.44em;
-}
+/* ========================================
+   HERO - FULL SCREEN BACKGROUND
+======================================== */
 
-/* HERO – full screen background behind navigation */
 .music-page .hero {
   position: relative;
   width: 100vw;
   height: 100vh;
   margin: 0 -20px;
   overflow: hidden;
+  background-color: #00040a;
 }
+
+/* Hero background image */
 
 .music-page .hero img.hero-animation {
   display: block;
@@ -713,21 +710,81 @@
   object-position: center;
 }
 
-/* Centered hero title */
-.music-page .hero-title {
+/* ========================================
+   HERO - GLASS PANEL
+======================================== */
+
+.music-page .hero-glass {
   position: absolute;
+  z-index: 2;
+
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 100%;
-  text-align: center;
-  font-size: clamp(28px, 4vw, 48px);
-  letter-spacing: 0.3em;
-  color: #a9bdcc;
-  margin: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: min(52%, 770px);
+  min-height: 125px;
+  padding: 20px 25px;
+
+  /* Subtle transparent glass */
+  background: linear-gradient(135deg, rgba(15, 25, 38, 0.3), rgba(35, 55, 70, 0.1), rgba(5, 12, 22, 0.3));
+
+  border: 1px solid rgba(160, 190, 210, 0.25);
+
+  /* Slight distortion of the rings behind the glass */
+  backdrop-filter: blur(2px) saturate(105%);
+  -webkit-backdrop-filter: blur(2px) saturate(105%);
+
+  /* Soft glass reflections and shadows */
+  box-shadow:
+    inset 0 1px 3px rgba(210, 230, 245, 0.12),
+    inset 0 -3px 8px rgba(0, 0, 0, 0.25),
+    0 8px 25px rgba(0, 0, 0, 0.18);
+
+  overflow: hidden;
 }
 
-/* Navigation placed above the hero image */
+/* Subtle reflection on the glass */
+
+.music-page .hero-glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(115deg, transparent 15%, rgba(200, 225, 240, 0.05) 45%, transparent 75%);
+
+  pointer-events: none;
+}
+
+/* ========================================
+   HERO - TITLE
+======================================== */
+
+.music-page .hero-title {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  margin: 0;
+
+  text-align: center;
+  background: transparent;
+  color: #a9bdcc;
+
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 400;
+  letter-spacing: 0.3em;
+}
+
+/* ========================================
+   HERO - NAVIGATION
+======================================== */
+
 .music-page .site_header {
   position: absolute;
   top: 0;
@@ -736,17 +793,185 @@
   z-index: 10;
   background: transparent;
 }
-/* Navigation spacing on music page */
-.music-page .site_header {
-  padding-left: 35px;
-  padding-right: 0;
+
+/* ========================================
+   RESPONSIVE - MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+  .music-page .hero-glass {
+    width: 82%;
+    min-height: 90px;
+    padding: 20px 14px;
+  }
+
+  .music-page .hero-title {
+    font-size: clamp(24px, 6vw, 36px);
+    letter-spacing: 0.2em;
+  }
+}
+/* ========================================
+   HERO – GLASS PANEL
+======================================== */
+
+.music-page .hero-glass {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Ruden tilpasses nu tekstens bredde */
+  width: fit-content;
+  max-width: calc(100% - 40px);
+  min-height: unset;
+  padding: 14px 32px;
+
+  /* Diskret glas-effekt */
+  background: rgba(15, 25, 38, 0.18);
+  border: 1px solid rgba(160, 190, 210, 0.22);
+
+  backdrop-filter: blur(4px) saturate(110%);
+  -webkit-backdrop-filter: blur(4px) saturate(110%);
+
+  box-shadow:
+    inset 0 1px 3px rgba(210, 230, 245, 0.12),
+    0 5px 18px rgba(0, 0, 0, 0.15);
+
+  overflow: hidden;
 }
 
-.music-page .site_header nav {
-  width: 100%;
+/* Diskret refleksion i glasset */
+.music-page .hero-glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 15%, rgba(200, 225, 240, 0.05) 45%, transparent 75%);
+  pointer-events: none;
 }
 
-.music-page .site_header .nav_list {
-  margin-left: auto;
-  margin-right: -15px;
+/* HERO TITLE */
+.music-page .hero-glass .hero-title,
+.music-page .hero-glass .hero_title {
+  position: relative;
+  z-index: 1;
+  width: auto;
+  margin: 0;
+  white-space: nowrap;
+  text-align: center;
+
+  color: #889eb0;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 400;
+  letter-spacing: 0.3em;
+}
+
+/* MOBIL */
+@media (max-width: 600px) {
+  .music-page .hero-glass {
+    padding: 12px 18px;
+    max-width: calc(100% - 30px);
+  }
+
+  .music-page .hero-glass .hero-title,
+  .music-page .hero-glass .hero_title {
+    font-size: clamp(22px, 5vw, 32px);
+    letter-spacing: 0.2em;
+  }
+}
+/* Moves the logo slightly inward from the left edge */
+.music-page .site_header nav > a:first-child {
+  margin-left: 38px;
+}
+.music-page .hero img.hero-animation {
+  animation: waveGlow 12s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+
+@keyframes waveGlow {
+  0% {
+    filter: brightness(1);
+    transform: scale(1);
+  }
+
+  50% {
+    filter: brightness(1.06);
+    transform: scale(1.008);
+  }
+
+  100% {
+    filter: brightness(1.02);
+    transform: scale(1);
+  }
+}
+
+/* More space between the last releases and the footer */
+.music-page .music-catalog {
+  padding-bottom: 200px;
+}
+
+/* Subtle floating movement in the hero rings */
+
+.music-page .hero-animation {
+  animation: ringMovement 24s ease-in-out infinite alternate;
+  transform-origin: center center;
+}
+
+/* Subtle floating movement in the hero rings */
+
+.music-page .hero-animation {
+  animation: ringMovement 24s ease-in-out infinite alternate;
+  transform-origin: center center;
+}
+
+@keyframes ringMovement {
+  0% {
+    transform: scale(1) translateY(0);
+  }
+
+  50% {
+    transform: scale(1.06) translateY(-13px);
+  }
+
+  100% {
+    transform: scale(1.02) translateY(6px);
+  }
+}
+/* ========================================
+   HERO – SUBTLE MOVING LIGHT
+======================================== */
+
+.music-page .hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+
+  background: linear-gradient(115deg, transparent 25%, rgba(125, 185, 225, 0.05) 42%, rgba(170, 210, 240, 0.13) 50%, rgba(125, 185, 225, 0.05) 58%, transparent 75%);
+
+  background-size: 220% 220%;
+  animation: movingLight 16s ease-in-out infinite alternate;
+}
+
+@keyframes movingLight {
+  0% {
+    background-position: 0% 50%;
+    opacity: 0.45;
+  }
+
+  100% {
+    background-position: 100% 50%;
+    opacity: 0.9;
+  }
+}
+@media (max-width: 600px) {
+  .music-page .hero img.hero-animation {
+    object-fit: contain;
+  }
 }
