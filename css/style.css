@@ -163,7 +163,7 @@ h3 {
 
 /* The ticker font, color, and movement follow Figma and the documented method. */
 .ticker_track {
-  animation: ticker_move 36s linear infinite;
+  animation: ticker_move 150s linear infinite;
   color: #cdfb99;
   font-family: "Bitcount Grid Single";
   font-size: 12px;

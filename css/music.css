@@ -1,0 +1,752 @@
+/* ========================================
+   MUSIC TOOLBAR - FILTER & SORTING
+======================================== */
+
+.music-page .music-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 32px;
+  font-family: "Blinker Light", sans-serif;
+}
+
+/* Filter button */
+
+.music-page .filter-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-family: "Blinker Light", sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.music-page .filter-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  color: #fff;
+}
+
+/* Sorting dropdown - closed state */
+
+.music-page #sort-filter {
+  appearance: none;
+  -webkit-appearance: none;
+
+  background-color: #000;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23ffffff' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+
+  border: 1px solid #343434;
+  border-radius: 2px;
+
+  padding: 10px 32px 10px 12px;
+
+  color: #fff;
+  font-family: "Blinker Light", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+
+  cursor: pointer;
+  outline: none;
+  box-shadow: none;
+}
+
+/* Sorting options */
+
+.music-page #sort-filter option {
+  background-color: #000;
+  color: #fff;
+}
+
+/* Remove focus outline */
+
+.music-page #sort-filter:focus,
+.music-page #sort-filter:focus-visible {
+  outline: none;
+  border-color: #343434;
+  box-shadow: none;
+}
+
+/* ========================================
+   GENRE FILTER PANEL
+======================================== */
+
+.music-page .genre-panel {
+  background: #000;
+  border: 1px solid #343434;
+  border-radius: 6px;
+  padding: 28px 24px;
+  margin-bottom: 32px;
+  color: #fff;
+  font-family: "Blinker Light", sans-serif;
+}
+
+/* Hide panel when closed */
+
+.music-page .genre-panel[hidden] {
+  display: none;
+}
+
+/* Panel header */
+
+.music-page .genre-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 26px;
+}
+
+.music-page .genre-panel-header h3 {
+  font-family: "Blinker Light", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+.music-page .genre-panel-header button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-family: "Blinker Light", sans-serif;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Genre checkboxes */
+
+.music-page .genre-options {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.music-page .genre-options label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #fff;
+  font-family: "Blinker Light", sans-serif;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Checkbox appearance */
+
+.music-page .genre-options input {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  background: #000;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Checked checkbox */
+
+.music-page .genre-options input:checked {
+  background: #cdfb99;
+  border-color: #cdfb99;
+  box-shadow: inset 0 0 0 4px #000;
+}
+
+/* Clear filters button */
+
+.music-page .clear-filters {
+  display: block;
+  margin: 28px auto 0;
+  padding: 10px 20px;
+  background: transparent;
+  border: none;
+  color: #889eb0;
+  font-family: "Blinker Light", sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.music-page .clear-filters:hover {
+  color: #cdfb99;
+}
+
+/* ========================================
+   RELEASE GRID - MOBILE FIRST
+======================================== */
+
+.music-page .release-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 14px;
+}
+
+/* ========================================
+   RELEASE CARDS
+======================================== */
+
+.music-page .release-card {
+  min-width: 0;
+}
+
+.music-page .release-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.music-page .release-info {
+  padding-top: 10px;
+}
+
+.music-page .release-info h3 {
+  font-size: 16px;
+  line-height: 1.2;
+  margin-bottom: 5px;
+}
+
+.music-page .release-artist {
+  font-size: 14px;
+  line-height: 1.3;
+  color: #b7b7b7;
+}
+
+/* ========================================
+   RELEASE BUTTON - BLACK + LIME LASER
+======================================== */
+
+.music-page .release-details {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 12px;
+  padding: 12px 16px;
+  min-width: 130px;
+
+  background: #000;
+  border: 1px solid #343434;
+  border-radius: 2px;
+
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+/* Lime effect on hover */
+
+.music-page .release-details:hover {
+  background: #000;
+  color: #cdfb99;
+  border-color: #cdfb99;
+  box-shadow:
+    0 0 3px rgba(205, 251, 153, 0.2),
+    0 0 6px rgba(205, 251, 153, 0.08);
+}
+
+/* Touch feedback */
+
+.music-page .release-details:active {
+  color: #cdfb99;
+  border-color: #cdfb99;
+  box-shadow: 0 0 10px rgba(205, 251, 153, 0.4);
+}
+
+/* ========================================
+   DESKTOP - FOUR COLUMNS
+======================================== */
+
+@media (min-width: 900px) {
+  .music-page .release-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px 18px;
+  }
+}
+/* ========================================
+   FINAL FILTER & SORTING ADJUSTMENTS
+======================================== */
+
+/* Compact genre panel */
+
+.music-page .genre-panel {
+  padding: 22px 24px;
+  margin-bottom: 24px;
+}
+
+/* Two columns for genre options */
+
+.music-page .genre-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 32px;
+}
+
+.music-page .genre-panel-header {
+  margin-bottom: 20px;
+}
+
+.music-page .clear-filters {
+  margin-top: 20px;
+}
+
+/* Filter button hover */
+
+.music-page .filter-toggle {
+  transition: color 0.25s ease;
+}
+
+.music-page .filter-toggle:hover {
+  color: #889eb0;
+}
+
+.music-page .filter-toggle:hover .filter-icon {
+  color: #889eb0;
+}
+
+/* Filter button hover */
+
+.music-page .filter-toggle {
+  transition: color 0.25s ease;
+}
+
+.music-page .filter-toggle:hover {
+  color: #cdfb99;
+}
+
+.music-page .filter-toggle:hover .filter-icon {
+  color: #cdfb99;
+}
+
+/* Newest button hover */
+
+.music-page #sort-filter {
+  transition:
+    border-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.music-page #sort-filter:hover {
+  color: #cdfb99;
+  border-color: #cdfb99;
+  box-shadow: 0 0 5px rgba(205, 251, 153, 0.15);
+}
+/* ========================================
+   MUSIC TOOLBAR - FILTER & SORTING
+======================================== */
+
+.music-page .music-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 32px;
+  font-family: "Blinker Light", sans-serif;
+}
+
+/* Filter button */
+
+.music-page .filter-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-family: "Blinker Light", sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.music-page .filter-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  color: #fff;
+}
+
+/* Sorting dropdown - closed state */
+
+.music-page #sort-filter {
+  appearance: none;
+  -webkit-appearance: none;
+
+  background-color: #000;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23ffffff' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+
+  border: 1px solid #343434;
+  border-radius: 2px;
+
+  padding: 10px 32px 10px 12px;
+
+  color: #fff;
+  font-family: "Blinker Light", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+
+  cursor: pointer;
+  outline: none;
+  box-shadow: none;
+}
+
+/* Sorting options */
+
+.music-page #sort-filter option {
+  background-color: #000;
+  color: #fff;
+}
+
+/* Remove focus outline */
+
+.music-page #sort-filter:focus,
+.music-page #sort-filter:focus-visible {
+  outline: none;
+  border-color: #343434;
+  box-shadow: none;
+}
+
+/* ========================================
+   GENRE FILTER PANEL
+======================================== */
+
+.music-page .genre-panel {
+  background: #000;
+  border: 1px solid #343434;
+  border-radius: 6px;
+  padding: 28px 24px;
+  margin-bottom: 32px;
+  color: #fff;
+  font-family: "Blinker Light", sans-serif;
+}
+
+/* Hide panel when closed */
+
+.music-page .genre-panel[hidden] {
+  display: none;
+}
+
+/* Panel header */
+
+.music-page .genre-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 26px;
+}
+
+.music-page .genre-panel-header h3 {
+  font-family: "Blinker Light", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+.music-page .genre-panel-header button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-family: "Blinker Light", sans-serif;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Genre checkboxes */
+
+.music-page .genre-options {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.music-page .genre-options label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #fff;
+  font-family: "Blinker Light", sans-serif;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Checkbox appearance */
+
+.music-page .genre-options input {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  background: #000;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Checked checkbox */
+
+.music-page .genre-options input:checked {
+  background: #cdfb99;
+  border-color: #cdfb99;
+  box-shadow: inset 0 0 0 4px #000;
+}
+
+/* Clear filters button */
+
+.music-page .clear-filters {
+  display: block;
+  margin: 28px auto 0;
+  padding: 10px 20px;
+  background: transparent;
+  border: none;
+  color: #889eb0;
+  font-family: "Blinker Light", sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.music-page .clear-filters:hover {
+  color: #cdfb99;
+}
+
+/* ========================================
+   RELEASE GRID - MOBILE FIRST
+======================================== */
+
+.music-page .release-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 14px;
+}
+
+/* ========================================
+   RELEASE CARDS
+======================================== */
+
+.music-page .release-card {
+  min-width: 0;
+}
+
+.music-page .release-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.music-page .release-info {
+  padding-top: 10px;
+}
+
+.music-page .release-info h3 {
+  font-size: 16px;
+  line-height: 1.2;
+  margin-bottom: 5px;
+}
+
+.music-page .release-artist {
+  font-size: 14px;
+  line-height: 1.3;
+  color: #b7b7b7;
+}
+
+/* ========================================
+   RELEASE BUTTON - BLACK + LIME LASER
+======================================== */
+
+.music-page .release-details {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 12px;
+  padding: 12px 16px;
+  min-width: 130px;
+
+  background: #000;
+  border: 1px solid #343434;
+  border-radius: 2px;
+
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+/* Lime effect on hover */
+
+.music-page .release-details:hover {
+  background: #000;
+  color: #cdfb99;
+  border-color: #cdfb99;
+  box-shadow:
+    0 0 3px rgba(205, 251, 153, 0.2),
+    0 0 6px rgba(205, 251, 153, 0.08);
+}
+
+/* Touch feedback */
+
+.music-page .release-details:active {
+  color: #cdfb99;
+  border-color: #cdfb99;
+  box-shadow: 0 0 10px rgba(205, 251, 153, 0.4);
+}
+
+/* ========================================
+   DESKTOP - FOUR COLUMNS
+======================================== */
+
+@media (min-width: 900px) {
+  .music-page .release-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px 18px;
+  }
+}
+/* ========================================
+   FINAL FILTER & SORTING ADJUSTMENTS
+======================================== */
+
+/* Compact genre panel */
+
+.music-page .genre-panel {
+  padding: 22px 24px;
+  margin-bottom: 24px;
+}
+
+/* Two columns for genre options */
+
+.music-page .genre-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 32px;
+}
+
+.music-page .genre-panel-header {
+  margin-bottom: 20px;
+}
+
+.music-page .clear-filters {
+  margin-top: 20px;
+}
+
+/* Filter button hover */
+
+.music-page .filter-toggle {
+  transition: color 0.25s ease;
+}
+
+.music-page .filter-toggle:hover {
+  color: #889eb0;
+}
+
+.music-page .filter-toggle:hover .filter-icon {
+  color: #889eb0;
+}
+
+/* Filter button hover */
+
+.music-page .filter-toggle {
+  transition: color 0.25s ease;
+}
+
+.music-page .filter-toggle:hover {
+  color: #cdfb99;
+}
+
+.music-page .filter-toggle:hover .filter-icon {
+  color: #cdfb99;
+}
+
+/* Newest button hover */
+
+.music-page #sort-filter {
+  transition:
+    border-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.music-page #sort-filter:hover {
+  color: #cdfb99;
+  border-color: #cdfb99;
+  box-shadow: 0 0 5px rgba(205, 251, 153, 0.15);
+}
+
+.hero_title {
+  background-color: transparent;
+  color: #889eb0;
+  font-family: "Bebas Neue";
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: 0.44em;
+}
+
+/* HERO – full screen background behind navigation */
+.music-page .hero {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  margin: 0 -20px;
+  overflow: hidden;
+}
+
+.music-page .hero img.hero-animation {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Centered hero title */
+.music-page .hero-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  text-align: center;
+  font-size: clamp(28px, 4vw, 48px);
+  letter-spacing: 0.3em;
+  color: #a9bdcc;
+  margin: 0;
+}
+
+/* Navigation placed above the hero image */
+.music-page .site_header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  background: transparent;
+}
+/* Navigation spacing on music page */
+.music-page .site_header {
+  padding-left: 35px;
+  padding-right: 0;
+}
+
+.music-page .site_header nav {
+  width: 100%;
+}
+
+.music-page .site_header .nav_list {
+  margin-left: auto;
+  margin-right: -15px;
+}

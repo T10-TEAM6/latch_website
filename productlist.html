@@ -3,13 +3,136 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <link rel="icon" type="image/svg+xml" href="img/logolatch_white.svg" />
+
     <link rel="stylesheet" href="css/general.css" />
     <link rel="stylesheet" href="css/layout.css" />
-    <link rel="stylesheet" href="css/product.css" />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/responsive.css" />
-    <title>Product_List</title>
+    <link rel="stylesheet" href="css/music.css" />
+
+    <title>LATCh Records – Music</title>
   </head>
-  <body></body>
+
+  <body class="music-page">
+    <!-- Navigation -->
+    <header class="site_header">
+      <nav>
+        <a href="index.html">
+          <img src="img/logolatch_white.svg" alt="LATCh Records" />
+        </a>
+
+        <button class="menu_toggle" type="button" aria-expanded="false">
+          <img src="img/svg/burgermenu.svg" alt="Menu" />
+        </button>
+
+        <ul class="nav_list">
+          <li><a href="index.html">MUSIC</a></li>
+          <li><a href="#music">ARTISTS</a></li>
+          <li><a href="#artists">EVENTS</a></li>
+          <li><a href="#events">MERCH</a></li>
+          <li><a href="about">ABOUT</a></li>
+        </ul>
+
+        <button class="close_btn" type="button" aria-label="Close menu">
+          <img src="img/close_btn.webp" alt="Close menu" />
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero section -->
+      <section class="hero">
+        <img src="img/latch-hero-banner.webp" class="hero-animation" alt="" />
+        <h1 class="hero-title">LATCH RECORDS</h1>
+      </section>
+
+      <!-- Music heading -->
+
+      <!-- Music catalogue -->
+      <section class="music-catalog" id="music">
+        <h2>MUSIC</h2>
+
+        <!-- Filter and sorting options -->
+        <div class="music-toolbar">
+          <button class="filter-toggle" id="filter-toggle" type="button" aria-expanded="false">
+            FILTER
+
+            <svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M8 3v6M16 9v6M10 15v6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+            </svg>
+          </button>
+
+          <select id="sort-filter" aria-label="Sort releases">
+            <option value="newest">NEWEST</option>
+            <option value="oldest">OLDEST</option>
+            <option value="default">DEFAULT</option>
+          </select>
+        </div>
+
+        <!-- Genre filter panel -->
+        <div class="genre-panel" id="genre-panel" hidden>
+          <div class="genre-panel-header">
+            <h3>FILTER BY GENRE</h3>
+            <button id="close-filter" type="button" aria-label="Close filter">×</button>
+          </div>
+
+          <div class="genre-options">
+            <label><input type="checkbox" value="minimal techno" /> Minimal Techno</label>
+            <label><input type="checkbox" value="minimal house" /> Minimal House</label>
+            <label><input type="checkbox" value="tech house" /> Tech House</label>
+            <label><input type="checkbox" value="dub techno" /> Dub Techno</label>
+            <label><input type="checkbox" value="deep house" /> Deep House</label>
+            <label><input type="checkbox" value="detroit techno" /> Detroit Techno</label>
+            <label><input type="checkbox" value="chicago house" /> Chicago House</label>
+            <label><input type="checkbox" value="industrial" /> Industrial</label>
+          </div>
+
+          <button class="clear-filters" id="clear-filters" type="button">CLEAR FILTERS</button>
+        </div>
+
+        <!-- Releases loaded from Supabase -->
+        <div class="release-grid" id="release-grid">
+          <!-- Releases are inserted here by JavaScript -->
+        </div>
+      </section>
+
+      <!-- Scrolling ticker -->
+      <div class="ticker">
+        <div class="ticker_track">
+          <p>LATCH RECORDS &mdash; MINIMAL TECHNO &mdash; MINIMAL HOUSE &mdash; TECH HOUSE &mdash; DUB TECHNO &mdash; DEEP HOUSE &mdash; DETROIT TECHNO &mdash; CHICAGO HOUSE &mdash; INDUSTRIAL &mdash;</p>
+          <p>LATCH RECORDS &mdash; MINIMAL TECHNO &mdash; MINIMAL HOUSE &mdash; TECH HOUSE &mdash; DUB TECHNO &mdash; DEEP HOUSE &mdash; DETROIT TECHNO &mdash; CHICAGO HOUSE &mdash; INDUSTRIAL &mdash;</p>
+          <p>LATCH RECORDS &mdash; MINIMAL TECHNO &mdash; MINIMAL HOUSE &mdash; TECH HOUSE &mdash; DUB TECHNO &mdash; DEEP HOUSE &mdash; DETROIT TECHNO &mdash; CHICAGO HOUSE &mdash; INDUSTRIAL &mdash;</p>
+          <p>LATCH RECORDS &mdash; MINIMAL TECHNO &mdash; MINIMAL HOUSE &mdash; TECH HOUSE &mdash; DUB TECHNO &mdash; DEEP HOUSE &mdash; DETROIT TECHNO &mdash; CHICAGO HOUSE &mdash; INDUSTRIAL &mdash;</p>
+        </div>
+
+        <div class="ticker_track">
+          <p>LATCH RECORDS &mdash; MINIMAL TECHNO &mdash; MINIMAL HOUSE &mdash; TECH HOUSE &mdash; DUB TECHNO &mdash; DEEP HOUSE &mdash; DETROIT TECHNO &mdash; CHICAGO HOUSE &mdash; INDUSTRIAL &mdash;</p>
+          <p>LATCH RECORDS &mdash; MINIMAL TECHNO &mdash; MINIMAL HOUSE &mdash; TECH HOUSE &mdash; DUB TECHNO &mdash; DEEP HOUSE &mdash; DETROIT TECHNO &mdash; CHICAGO HOUSE &mdash; INDUSTRIAL &mdash;</p>
+          <p>LATCH RECORDS &mdash; MINIMAL TECHNO &mdash; MINIMAL HOUSE &mdash; TECH HOUSE &mdash; DUB TECHNO &mdash; DEEP HOUSE &mdash; DETROIT TECHNO &mdash; CHICAGO HOUSE &mdash; INDUSTRIAL &mdash;</p>
+          <p>LATCH RECORDS &mdash; MINIMAL TECHNO &mdash; MINIMAL HOUSE &mdash; TECH HOUSE &mdash; DUB TECHNO &mdash; DEEP HOUSE &mdash; DETROIT TECHNO &mdash; CHICAGO HOUSE &mdash; INDUSTRIAL &mdash;</p>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer_section">
+      <img class="footer_logo" src="img/logolatch_white.svg" alt="LATCh Records" />
+
+      <div class="footer_information">
+        <p class="footer_contact">Contact:</p>
+
+        <div class="footer_social">
+          <img src="img/facebook.webp" alt="Facebook" />
+          <img src="img/instagram.webp" alt="Instagram" />
+          <img src="img/linkedin.webp" alt="LinkedIn" />
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/burger.js"></script>
+    <script src="js/productlist.js"></script>
+  </body>
 </html>
