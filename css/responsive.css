@@ -321,8 +321,18 @@
 }
 
 @media (min-width: 768px) {
+  /* All section headings follow the desktop Events typography. */
+  h2 {
+    color: #889eb0;
+    font-size: 60px;
+    letter-spacing: 0;
+    line-height: 60px;
+    margin: 0;
+    text-transform: lowercase;
+  }
+
   /* EVENTS SECTION START: Event cards in wide rows */
-  @media (min-width: 768px) {
+  @media (min-width: 1060px) {
     /* Use the desktop event rows only when the title column fits. */
     .events_section {
       padding: 40px 5vh 0;
@@ -331,16 +341,6 @@
     .events_heading {
       margin: 100px 0 32px 5px;
       max-width: none;
-    }
-
-    /* All section headings follow the desktop Events typography. */
-    h2 {
-      color: #889eb0;
-      font-size: 60px;
-      letter-spacing: 0;
-      line-height: 60px;
-      margin: 0;
-      text-transform: lowercase;
     }
 
     /* The timeline and its active segment match the desktop prototype. */
@@ -361,9 +361,11 @@
     }
 
     .events_karrusel {
+      direction: ltr;
       display: flex;
       flex-direction: column;
       gap: 0;
+      width: 100%;
     }
 
     .event_cards {
@@ -570,6 +572,11 @@
     margin: 120px 80px 200px;
   }
 
+  /* Shows the instructions above the desktop model. */
+  .merchandise_text {
+    display: block;
+  }
+
   /* Enlarges the hoodie display on desktop. */
   [class="3d_model"] {
     height: 600px;
@@ -577,10 +584,10 @@
     width: 100%;
   }
 
-  /* Keeps the desktop shop button spaced below the instructions. */
+  /* Centres the smaller desktop shop button below the model. */
   .shop_merch_btn {
     height: 57px;
-    margin-top: 10px;
+    margin-top: 0;
     max-width: 256px;
   }
 
@@ -596,8 +603,6 @@
 
   .footer_information {
     align-items: flex-end;
-    margin-left: auto;
-    width: auto;
   }
   /* FOOTER SECTION END */
 }
