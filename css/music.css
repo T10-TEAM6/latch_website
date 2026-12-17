@@ -199,10 +199,9 @@
   transition: filter 0.3s ease;
 }
 
-.music-page .release-card:hover{
+.music-page .release-card:hover {
   filter: brightness(0.5);
 }
-
 
 .music-page .release-cover {
   display: block;
@@ -923,7 +922,7 @@
 /* Subtle floating movement in the hero rings */
 
 .music-page .hero-animation {
-  animation: ringMovement 24s ease-in-out infinite alternate;
+  animation: ringMovement 20 ease-in-out infinite alternate;
   transform-origin: center center;
 }
 
@@ -933,11 +932,11 @@
   }
 
   50% {
-    transform: scale(1.06) translateY(-13px);
+    transform: scale(1.08) translateY(-18px);
   }
 
   100% {
-    transform: scale(1.02) translateY(6px);
+    transform: scale(1.03) translateY(8px);
   }
 }
 /* ========================================
@@ -954,7 +953,7 @@
   background: linear-gradient(115deg, transparent 25%, rgba(125, 185, 225, 0.05) 42%, rgba(170, 210, 240, 0.13) 50%, rgba(125, 185, 225, 0.05) 58%, transparent 75%);
 
   background-size: 220% 220%;
-  animation: movingLight 16s ease-in-out infinite alternate;
+  animation: movingLight 13s ease-in-out infinite alternate;
 }
 
 @keyframes movingLight {
@@ -972,4 +971,73 @@
   .music-page .hero img.hero-animation {
     object-fit: contain;
   }
+}
+.music-page .release-player {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0;
+  width: 100%;
+}
+
+/* Preview button */
+
+.music-page .preview-play {
+  flex-shrink: 0;
+  padding: 6px 14px;
+
+  background: #00040a;
+  color: #fff;
+  border: 1px solid rgba(169, 189, 204, 0.4);
+  border-radius: 0;
+
+  font-family: "Blinker Light", sans-serif;
+  font-size: 8px;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+
+  cursor: pointer;
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* Hover effect */
+
+.music-page .preview-play:hover {
+  background: #182b3a;
+  color: #fff;
+  border-color: #a9bdcc;
+}
+
+/* Remove default focus outline */
+
+.music-page .preview-play:focus,
+.music-page .preview-play:focus-visible {
+  outline: none;
+}
+
+/* Progress bar */
+
+.music-page .preview-progress-container {
+  flex: 1;
+  height: 2px;
+  background: rgba(169, 189, 204, 0.2);
+  overflow: hidden;
+}
+
+.music-page .preview-progress {
+  width: 0%;
+  height: 100%;
+  background: #a9bdcc;
+  transition: width 0.1s linear;
+}
+
+/* Track duration */
+
+.music-page .preview-time {
+  color: #a9bdcc;
+  font-family: "Blinker Light", sans-serif;
+  font-size: 12px;
+  white-space: nowrap;
 }

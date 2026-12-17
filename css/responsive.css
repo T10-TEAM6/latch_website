@@ -606,3 +606,11 @@
   }
   /* FOOTER SECTION END */
 }
+
+/* Keep the mobile menu background full screen. */
+@media (max-width: 767px) {
+  .nav_list {
+    min-height: 100vh;
+    background-color: #00040a;
+  }
+}
