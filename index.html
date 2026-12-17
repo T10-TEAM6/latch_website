@@ -136,8 +136,7 @@
             <p class="latest_release_title">Karmico EP</p>
             <p class="latest_release_artist">Arp</p>
             <div class="latest_release_buttons">
-                <a href="productdetails.html?slug=karmico"><button class="release_btn" type="button">SEE RELEASE</button>
-            </a>
+              <a href="productdetails.html?slug=karmico"><button class="release_btn" type="button">SEE RELEASE</button> </a>
               <!-- <a class="latest_release_bandcamp_btn" href="https://latchrecords.bandcamp.com/album/karmico"> BANDCAMP </a> -->
             </div>
           </div>
@@ -232,7 +231,10 @@
     <!-- merchandise section start. Merchandise image and shop link -->
     <section class="merchandise_section" id="merch">
       <h2>Merchandise</h2>
-      <img class="merchandise_image" src="img/merchandise.webp" alt="LATCh Records merchandise" />
+      <!-- Displays the exported Blender hoodie as an interactive 3D model.
+    ------------
+     Model Viewer loads the GLB file and lets visitors rotate the hoodie. -->
+      <model-viewer class="merchandise_image" src="assets/latch-hoodie.glb" alt="White LATCh hoodie with the LATCh logo" camera-controls min-camera-orbit="auto 90deg auto" max-camera-orbit="auto 90deg auto" shadow-intensity="1"> </model-viewer>
       <a class="shop_merch_btn" href="https://latchrecords.bandcamp.com/merch">SHOP MERCH</a>
     </section>
     <!-- merchandise section end -->
