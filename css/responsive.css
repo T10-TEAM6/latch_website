@@ -253,7 +253,7 @@
     column-gap: 6%;
     display: grid;
     grid-template-columns: minmax(0, 50fr) minmax(0, 44fr);
-    grid-template-rows: minmax(min-content, 1fr) 241px;
+    grid-template-rows: minmax(min-content, 1fr) 120px;
     margin: 0;
     max-width: 1400px;
     row-gap: 0;
@@ -297,8 +297,9 @@
     width: 100%;
   }
 
+  /* Match the desktop player height to the Bandcamp content. */
   .latest_release_layout .bandcamp_player .iframe_div {
-    height: 241px;
+    height: 120px;
     width: 100%;
   }
 }
