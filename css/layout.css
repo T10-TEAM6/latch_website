@@ -166,9 +166,10 @@ body {
   align-items: center;
   display: flex;
   justify-content: center;
-  transition: background-color 0.3s ease,
-              color 0.3s ease,
-              border-color 0.3s ease;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .hero_music_btn {
@@ -183,7 +184,7 @@ body {
   border-color: #889eb0;
 }
 
-.release_btn{
+.release_btn {
   border: 1px solid #889eb0;
   border-radius: 3px;
   cursor: pointer;
@@ -197,11 +198,12 @@ body {
   padding-top: 2.5vh;
   padding-bottom: 2.5vh;
   width: 100%;
-  transition: background-color 0.3s ease,
-              color 0.3s ease;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
 
-.latest_release_buttons :hover{
+.latest_release_buttons :hover {
   background-color: #889eb0;
   color: #060606;
 }
@@ -262,7 +264,7 @@ body {
   cursor: pointer;
 }
 
-.album_cards:hover{
+.album_cards:hover {
   filter: brightness(0.5);
 }
 
@@ -356,7 +358,6 @@ h3 {
   margin: 0 0 7px;
 }
 
-
 .latest_release_label {
   width: fit-content;
 }
@@ -378,19 +379,16 @@ h3 {
   display: inline-block;
   max-width: 100%;
   width: fit-content;
-    transition: filter 0.2s ease;
-
+  transition: filter 0.2s ease;
 }
 
 .view_all:hover {
   filter: brightness(0.7);
-
 }
 
 .music_catalog > .view_all {
   margin-bottom: 16px;
 }
-
 
 .latest_release_bandcamp_btn,
 .latest_release_vinyl_btn {
@@ -399,7 +397,6 @@ h3 {
   flex: 1;
   height: 44px;
   justify-content: center;
-  
 }
 
 /* EVENTS SECTION START: Event carousel and card layout */
@@ -461,17 +458,16 @@ h3 {
   align-items: center;
   display: flex;
   justify-content: center;
-  transition: background-color 0.3s ease,
-              color 0.3s ease,
-              border-color 0.3s ease;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .event_tickets_btn:hover,
 .shop_merch_btn:hover {
   background-color: #889eb0;
   color: #060606;
-
-
 }
 
 /* EVENTS SECTION END */
@@ -510,8 +506,6 @@ h3 {
   padding-top: 0px;
 }
 
-
-
 .artists_karrusel {
   display: flex;
   gap: 16px;
@@ -536,30 +530,50 @@ h3 {
   width: 100%;
 }
 
-/* MERCHANDISE SECTION START: Image and shop button placement */
+/* Stacks the merchandise heading, model and shop link on mobile. */
 .merchandise_section {
+  align-items: center;
   display: flex;
   flex-direction: column;
   gap: 18px;
-  margin: 56px 0px;
+  margin: 56px 6px;
 }
 
+/* Keeps the merchandise heading aligned to the left. */
 .merchandise_section h2 {
+  align-self: flex-start;
   margin: 0;
 }
 
-.shop_merch_btn {
-  height: 48px;
-  max-width: 264px;
+/* Keeps the model and shop link centred inside the section. */
+.merch_div {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
   width: 100%;
 }
 
-.merchandise_image {
-  display: block;
-  height: auto;
-  max-width: 100%;
+/* Hides the desktop instructions on mobile. */
+.merchandise_text {
+  display: none;
+  margin: 0;
+  text-align: center;
 }
 
+/* Gives the mobile hoodie enough space to be clearly visible. */
+[class="3d_model"] {
+  display: block;
+  height: 280px;
+  width: 100%;
+}
+
+/* Matches the full-width mobile shop button. */
+.shop_merch_btn {
+  height: 48px;
+  margin-top: 30px;
+  width: 100%;
+}
 /* MERCHANDISE SECTION END */
 /* FOOTER SECTION START: Logo and information placement */
 .footer_section {

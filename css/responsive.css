@@ -567,25 +567,28 @@
   .artist_cards h3 {
     margin-top: 13px;
   }
-  /* MERCHANDISE SECTION START: Two-column content */
+  /* Keeps the merchandise section spaced correctly on desktop. */
   .merchandise_section {
-    align-items: center;
-    display: grid;
-    gap: 24px;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
-    margin-top: 72px;
-    margin: 120px 80px 200px 80px;
+    margin: 120px 80px 200px;
   }
 
-  .merchandise_section h2,
-  .shop_merch_btn {
-    grid-column: 1;
+  /* Shows the instructions above the desktop model. */
+  .merchandise_text {
+    display: block;
   }
 
-  .merchandise_image {
-    grid-column: 2;
-    grid-row: 1 / span 2;
+  /* Enlarges the hoodie display on desktop. */
+  [class="3d_model"] {
+    height: 600px;
+    max-width: 700px;
     width: 100%;
+  }
+
+  /* Centres the smaller desktop shop button below the model. */
+  .shop_merch_btn {
+    height: 57px;
+    margin-top: 0;
+    max-width: 256px;
   }
 
   /* MERCHANDISE SECTION END */
