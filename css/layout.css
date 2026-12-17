@@ -346,13 +346,13 @@ h3 {
 }
 
 
+.latest_release_bandcamp_btn,
 .latest_release_vinyl_btn {
   align-items: center;
   display: flex;
+  flex: 1;
+  height: 44px;
   justify-content: center;
-  width: 100%;
-  padding-top: 2.5vh;
-  padding-bottom: 2.5vh;
 }
 
 /* EVENTS SECTION START: Event carousel and card layout */
