@@ -9,7 +9,6 @@
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/responsive.css" />
     <title>LATCh Records</title>
-
   </head>
   <body>
     <header class="site_header">
@@ -40,26 +39,28 @@
     <section class="hero_section">
       <!-- The animation background stays behind the hero content. -->
       <iframe class="hero_animation" src="animation.html" title="Dæmpede lydbølger"></iframe>
-      <h1 class="hero_title">LATCH RECORDS</h1>
-      <p>Record label - Artists - Events - Releases</p>
-      <div class="hero_buttons">
-        <button class="hero_music_btn" type="button">VIEW MUSIC</button>
-        <button class="hero_events_btn" type="button">EVENTS</button>
+      <div class="hero_content">
+        <h1 class="hero_title">LATCH RECORDS</h1>
+        <p>Record label - Artists - Events - Releases</p>
+        <div class="hero_buttons">
+          <button class="hero_music_btn" type="button">VIEW MUSIC</button>
+          <button class="hero_events_btn" type="button">EVENTS</button>
+        </div>
       </div>
     </section>
     <!-- Album carousel in the Music section. -->
     <section class="music_section" id="music">
-        <div class="events_heading">
-          <h2>Music</h2>
-        </div>
+      <div class="events_heading">
+        <h2>Music</h2>
+      </div>
       <div class="music_catalog">
-        <a class="view_all" href="https://latchrecords.bandcamp.com/music">VIEW ALL</a>
+        <a class="view_all" href="https://latchrecords.bandcamp.com/music">View all →</a>
         <div class="music_karrusel_wrapper">
           <ul class="music_karrusel">
             <!-- Each album links to its release page using the slug stored in Supabase. -->
             <li class="album_cards">
               <a href="productdetails.html?slug=transfusion-ep" style="color: inherit; text-decoration: none; display: block">
-                <img src="img/transfusion_ep.webp" alt="Transfusion EP cover" />
+                <img src="https://usbufthbnhlbzbokcisk.supabase.co/storage/v1/object/public/covers/transfusion-ep.webp" alt="Transfusion EP cover" />
                 <h3>Transfusion EP</h3>
                 <p class="album_artist">Chrivu</p>
                 <div class="album_label">
@@ -71,7 +72,7 @@
 
             <li class="album_cards">
               <a href="productdetails.html?slug=tokuni-ep" style="color: inherit; text-decoration: none; display: block">
-                <img src="img/tokuni_ep.webp" alt="Tokuni EP cover" />
+                <img src="https://usbufthbnhlbzbokcisk.supabase.co/storage/v1/object/public/covers/tokuni-ep.webp" alt="Tokuni EP cover" />
                 <h3>Tokuni 特 EP</h3>
                 <p class="album_artist">Leanca</p>
                 <div class="album_label">
@@ -83,7 +84,7 @@
 
             <li class="album_cards">
               <a href="productdetails.html?slug=resonance-of-muted-joy" style="color: inherit; text-decoration: none; display: block">
-                <img src="img/resonance_of_muted_joy.webp" alt="Resonance of Muted Joy cover" />
+                <img src="https://usbufthbnhlbzbokcisk.supabase.co/storage/v1/object/public/covers/resonance-of-muted-joy.webp" alt="Resonance of Muted Joy cover" />
                 <h3>Resonance of Muted Joy</h3>
                 <p class="album_artist">Vlad Arapasu</p>
                 <div class="album_label">
@@ -95,7 +96,7 @@
 
             <li class="album_cards">
               <a href="productdetails.html?slug=sunset-ep" style="color: inherit; text-decoration: none; display: block">
-                <img src="img/sunset_ep.webp" alt="Sunset EP cover" />
+                <img src="https://usbufthbnhlbzbokcisk.supabase.co/storage/v1/object/public/covers/sunset-ep.webp" alt="Sunset EP cover" />
                 <h3>Sunset EP</h3>
                 <p class="album_artist">VENDi</p>
                 <div class="album_label">
@@ -107,7 +108,7 @@
 
             <li class="album_cards">
               <a href="productdetails.html?slug=karmico" style="color: inherit; text-decoration: none; display: block">
-                <img src="img/karmico_ep.webp" alt="Karmico EP cover" />
+                <img src="https://usbufthbnhlbzbokcisk.supabase.co/storage/v1/object/public/covers/karmico.webp" alt="Karmico EP cover" />
                 <h3>Karmico EP</h3>
                 <p class="album_artist">Arp</p>
                 <div class="album_label">
@@ -156,9 +157,10 @@
     <!-- latest release section end -->
     <!-- Swipe through the featured artists. -->
     <section class="artists_section" id="artists">
-            <div class="events_heading">
-<h2>ARTISTS</h2></div>
-      <!-- <a class="view_all" href="#artists">VIEW ALL</a> -->
+      <div class="events_heading">
+        <h2>ARTISTS</h2>
+      </div>
+      <a class="view_all" href="#artists">View all →</a>
       <div class="artists_viewport">
         <ul class="artists_karrusel">
           <li class="artist_cards">
