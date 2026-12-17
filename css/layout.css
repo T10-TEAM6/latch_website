@@ -166,11 +166,44 @@ body {
   align-items: center;
   display: flex;
   justify-content: center;
+  transition: background-color 0.3s ease,
+              color 0.3s ease,
+              border-color 0.3s ease;
 }
 
 .hero_music_btn {
   height: 48px;
   width: 160px;
+}
+
+.hero_music_btn:hover,
+.hero_events_btn:hover {
+  background-color: #889eb0;
+  color: #060606;
+  border-color: #889eb0;
+}
+
+.release_btn{
+  border: 1px solid #889eb0;
+  border-radius: 3px;
+  cursor: pointer;
+  font-family: "Blinker";
+  font-size: 12px;
+  line-height: 22px;
+  background-color: #202020;
+  color: #f5f5f5;
+  font-weight: 400;
+  height: auto;
+  padding-top: 2.5vh;
+  padding-bottom: 2.5vh;
+  width: 100%;
+  transition: background-color 0.3s ease,
+              color 0.3s ease;
+}
+
+.latest_release_buttons :hover{
+  background-color: #889eb0;
+  color: #060606;
 }
 
 .hero_events_btn {
@@ -225,6 +258,12 @@ body {
 .album_cards {
   flex: 0 0 140px;
   scroll-snap-align: start;
+  transition: filter 0.2s ease;
+  cursor: pointer;
+}
+
+.album_cards:hover{
+  filter: brightness(0.5);
 }
 
 .album_cards img {
@@ -339,6 +378,13 @@ h3 {
   display: inline-block;
   max-width: 100%;
   width: fit-content;
+    transition: filter 0.2s ease;
+
+}
+
+.view_all:hover {
+  filter: brightness(0.7);
+
 }
 
 .music_catalog > .view_all {
@@ -353,6 +399,7 @@ h3 {
   flex: 1;
   height: 44px;
   justify-content: center;
+  
 }
 
 /* EVENTS SECTION START: Event carousel and card layout */
@@ -414,6 +461,17 @@ h3 {
   align-items: center;
   display: flex;
   justify-content: center;
+  transition: background-color 0.3s ease,
+              color 0.3s ease,
+              border-color 0.3s ease;
+}
+
+.event_tickets_btn:hover,
+.shop_merch_btn:hover {
+  background-color: #889eb0;
+  color: #060606;
+
+
 }
 
 /* EVENTS SECTION END */

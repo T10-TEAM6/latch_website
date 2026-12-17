@@ -158,10 +158,6 @@
   .latest_release_layout {
     max-width: 700px;
   }
-
-  .latest_release_buttons {
-    max-width: none;
-  }
 }
 
 @media (min-width: 768px) {
@@ -284,7 +280,7 @@
   .latest_release_buttons {
     display: grid;
     gap: 42px;
-    margin: 28px 0 0;
+    margin: auto 0;
     max-width: 700px;
     width: 100%;
   }
@@ -296,10 +292,6 @@
     margin-top: 0;
     max-width: 700px;
     width: 100%;
-  }
-
-  .latest_release_buttons a {
-    height: 79px;
   }
 
   /* Match the desktop player height to the Bandcamp content. */

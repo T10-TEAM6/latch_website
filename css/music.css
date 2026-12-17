@@ -195,7 +195,14 @@
 
 .music-page .release-card {
   min-width: 0;
+  cursor: pointer;
+  transition: filter 0.3s ease;
 }
+
+.music-page .release-card:hover{
+  filter: brightness(0.5);
+}
+
 
 .music-page .release-cover {
   display: block;
@@ -267,7 +274,7 @@
    DESKTOP - FOUR COLUMNS
 ======================================== */
 
-@media (min-width: 900px) {
+@media (min-width: 768px) {
   .music-page .release-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 24px 18px;
@@ -611,7 +618,7 @@
    DESKTOP - FOUR COLUMNS
 ======================================== */
 
-@media (min-width: 900px) {
+@media (min-width: 768px) {
   .music-page .release-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 24px 18px;
