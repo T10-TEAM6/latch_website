@@ -278,13 +278,25 @@
   }
 
   .latest_release_buttons {
-    display: grid;
+    display: flex;
     gap: 42px;
     margin: auto 0;
     max-width: 700px;
     width: 100%;
   }
 
+  /* button move to correct the breaking
+ */
+  .latest_release_buttons a {
+    width: 100%;
+  }
+
+  .release_btn {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  /*  */
   .latest_release_layout .bandcamp_player {
     grid-column: 2;
     grid-row: 2;
