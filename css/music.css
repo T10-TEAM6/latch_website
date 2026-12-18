@@ -697,6 +697,15 @@
    HERO - FULL SCREEN BACKGROUND
 ======================================== */
 
+/* Places the Music page header over the hero. */
+.music-page .site_header {
+  position: absolute;
+  top: 0;
+  left: 20px;
+  right: 20px;
+  z-index: 2;
+}
+
 .music-page .hero {
   position: relative;
   width: auto;
@@ -790,8 +799,6 @@
 /* ========================================
    HERO - NAVIGATION
 ======================================== */
-
-
 
 /* ========================================
    RESPONSIVE - MOBILE
@@ -893,17 +900,14 @@
 @keyframes waveGlow {
   0% {
     filter: brightness(1);
-    transform: scale(1);
   }
 
   50% {
     filter: brightness(1.06);
-    transform: scale(1.008);
   }
 
   100% {
     filter: brightness(1.02);
-    transform: scale(1);
   }
 }
 
@@ -965,11 +969,6 @@
   100% {
     background-position: 100% 50%;
     opacity: 0.9;
-  }
-}
-@media (max-width: 600px) {
-  .music-page .hero img.hero-animation {
-    object-fit: contain;
   }
 }
 .music-page .release-player {
